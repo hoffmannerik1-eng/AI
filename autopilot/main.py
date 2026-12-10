@@ -294,7 +294,7 @@ def normalize_scenes(value):
 async def voice(txt,path): await edge_tts.Communicate(txt,"de-DE-ConradNeural").save(str(path))
 
 def create_local_cartoon(raw,d,seconds):
-    """Kostenloser Offline-Fallback: fünf animierte, filmisch beleuchtete Cartoon-Story-Szenen im 2.5D-Look."""
+    """Kostenloser Offline-Fallback: animierte, filmisch beleuchtete Cartoon-Story-Szenen im 2.5D-Look."""
     from PIL import Image, ImageDraw, ImageFilter
     import math, shutil
 
@@ -468,7 +468,6 @@ def create_local_cartoon(raw,d,seconds):
     frame_no=0
     scene_count=max(1,min(5,len(scenes)))
     per_scene=max(1,round((seconds/scene_count)*FPS))
-    per_scene=max(1,round((seconds/scene_count)*FPS))
     for si in range(scene_count):
         desc=str(scenes[si] if si<len(scenes) else "")
         lower=desc.lower()
@@ -513,6 +512,7 @@ def create_local_cartoon(raw,d,seconds):
                     cx=W*(0.34 if ci==0 else (0.68 if ci==1 else 0.52))
                     if action=="run": cx+=math.sin(t*2+ci)*55
                     avatar(draw,cx,820,ci,t,si,action)
+            draw=ImageDraw.Draw(img)
             draw_story_object(draw,desc,t,si)
             # Szenenwechsel als kurze filmische Lichtblende, ohne eingeblendeten Text.
             if fi<2:
