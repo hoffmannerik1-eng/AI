@@ -141,12 +141,12 @@ def local_story_fallback(state, comments):
         "title":f"Folge {episode}: Motivation vs Ego vs Obsession vs Discipline",
         "description":f"Vier Eigenschaften, eine Challenge: {activity}. Eine kurze Story über gesunde Disziplin.",
         "topic":"Disziplin, Motivation, Ego und Obsession",
-        "format":"Schwarzer Stickman-Vergleich",
+        "format":"Cinematic 3D Animation Story",
         "trend_reason":"Eigenständige Folge im festgelegten Vergleichsformat.",
         "challenge":activity,"challenge_question":question,"unit":unit,"stages":stages,
         "script":script,"story":script,
-        "visual_style":"Minimalistische weiße leuchtende Strichmännchen auf tiefschwarzem Hintergrund, vier getrennte farbige Lichtkegel: Motivation rot-orange, Ego violett, Obsession orange, Discipline gold. Vertikales 9:16-Video.",
-        "characters":[{"name":n,"appearance":"weiß leuchtendes Strichmännchen","clothing":"keine Details","personality":p}
+        "visual_style":"Cinematischer 3D-Animationsfilm-Look: stilisierte dreidimensional wirkende Figuren mit ausdrucksstarken Gesichtern, plastischen Materialien, weichen Schatten, volumetrischem Licht, Tiefenschärfe und farbigen Filmsets. Vertikales 9:16-Video.",
+        "characters":[{"name":n,"appearance":"stilisiert, ausdrucksstark und filmisch beleuchtet","clothing":"individuelles farbiges Outfit","personality":p}
             for n,p in [("Motivation","startet begeistert"),("Ego","will sich beweisen"),("Obsession","treibt sich stark an, braucht aber Pausen"),("Discipline","bleibt ruhig und konstant")]],
         "scenes":[f"{x['day']}: vier Strichmännchen beginnen {activity.lower()}, Werte {x['scores']}." for x in stages],
         "edit_plan":["Sofortiger DAY-1-Hook mit Timer und Challenge-Frage","Vier Figuren nebeneinander, farbige Lichtkegel","Schnelle Tageswechsel und animierte Zähler","Spannender Vergleich kurz vor dem Ende","Discipline-Reveal und klare Schlussbotschaft"],
@@ -162,13 +162,12 @@ def generate(state,comments,trend_data=None):
     prompt=f"""Du bist AI ERIK und produzierst kurze, spannende Comic-Erzählungen für YouTube Shorts.
 ERZÄHLSTIL: Wie ein packender Comic-Erzähler: lebendig, bildhaft, mit Spannung, kurzen dramatischen Pausen, überraschenden Wendungen und gelegentlichen kurzen Figuren-Dialogen. Der Sprecher erzählt eine zusammenhängende Geschichte – nicht wie ein sachlicher Bericht und nicht wie eine Liste.
 Jede Folge erzählt eine kleine Geschichte mit klarem Anfang, einem Problem, steigender Spannung, einer überraschenden Wendung und einem starken Schluss. Die vier Figuren MOTIVATION, EGO, OBSESSION und DISCIPLINE sind Charaktere der Geschichte. Sie dürfen kurze, eigene Dialogzeilen haben, die der Erzähler mit unterschiedlichen Betonungen vorträgt.
-Jede Folge ist ein eigener Vergleich mit vier weißen leuchtenden Strichmännchen auf rein schwarzem Hintergrund:
-MOTIVATION (rot-orange), EGO (violett), OBSESSION (orange), DISCIPLINE (goldgelb). Alle vier stehen nebeneinander und machen dieselbe Challenge.
+Jede Folge wird wie ein hochwertiger 3D-Animationsfilm inszeniert: vier wiedererkennbare, stilisierte 3D-Figuren mit Gesichtern, individuellen Outfits und klarer Körpersprache. MOTIVATION (rot-orange), EGO (violett), OBSESSION (orange), DISCIPLINE (goldgelb). Die Figuren bewegen sich in einer passenden Umgebung und erleben dieselbe Challenge. Keine flachen Strichmännchen und kein leerer schwarzer Hintergrund.
 Challenge selbst auswählen und zwischen Klimmzügen, Laufen, Schwimmen, Lernen, Seilspringen, Radfahren, Wandern, Liegestützen, Tanzen, Treppensteigen oder einer anderen sicheren Alltags-Challenge wechseln.
 WICHTIG: Challenge nicht in zwei aufeinanderfolgenden Folgen wiederholen. Auch Zahlen, Tagesverlauf, Hook, Frage, Erzähltext, Schnitte, Kamera, Sound und Schlussbotschaft müssen sich sichtbar unterscheiden. Prüfe die letzten Folgen.
 Ablauf: starker DAY 1-Hook mit Frage; vier Figuren starten; mehrere Tage/Etappen vergehen; animierte Zähler zeigen den Fortschritt; Motivation kann nachlassen, Ego startet groß, Obsession muss Pausen lernen, Discipline bleibt konstant; am Ende gibt es eine überraschende, nachvollziehbare Auflösung und eine kurze Botschaft für den Alltag.
 Die Zahlen sind eine erzählerische Visualisierung, keine echten Leistungsversprechen. Keine gefährlichen Challenges, keine Aufforderung zu Übertraining oder Selbstbestrafung. Zeige Pausen und gesunde Grenzen als Stärke.
-VISUALS: schwarzer Hintergrund, leuchtende weiße Strichmännchen, vier farbige Lichtkegel, gut lesbare englische Labels MOTIVATION / EGO / OBSESSION / DISCIPLINE und Zähler. Kein realistischer Mensch, keine fremden Creator, keine Logos.
+VISUALS: hochwertiger 3D-Cartoon-Filmlook, plastische Figuren und Requisiten, weiche globale Beleuchtung, sichtbare Schatten, räumliche Hintergründe, Tiefenschärfe, filmische Kamerafahrten, Nahaufnahmen der Gesichter und ausdrucksstarke Animation. Die vier Figuren behalten über alle Szenen dasselbe Aussehen. Labels und Zähler nur dezent und gut lesbar. Keine fremden Creator, keine Logos.
 EDIT: dynamischer vertikaler 9:16-Schnitt, Timer, Zähler-Animation, schnelle Tageswechsel, kurze Zooms, Spannungsaufbau und klares Finale. Jede Folge eigene Schnittabfolge.
 SOUND: eigener atmosphärischer Sound, rhythmische Originaleffekte und passende lizenzierte Musik; keine fremden Trend-Sounds kopieren.
 Letzte Folgen zur Vermeidung von Wiederholungen:
@@ -245,7 +244,7 @@ title beginnt mit "Folge {state.get('episode',0)+1}:". Keine Untertitel oder zus
 async def voice(txt,path): await edge_tts.Communicate(txt,"de-DE-ConradNeural").save(str(path))
 
 def create_local_cartoon(raw,d,seconds):
-    """Kostenloser Offline-Fallback: fünf reich illustrierte, animierte Story-Szenen."""
+    """Kostenloser Offline-Fallback: fünf animierte, filmisch beleuchtete Cartoon-Story-Szenen im 2.5D-Look."""
     from PIL import Image, ImageDraw, ImageFilter
     import math, shutil
 
@@ -579,8 +578,8 @@ def create_local_discipline_video(raw,d,seconds=20):
 def make_video(d):
     raw=OUT/"video_ai_combined.mp4"; video=OUT/"story_episode.mp4"
     music=OUT/"ambient.wav"; effects=OUT/"sound_effects.wav"; audio=OUT/"voice.mp3"
-    log("Lokaler Stickman-Renderer wird verwendet; keine externe Video-KI wird gestartet.")
-    create_local_discipline_video(raw,d,30)
+    log("Lokaler Story-Renderer wird verwendet: fünf animierte Szenen im filmischen Cartoon-Look; keine externe Video-KI wird gestartet.")
+    create_local_cartoon(raw,d,30)
 
     probe=subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of",
         "default=noprint_wrappers=1:nokey=1",str(raw)],capture_output=True,text=True,check=True)
