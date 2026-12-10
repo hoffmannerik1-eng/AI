@@ -190,6 +190,8 @@ title beginnt mit "Folge {state.get('episode',0)+1}:". Keine Untertitel oder zus
         required=["title","description","script","scenes","story","visual_style","characters","hashtags"]
         if not isinstance(obj,dict) or any(k not in obj for k in required): raise ValueError("KI-Ausgabe unvollständig")
         if not isinstance(obj["scenes"],list) or len(obj["scenes"])!=4: raise ValueError("Es müssen genau vier Tages-Etappen sein")
+        obj["scenes"]=normalize_scenes(obj["scenes"])
+        obj["characters"]=normalize_characters(obj.get("characters"))
         if not 35<=len(str(obj["script"]).split())<=90: raise ValueError("Skriptlänge außerhalb des erlaubten Bereichs")
         obj.setdefault("topic","Disziplin, Motivation, Ego und Obsession"); obj.setdefault("format","Schwarzer Stickman-Vergleich")
         recent_challenges={str(x.get("challenge","")).upper() for x in state.get("history",[])[-2:]}
@@ -241,6 +243,54 @@ title beginnt mit "Folge {state.get('episode',0)+1}:". Keine Untertitel oder zus
     else: log("Keine Text-KI konfiguriert; lokale Story wird verwendet.")
     return local_story_fallback(state,comments)
 
+def normalize_characters(value):
+    """Accept character descriptions from different LLM JSON shapes."""
+    defaults=[
+        {"name":"Motivation","appearance":"expressive animated character","clothing":"orange outfit"},
+        {"name":"Ego","appearance":"expressive animated character","clothing":"purple outfit"},
+        {"name":"Obsession","appearance":"expressive animated character","clothing":"red outfit"},
+        {"name":"Discipline","appearance":"expressive animated character","clothing":"gold outfit"},
+    ]
+    if isinstance(value, dict):
+        value=value.get("characters") or value.get("cast") or []
+    if isinstance(value, str):
+        value=[value]
+    if not isinstance(value, list) or not value:
+        return defaults
+    normalized=[]
+    for index,item in enumerate(value[:4]):
+        if isinstance(item,str):
+            normalized.append({"name":item[:60] or defaults[index]["name"],
+                "appearance":defaults[index]["appearance"],"clothing":defaults[index]["clothing"]})
+        elif isinstance(item,dict):
+            normalized.append({
+                "name":str(item.get("name") or item.get("character") or defaults[index]["name"])[:60],
+                "appearance":str(item.get("appearance") or item.get("description") or defaults[index]["appearance"])[:180],
+                "clothing":str(item.get("clothing") or item.get("outfit") or defaults[index]["clothing"])[:100],
+            })
+        else:
+            normalized.append(defaults[index])
+    return normalized or defaults
+
+
+def normalize_scenes(value):
+    """Convert scene strings or structured scene objects into safe renderer text."""
+    if isinstance(value,str):
+        value=[value]
+    if not isinstance(value,list):
+        value=[]
+    scenes=[]
+    for item in value[:5]:
+        if isinstance(item,str):
+            scenes.append(item[:500])
+        elif isinstance(item,dict):
+            text_value=item.get("description") or item.get("action") or item.get("visual") or item.get("scene") or json.dumps(item,ensure_ascii=False)
+            scenes.append(str(text_value)[:500])
+        else:
+            scenes.append(str(item)[:500])
+    return scenes or ["Die Figuren beginnen ihre Geschichte."]
+
+
 async def voice(txt,path): await edge_tts.Communicate(txt,"de-DE-ConradNeural").save(str(path))
 
 def create_local_cartoon(raw,d,seconds):
@@ -252,9 +302,8 @@ def create_local_cartoon(raw,d,seconds):
     frame_dir=OUT/"local_frames"
     if frame_dir.exists(): shutil.rmtree(frame_dir)
     frame_dir.mkdir(parents=True)
-    scenes=d.get("scenes") or [""]*5
-    chars=d.get("characters") or [{"name":"Held","clothing":"blaues Outfit","appearance":"dunkle Haare"}]
-    chars=chars[:3]
+    scenes=normalize_scenes(d.get("scenes"))
+    chars=normalize_characters(d.get("characters"))
     outfits=[(48,125,235),(225,82,65),(55,170,115)]
     skin=(238,190,148)
     palettes=[
@@ -417,8 +466,10 @@ def create_local_cartoon(raw,d,seconds):
                 draw.line((x+math.cos(ang)*40,y+math.sin(ang)*40,ex,ey),fill=(255,235,130),width=3)
 
     frame_no=0
-    per_scene=max(1,round((seconds/5)*FPS))
-    for si in range(5):
+    scene_count=max(1,min(5,len(scenes)))
+    per_scene=max(1,round((seconds/scene_count)*FPS))
+    per_scene=max(1,round((seconds/scene_count)*FPS))
+    for si in range(scene_count):
         desc=str(scenes[si] if si<len(scenes) else "")
         lower=desc.lower()
         sky,glow,ground=palettes[si]
@@ -445,16 +496,29 @@ def create_local_cartoon(raw,d,seconds):
             elif any(k in lower for k in ("entdeckt","findet","plötzlich","überrasch","geheim")): action="discover"
             elif any(k in lower for k in ("öffnet","öffnet sich","drückt","aktiviert","greift","nimmt")): action="open"
             elif any(k in lower for k in ("zeigt","ruft","warnt","signal")): action="point"
-            for ci in range(len(chars)):
-                cx=W*(0.34 if ci==0 else (0.68 if ci==1 else 0.52))
-                if action=="run": cx+=math.sin(t*2+ci)*55
-                avatar(draw,cx,820,ci,t,si,action)
+            if len(chars)==4:
+                # Four recurring characters fit in one readable row; render at 72% scale.
+                for ci in range(4):
+                    cx=W*(0.17+ci*0.22)
+                    if action=="run": cx+=math.sin(t*2+ci)*22
+                    layer=Image.new("RGBA",(W,H),(0,0,0,0))
+                    avatar(ImageDraw.Draw(layer),cx,820,ci,t,si,action)
+                    crop=layer.crop((max(0,int(cx-62)),450,min(W,int(cx+62)),850))
+                    crop=crop.resize((max(1,int(crop.width*.72)),max(1,int(crop.height*.72))),Image.Resampling.LANCZOS)
+                    img=img.convert("RGBA")
+                    img.alpha_composite(crop,dest=(int(cx-crop.width/2),int(820-crop.height)))
+                    draw=ImageDraw.Draw(img)
+            else:
+                for ci in range(len(chars)):
+                    cx=W*(0.34 if ci==0 else (0.68 if ci==1 else 0.52))
+                    if action=="run": cx+=math.sin(t*2+ci)*55
+                    avatar(draw,cx,820,ci,t,si,action)
             draw_story_object(draw,desc,t,si)
             # Szenenwechsel als kurze filmische Lichtblende, ohne eingeblendeten Text.
             if fi<2:
                 overlay=Image.new("RGBA",(W,H),(255,255,255,int((2-fi)*22)))
                 img=Image.alpha_composite(img.convert("RGBA"),overlay).convert("RGB")
-            img.save(frame_dir/f"frame_{frame_no:05d}.jpg",quality=91,optimize=True)
+            img.convert("RGB").save(frame_dir/f"frame_{frame_no:05d}.jpg",quality=91,optimize=True)
             frame_no+=1
 
     subprocess.run(["ffmpeg","-y","-loglevel","error","-framerate",str(FPS),
@@ -578,7 +642,7 @@ def create_local_discipline_video(raw,d,seconds=20):
 def make_video(d):
     raw=OUT/"video_ai_combined.mp4"; video=OUT/"story_episode.mp4"
     music=OUT/"ambient.wav"; effects=OUT/"sound_effects.wav"; audio=OUT/"voice.mp3"
-    log("Lokaler Story-Renderer wird verwendet: fünf animierte Szenen im filmischen Cartoon-Look; keine externe Video-KI wird gestartet.")
+    log("Lokaler Story-Renderer wird verwendet: animierte Story-Szenen im filmischen Cartoon-Look; keine externe Video-KI wird gestartet.")
     create_local_cartoon(raw,d,30)
 
     probe=subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of",
