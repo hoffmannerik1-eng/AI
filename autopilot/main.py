@@ -160,8 +160,9 @@ def generate(state,comments,trend_data=None):
     previous_stories=[{"episode":x.get("episode"),"title":x.get("title"),"topic":x.get("topic"),
         "format":x.get("format"),"story":x.get("story",""),"script":x.get("script","")[:500],"challenge":x.get("challenge")} for x in previous]
     learning=state.get("learning",{})
-    prompt=f"""Du bist AI ERIK und produzierst AUSSCHLIESSLICH Shorts im Format Disziplin vs Motivation vs Ego vs Obsession.
-KEINE Gaming-Videos, keine Cartoon-Geschichten, keine Trend-Recherche, keine anderen Formate.
+    prompt=f"""Du bist AI ERIK und produzierst kurze, spannende Comic-Erzählungen für YouTube Shorts.
+ERZÄHLSTIL: Wie ein packender Comic-Erzähler: lebendig, bildhaft, mit Spannung, kurzen dramatischen Pausen, überraschenden Wendungen und gelegentlichen kurzen Figuren-Dialogen. Der Sprecher erzählt eine zusammenhängende Geschichte – nicht wie ein sachlicher Bericht und nicht wie eine Liste.
+Jede Folge erzählt eine kleine Geschichte mit klarem Anfang, einem Problem, steigender Spannung, einer überraschenden Wendung und einem starken Schluss. Die vier Figuren MOTIVATION, EGO, OBSESSION und DISCIPLINE sind Charaktere der Geschichte. Sie dürfen kurze, eigene Dialogzeilen haben, die der Erzähler mit unterschiedlichen Betonungen vorträgt.
 Jede Folge ist ein eigener Vergleich mit vier weißen leuchtenden Strichmännchen auf rein schwarzem Hintergrund:
 MOTIVATION (rot-orange), EGO (violett), OBSESSION (orange), DISCIPLINE (goldgelb). Alle vier stehen nebeneinander und machen dieselbe Challenge.
 Challenge selbst auswählen und zwischen Klimmzügen, Laufen, Schwimmen, Lernen, Seilspringen, Radfahren, Wandern, Liegestützen, Tanzen, Treppensteigen oder einer anderen sicheren Alltags-Challenge wechseln.
@@ -177,7 +178,7 @@ Lernprofil:
 {json.dumps(learning,ensure_ascii=False)[:5000]}
 Zuschauerideen:
 {json.dumps(comments,ensure_ascii=False)}
-Erstelle Folge {state.get('episode',0)+1}. Skript auf Deutsch, 45-65 Wörter. Antworte NUR als JSON mit title, description, topic, format, trend_reason, challenge, challenge_question, unit, stages (genau 4 Objekte mit day und scores; scores immer vier Zahlen in Reihenfolge Motivation,Ego,Obsession,Discipline), script, story, visual_style, characters, scenes (genau 4), edit_plan (genau 5), sound_plan (genau 5), voice_required, hashtags (3-5).
+Erstelle Folge {state.get('episode',0)+1}. Skript auf Deutsch, 55-85 Wörter. Das Skript muss wie eine spannende Comic-Geschichte vorgelesen werden: Erzählertext plus mindestens zwei kurze Figuren-Dialoge in Anführungszeichen, ein dramatischer Wendepunkt und ein einprägsamer Schlusssatz. Antworte NUR als JSON mit title, description, topic, format, trend_reason, challenge, challenge_question, unit, stages (genau 4 Objekte mit day und scores; scores immer vier Zahlen in Reihenfolge Motivation,Ego,Obsession,Discipline), script, story, visual_style, characters, scenes (genau 4), edit_plan (genau 5), sound_plan (genau 5), voice_required, hashtags (3-5).
 title beginnt mit "Folge {state.get('episode',0)+1}:". Keine Untertitel oder zusätzliche Texttafeln außer DAY, Challenge-Frage, vier Labels und Zähler."""
 
     def parse_json(raw):
@@ -602,9 +603,13 @@ def make_video(d):
 
     # Original erzeugte Soundakzente an Szenenwechseln; keine ungeklärten Fremd-Audios.
     sound_plan=d.get("sound_plan") or []
-    expression="0"
+    # Soundakzente direkt als WAV erzeugen. Das umgeht den FFmpeg-aevalsrc-Parserfehler.
+    import wave
+    from array import array
+    sample_rate=44100
+    events=[]
     for i in range(1,5):
-        moment=min(seconds-0.4,seconds*i/5)
+        moment=min(max(0.0,seconds-0.4),seconds*i/5)
         hint=str(sound_plan[i] if len(sound_plan)>i else "whoosh").lower()
         if any(word in hint for word in ("impact","boom","knall","stoß","hit")):
             freq=95+i*12
@@ -612,9 +617,19 @@ def make_video(d):
             freq=720+i*80
         else:
             freq=260+i*35
-        expression+=f"+(0.035*sin(2*PI*({freq}+120*(t-{moment:.3f}))*t)*exp(-13*(t-{moment:.3f}))*gte(t,{moment:.3f})*lt(t,{moment+0.38:.3f}))"
-    subprocess.run(["ffmpeg","-y","-f","lavfi","-i",f"aevalsrc={expression}:s=44100:d={seconds:.3f}",
-        "-c:a","pcm_s16le",str(effects)],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.STDOUT)
+        events.append((moment,freq))
+    samples=array("h")
+    for n in range(int(seconds*sample_rate)):
+        t=n/sample_rate
+        value=0.0
+        for moment,freq in events:
+            elapsed=t-moment
+            if 0.0<=elapsed<0.38:
+                value+=0.035*math.sin(2*math.pi*(freq+120*elapsed)*t)*math.exp(-13*elapsed)
+        samples.append(int(max(-1.0,min(1.0,value))*32767))
+    with wave.open(str(effects),"wb") as wav:
+        wav.setnchannels(1); wav.setsampwidth(2); wav.setframerate(sample_rate)
+        wav.writeframes(samples.tobytes())
 
     inputs=["-i",str(raw),"-i",str(music),"-i",str(effects)]
     graph=["[1:a]volume=0.24[music]","[2:a]volume=0.70[sfx]"]
