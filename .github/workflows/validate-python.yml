@@ -1,6 +1,12 @@
 name: Validate AI ERIK Python
 
 on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "autopilot/**/*.py"
+      - "autopilot/*.py"
+      - ".github/workflows/validate-python.yml"
   push:
     branches: [main]
     paths:
@@ -20,5 +26,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+      - name: Install Python dependencies
+        run: python -m pip install -r autopilot/requirements.txt
       - name: Compile all autopilot Python files
-        run: python -m py_compile autopilot/main.py autopilot/agnes_video_provider.py autopilot/video_provider.py
+        run: python -m py_compile autopilot/main.py autopilot/agnes_video_provider.py autopilot/video_provider.py autopilot/test_renderer.py
+      - name: Run renderer runtime tests
+        run: python -m unittest discover -s autopilot -p 'test_*.py' -v
