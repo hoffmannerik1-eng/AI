@@ -133,11 +133,10 @@ def local_story_fallback(state, comments):
         {"day":"DAY 7","scores":[11,39,34,28],"line":"Obsession gibt alles – aber ohne Pause wird es schwer."},
         {"day":"DAY 14","scores":[11,39,42,52],"line":"Disziplin bleibt konstant und überholt die anderen."}
     ]
-    script=(f"Vier Kräfte. Eine Herausforderung: {activity.lower()}. "
-        "Motivation startet stark, aber sie ist nicht jeden Tag da. Ego will beweisen, dass es besser ist. "
-        "Obsession kennt kaum Grenzen und vergisst manchmal Pausen. Disziplin macht ruhig weiter – Schritt für Schritt. "
-        "Am Ende gewinnt nicht der lauteste Start, sondern eine gesunde Gewohnheit. "
-        "Bleib dran, mach Pausen und vergleiche dich nicht mit anderen.")
+    script=(f"Vier Kräfte betreten die Bühne – und heute wartet {activity.lower()}! Motivation ruft: \"Los, das schaffen wir!\" "
+        "Doch nach dem ersten Rückschlag wird es still. Ego knurrt: \"Ich gebe niemals auf!\" "
+        "Obsession will immer weiter, bis Discipline sie stoppt: \"Pause machen ist auch Stärke.\" "
+        "Dann kommt die Wendung: Nicht der lauteste Start gewinnt, sondern wer klug und regelmäßig weitermacht!")
     return {
         "title":f"Folge {episode}: Motivation vs Ego vs Obsession vs Discipline",
         "description":f"Vier Eigenschaften, eine Challenge: {activity}. Eine kurze Story über gesunde Disziplin.",
