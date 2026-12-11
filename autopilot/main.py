@@ -408,7 +408,7 @@ def create_local_cartoon(raw,d,seconds):
                 draw.polygon(((x,y),(x+18,y-55),(x+36,y)),fill=(110,105,125))
         elif any(k in s for k in ("schule","labor","computer","büro","zimmer","haus","stadt","straße","gebäude")):
             for x,w,h,col in ((25,120,270,(115,130,155)),(390,125,340,(145,125,115))):
-                rounded(draw,(x,500-h,x+w,750),8,col)
+                rounded(draw,(x,500-h,x+w,750),col,8)
                 for wx in range(x+18,x+w-12,42):
                     for wy in range(520-h,700,62):
                         rounded(draw,(wx,wy,wx+22,wy+30),(100,175,220),4)
