@@ -1,5 +1,5 @@
 {
-  "episode": 4,
+  "episode": 5,
   "history": [
     {
       "episode": 1,
@@ -54,18 +54,47 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-11T08:08:52.387265+00:00"
+    },
+    {
+      "episode": 5,
+      "title": "Folge 5: Der Lauf über die Himmelstreppe",
+      "topic": "Treppen-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Treppensteigen",
+      "trend_reason": "Treppenlauf- und Stufen-Challenges boomen auf YouTube Shorts als visuell packende Metapher für Disziplin und Gewohnheiten.",
+      "story": "Vier Freunde stellen sich an einem monumentalen Outdoor-Treppenturm der 1.000-Stufen-Herausforderung. Ego sprintet selbstgefällig vor und brennt aus, Motivation verpufft frühzeitig und Obsession ignoriert Warnsignale ihres Körpers, bis eine Zwangspause droht. Discipline beweist mit ruhigem, stetigem Rhythmus, dass achtsame Kontinuität über jede Hast triumphiert.",
+      "script": "Tag eins an der monumentalen Himmelstreppe: Wer bezwingt tausend Stufen? Ego lacht: „Ich sprinte bis zur Spitze!“ und stürmt los. Motivation powert mit, doch an Tag vier brennen ihre Muskeln – Ausstieg! Obsession keucht verbissen durch die Nacht: „Noch eine Runde!“, bis die Knie streiken und sie pausieren muss. Nur Discipline hält stoisch ihren Schritt. Stufe für Stufe. Am Gipfel zeigt sich: Wahre Stärke kennt kein blindes Rasen – Beständigkeit trägt dich nach oben.",
+      "edit_plan": [
+        "Vertikaler Kameraschwenk nach oben mit beschleunigtem Einstieg und animiertem Zähler-Overlay.",
+        "Rasanter Split-Screen-Zoom auf Egos Antritt und Motivations frühen Antrittssprung.",
+        "Harter Schnitt auf Tag 4 mit dramatischer Unschärfe und wackelnder Handkamera bei Motivations Stopp.",
+        "Fließender Match-Cut auf Disciplines goldgelbe Laufschuhe im gleichförmigen Schrittmaß bei Tag 7.",
+        "Sanfte Zeitlupen-Auflösung auf der Aussichtsplattform mit finalem Stopp des Zählers bei 1.000."
+      ],
+      "sound_plan": [
+        "Wuchtiger Sub-Bass-Whoosh beim Schwenk über die Treppe, übergehend in einen energetischen Comic-Beat.",
+        "Hallende Hallenschuh-Schritte auf Beton und Egos dynamisch eingesprochener Ruf.",
+        "Pulsierender Herzschlag-Soundeffekt und leiser werdende Beats beim Einbruch von Motivation.",
+        "Dumpfes metallisches Geländer-Quietschen und Ausatmen bei Obsessions Zwangspause.",
+        "Warmes, triumphales Orchester-Pad mit sanftem Windrauschen beim Erreichen der 1.000 Stufen."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-11T13:29:58.866462+00:00"
     }
   ],
   "processed_comments": [],
   "learning": {
     "topics": {
-      "Seilspringen-Challenge": 1
+      "Seilspringen-Challenge": 1,
+      "Treppen-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 1
+      "3D-Comic-Shorts": 2
     },
     "styles": {
-      "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format. Stilisierte 3D-Charaktere in einer sonnend": 1
+      "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format. Stilisierte 3D-Charaktere in einer sonnend": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine futuristische Freiluft-Treppenanl": 1
     },
     "recent_approaches": [
       {
@@ -74,6 +103,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format. Stilisierte 3D-Charaktere in einer sonnendurchfluteten Turnhalle mit Holzboden, Tiefenschärfe, weichen Schatten und leuchtenden Farbakzenten passend zu den Figuren.",
         "trend_reason": "Seilspringen und Habit-Tracking sind auf YouTube Shorts extrem populäre Fitness- und Selbstverbesserungsthemen."
+      },
+      {
+        "episode": 5,
+        "topic": "Treppen-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine futuristische Freiluft-Treppenanlage aus hellem Beton und Glas über einer sonnigen Metropole. Plastische Texturen, weiche Lichtschatten, Tiefenschärfe und klare Leuchtakzente bei den Charakteren.",
+        "trend_reason": "Treppenlauf- und Stufen-Challenges boomen auf YouTube Shorts als visuell packende Metapher für Disziplin und Gewohnheiten."
       }
     ]
   }
