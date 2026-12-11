@@ -748,34 +748,33 @@ def update_learning(state,data):
 def main():
     log("AI ERIK DISCIPLINE VS EGO STICKMAN-SHORTS gestartet.")
     state=load_state(); dry=os.getenv("DRY_RUN","true").lower() in ("1","true","yes")
-    deadline=time.monotonic()+5.5*60*60; episode_dir=OUT/"episodes"; episode_dir.mkdir(exist_ok=True); completed=0
-    while time.monotonic()<deadline:
-        ideas=get_comments(state)
-        trend_data={"mode":"discipline_vs_ego_only"}
-        data=generate(state,ideas,trend_data); data["episode"]=int(state.get("episode",0))+1
-        log(f"Neue Folge {data['episode']}: {data['title']} | {data.get('topic')} | {data.get('format')}")
-        video=make_video(data); verify_video(video)
-        archive=episode_dir/f"episode_{data['episode']:05d}.mp4"; shutil.copy2(video,archive)
-        video_id=None; upload_pending=False
-        if not dry:
-            try: video_id=upload(video,data)
-            except Exception as exc:
-                detail=str(exc)
-                upload_pending=True
-                if "uploadLimitExceeded" in detail or "number of videos they may upload" in detail:
-                    log("YouTube-Tageslimit erreicht. Video bleibt gespeichert; Workflow läuft weiter.")
-                else: log("Upload fehlgeschlagen; Video bleibt gespeichert: "+detail[:240])
-        else: log("DRY_RUN aktiv: Video wurde nicht veröffentlicht.")
-        state.update({"episode":data["episode"]})
-        state.setdefault("history",[]).append({"episode":data["episode"],"title":data["title"],"topic":data.get("topic"),
-            "format":data.get("format"),"challenge":data.get("challenge"),"trend_reason":data.get("trend_reason"),"story":data.get("story",""),
-            "script":data.get("script",""),"edit_plan":data.get("edit_plan",[]),"sound_plan":data.get("sound_plan",[]),
-            "video_id":video_id,"upload_pending":upload_pending,"created_at":datetime.now(timezone.utc).isoformat()})
-        state["history"]=state["history"][-100:]; update_learning(state,data)
-        STATE.write_text(json.dumps(state,ensure_ascii=False,indent=2),encoding="utf-8")
-        (OUT/"latest.json").write_text(json.dumps({"title":data["title"],"episode":data["episode"],"video_id":video_id,
-            "topic":data.get("topic"),"format":data.get("format"),"challenge":data.get("challenge"),"upload_pending":upload_pending,"story":data.get("story","")},ensure_ascii=False,indent=2),encoding="utf-8")
-        completed+=1; log(f"Folge {data['episode']} gespeichert. Lernprofil für nächste Folge aktualisiert.")
-    log(f"Serienlauf beendet: {completed} Folge(n). Verlauf und Lernprofil gespeichert.")
-
+    episode_dir=OUT/"episodes"; episode_dir.mkdir(exist_ok=True)
+    # Genau eine Folge pro GitHub-Actions-Lauf; der nächste Lauf erstellt die nächste Folge.
+    ideas=get_comments(state)
+    trend_data={"mode":"discipline_vs_ego_only"}
+    data=generate(state,ideas,trend_data); data["episode"]=int(state.get("episode",0))+1
+    log(f"Neue Folge {data['episode']}: {data['title']} | {data.get('topic')} | {data.get('format')}")
+    video=make_video(data); verify_video(video)
+    archive=episode_dir/f"episode_{data['episode']:05d}.mp4"; shutil.copy2(video,archive)
+    video_id=None; upload_pending=False
+    if not dry:
+        try: video_id=upload(video,data)
+        except Exception as exc:
+            detail=str(exc)
+            upload_pending=True
+            if "uploadLimitExceeded" in detail or "number of videos they may upload" in detail:
+                log("YouTube-Tageslimit erreicht. Video bleibt gespeichert; Workflow läuft weiter.")
+            else: log("Upload fehlgeschlagen; Video bleibt gespeichert: "+detail[:240])
+    else: log("DRY_RUN aktiv: Video wurde nicht veröffentlicht.")
+    state.update({"episode":data["episode"]})
+    state.setdefault("history",[]).append({"episode":data["episode"],"title":data["title"],"topic":data.get("topic"),
+        "format":data.get("format"),"challenge":data.get("challenge"),"trend_reason":data.get("trend_reason"),"story":data.get("story",""),
+        "script":data.get("script",""),"edit_plan":data.get("edit_plan",[]),"sound_plan":data.get("sound_plan",[]),
+        "video_id":video_id,"upload_pending":upload_pending,"created_at":datetime.now(timezone.utc).isoformat()})
+    state["history"]=state["history"][-100:]; update_learning(state,data)
+    STATE.write_text(json.dumps(state,ensure_ascii=False,indent=2),encoding="utf-8")
+    (OUT/"latest.json").write_text(json.dumps({"title":data["title"],"episode":data["episode"],"video_id":video_id,
+        "topic":data.get("topic"),"format":data.get("format"),"challenge":data.get("challenge"),"upload_pending":upload_pending,"story":data.get("story","")},ensure_ascii=False,indent=2),encoding="utf-8")
+    log(f"Folge {data['episode']} gespeichert. Lernprofil für nächste Folge aktualisiert.")
+    log(f"Einzellauf beendet: Folge {data['episode']} gespeichert. Verlauf und Lernprofil aktualisiert.")
 if __name__=="__main__": main()
