@@ -776,7 +776,5 @@ def main():
     (OUT/"latest.json").write_text(json.dumps({"title":data["title"],"episode":data["episode"],"video_id":video_id,
         "topic":data.get("topic"),"format":data.get("format"),"challenge":data.get("challenge"),"upload_pending":upload_pending,"story":data.get("story","")},ensure_ascii=False,indent=2),encoding="utf-8")
     log(f"Folge {data['episode']} gespeichert. Lernprofil für nächste Folge aktualisiert.")
-log(f"Serienlauf beendet: {completed} Folge(n). Verlauf und Lernprofil gespeichert.")
-
     log(f"Einzellauf beendet: Folge {data['episode']} gespeichert. Verlauf und Lernprofil aktualisiert.")
 if __name__=="__main__": main()
