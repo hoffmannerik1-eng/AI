@@ -1,5 +1,5 @@
 {
-  "episode": 3,
+  "episode": 4,
   "history": [
     {
       "episode": 1,
@@ -27,7 +27,54 @@
       "change": "Lio und Nia verfolgen einen riesigen Vogel, der ihr Windsegel stiehlt, und finden ihn über einem Nest. Als ein Sturm aufzieht, bauen sie gemeinsam mit dem Tier einen Schutzwall aus Schilf.",
       "video_id": "FDfKroKU6Nc",
       "created_at": "2026-11-26T18:58:56.142870+00:00"
+    },
+    {
+      "episode": 4,
+      "title": "Folge 4: Das Geheimnis des perfekten Sprungs",
+      "topic": "Seilspringen-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Seilspringen",
+      "trend_reason": "Seilspringen und Habit-Tracking sind auf YouTube Shorts extrem populäre Fitness- und Selbstverbesserungsthemen.",
+      "story": "Vier Freunde wagen eine Seilspring-Challenge in einer modernen urbanen Trainingshalle. Während Ego und Obsession sofort übertreiben und Motivation die Puste ausgeht, beweist Discipline, dass ein gleichmäßiger, achtsamer Rhythmus ans Ziel führt.",
+      "script": "Tag eins: Wer schafft 1.000 Seilsprünge ohne Pause? Ego spottet: „Ich mache locker das Doppelte!“ und wirbelt los. Motivation feuert an, bricht aber an Tag fünf hechelnd zusammen. Obsession springt verbissen bis tief in die Nacht, stolpert erschöpft über das Seil – Zwangspause! Ego jammert: „Meine Waden brennen!“ Nur Discipline hält stoisch ihren Rhythmus, Tag für Tag, Sprung für Sprung. Am Ende zählt nicht das Tempo – sondern Beständigkeit.",
+      "edit_plan": [
+        "0:00 - 0:03: Schneller Hook-Schnitt mit Einblendung von DAY 1 und der Challenge-Frage, dynamischer Pop-In der Figuren.",
+        "0:03 - 0:12: Schnelle Montage von Egos Wirbel und Motivations Zusammenbruch mit Zähler-Animationen für Tag 1 bis Tag 5.",
+        "0:12 - 0:22: Rhythmisches Pacing bei Obsessions Höchstleistung und dramatischer Slow-Motion-Cut beim Stolpern an Tag 12.",
+        "0:22 - 0:30: Weicher Schnitt zum ruhigen Tag 30, flüssige Zeitlupe von Disciplines Sprung mit Endstand-Zähler.",
+        "0:30 - 0:35: Kurzer Freeze-Frame auf Discipline, Einblendung des finalen Gedankens und elegantes Ausblenden."
+      ],
+      "sound_plan": [
+        "0:00 - 0:03: Knackiger Whoosh-Effekt für den Hook, gefolgt von einem treibenden, rhythmischen Beat.",
+        "0:03 - 0:12: Peitschendes Seil-Zischen im Sechzehnteltakt, Comic-Puff-Sound bei Motivations Knie-Fall.",
+        "0:12 - 0:22: Schneller Herzschlag-Effekt, gefolgt von einem dumpfen Seil-Stopp-Geräusch beim Stolperer.",
+        "0:22 - 0:30: Warmer, entspannter Lo-Fi-Beat mit synchronem, harmonischem Klack-Klack des Seils auf Parkett.",
+        "0:30 - 0:35: Sanfter Glocken-Akkord für das Finale und die motivierende Kernbotschaft."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-11T08:08:52.387265+00:00"
     }
   ],
-  "processed_comments": []
+  "processed_comments": [],
+  "learning": {
+    "topics": {
+      "Seilspringen-Challenge": 1
+    },
+    "formats": {
+      "3D-Comic-Shorts": 1
+    },
+    "styles": {
+      "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format. Stilisierte 3D-Charaktere in einer sonnend": 1
+    },
+    "recent_approaches": [
+      {
+        "episode": 4,
+        "topic": "Seilspringen-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format. Stilisierte 3D-Charaktere in einer sonnendurchfluteten Turnhalle mit Holzboden, Tiefenschärfe, weichen Schatten und leuchtenden Farbakzenten passend zu den Figuren.",
+        "trend_reason": "Seilspringen und Habit-Tracking sind auf YouTube Shorts extrem populäre Fitness- und Selbstverbesserungsthemen."
+      }
+    ]
+  }
 }
