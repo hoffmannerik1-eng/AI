@@ -1,5 +1,5 @@
 {
-  "episode": 5,
+  "episode": 6,
   "history": [
     {
       "episode": 1,
@@ -81,20 +81,49 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-11T13:29:58.866462+00:00"
+    },
+    {
+      "episode": 6,
+      "title": "Folge 6: Der stille Schwimmer im Wellenbecken",
+      "topic": "Schwimm-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Schwimmen",
+      "trend_reason": "Schwimm- und Ausdauer-Challenges begeistern auf YouTube Shorts durch dynamische Wasser-Visuals und vermitteln eindrucksvoll den Wert von Atemtechnik und Rhythmus.",
+      "story": "Vier stilisierte Freunde wagen im Sportbad die 100-Bahnen-Herausforderung. Ego sprintet mit gewaltigen Spritzern voran und verliert sofort seine Kraft, Motivation brennt frühzeitig aus und Obsession schwimmt bis zum Muskelkrampf, ehe eine nötige Ruhepause folgt. Discipline hingegen zieht gleichmäßig und mit bedachtem Atem Bahnen bis zum perfekten Finish.",
+      "script": "Tag eins im glitzernden Wasser: Wer meistert hundert Bahnen? Ego spottet: „Ich kraule allen davon!“ und peitscht wild durchs Wasser. Motivation paddelt euphorisch an – doch an Tag vier geht ihr die Luft aus. Obsession klammert sich verbissen an die Leine: „Kein Halt, niemals!“, bis schwere Krämpfe sie zum Ausruhen zwingen. Ego schnappt nach Luft. Nur Discipline zieht stoisch ihren sauberen Zug durchs Becken. Bahn für Bahn. Nicht wilde Hektik schlägt die Wellen – sondern ruhiger, stetiger Atem.",
+      "edit_plan": [
+        "00:00 - 00:03: Schneller Jump-Cut vom Startblock ins wirbelnde Wasser, Hook-Einblendung und dynamischer Zoom auf Ego.",
+        "00:03 - 00:07: Rhythmisches Splitscreen-Gleiten der vier Bahnen mit aufpoppenden Zählerständen.",
+        "00:07 - 00:11: Dramatischer Schnittwechsel auf Nahaufnahmen: hechelnde Motivation und schmerzverzerrte Obsession mit Zeitlupen-Pause.",
+        "00:11 - 00:15: Weiche Kamerafahrt parallel zu Disciplines sauberem Kraulzug, Zähler zählt golden bis 100 hoch.",
+        "00:15 - 00:18: Vollbild-Endshot mit ruhigem Ausatmen von Discipline, sanfter Vignette und Schlusssatz."
+      ],
+      "sound_plan": [
+        "00:00 - 00:03: Startpfiff, wuchtiger Wassereintauch-Sound und ein treibender, basslastiger Synth-Beat.",
+        "00:03 - 00:07: Rhythmische Paddel- und Wasserplatscher-Sounds, synchron zu den ansteigenden Zähler-Pings.",
+        "00:07 - 00:11: Kurzer Audio-Filter (Dumpf-Effekt wie unter Wasser), gepresstes Ausatmen und dramatischer Stopp des Beats.",
+        "00:11 - 00:15: Beruhigendes, gleichmäßiges Gleitgeräusch im Wasser, begleitet von einer aufsteigenden warmen Melodie.",
+        "00:15 - 00:18: Klarer Anschlag-Gong an der Beckenwand, sanftes Wasserplätschern und ein warmer Final-Akkord."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-12T09:08:52.707506+00:00"
     }
   ],
   "processed_comments": [],
   "learning": {
     "topics": {
       "Seilspringen-Challenge": 1,
-      "Treppen-Challenge": 1
+      "Treppen-Challenge": 1,
+      "Schwimm-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 2
+      "3D-Comic-Shorts": 3
     },
     "styles": {
       "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format. Stilisierte 3D-Charaktere in einer sonnend": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine futuristische Freiluft-Treppenanl": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine futuristische Freiluft-Treppenanl": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Schwi": 1
     },
     "recent_approaches": [
       {
@@ -110,6 +139,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine futuristische Freiluft-Treppenanlage aus hellem Beton und Glas über einer sonnigen Metropole. Plastische Texturen, weiche Lichtschatten, Tiefenschärfe und klare Leuchtakzente bei den Charakteren.",
         "trend_reason": "Treppenlauf- und Stufen-Challenges boomen auf YouTube Shorts als visuell packende Metapher für Disziplin und Gewohnheiten."
+      },
+      {
+        "episode": 6,
+        "topic": "Schwimm-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Schwimmstadion mit türkisfarbenem Wasser, realistischen Lichtbrechungen (Caustics), dynamischer Wassersimulation und Tiefenschärfe. Vier plastische 3D-Figuren mit ausdrucksstarker Mimik und leuchtenden Farbakzenten.",
+        "trend_reason": "Schwimm- und Ausdauer-Challenges begeistern auf YouTube Shorts durch dynamische Wasser-Visuals und vermitteln eindrucksvoll den Wert von Atemtechnik und Rhythmus."
       }
     ]
   }
