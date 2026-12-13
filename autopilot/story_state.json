@@ -1,5 +1,5 @@
 {
-  "episode": 6,
+  "episode": 7,
   "history": [
     {
       "episode": 1,
@@ -108,6 +108,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-12T09:08:52.707506+00:00"
+    },
+    {
+      "episode": 7,
+      "title": "Folge 7: Der Meister der Liegestütze",
+      "topic": "Liegestütze-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Liegestütze",
+      "trend_reason": "Push-up- und Calisthenics-Challenges zählen auf YouTube Shorts zu den reichweitenstärksten Fitnessthemen, da sie Fokus, Körperbeherrschung und Gewohnheitsbildung pointiert visualisieren.",
+      "story": "Vier Freunde treten auf einem modernen Outdoor-Street-Workout-Platz zur Liegestütz-Challenge an. Ego will mit einarmigen Wiederholungen prahlen und scheitert bald an Überanstrengung, Motivation verliert nach wenigen Tagen den Elan und Obsession trainiert verbissen bis zur Sehnenreizung, die sie zu einer heilsamen Ruhepause zwingt. Discipline hingegen behält einen stetigen, technisch perfekten Rhythmus bei und erreicht gelassen ihr Ziel.",
+      "script": "Tag eins im Calisthenics-Park: Wer bezwingt die Hundert-Liegestütze-Challenge? Ego posiert: „Ich mache zweihundert einarmig!“ – und pumpt wie besessen. Motivation feuert an, sackt aber an Tag acht zittrig zusammen. Obsession drückt Tag und Nacht durch den Schmerz: „Keine Schwäche zeigen!“, bis die Sehnen streiken – Zwangspause! Ego kapituliert mit Muskelkater. Nur Discipline hält ihre präzise, saubere Form. Wiederholung für Wiederholung. Denn nicht falscher Stolz formt Stärke – sondern Beständigkeit.",
+      "edit_plan": [
+        "00:00 - 00:04: Dynamischer Hook mit Match-Cut von der Challenge-Frage direkt auf den Bodenaufschlag der Hände am ersten Tag.",
+        "00:04 - 00:15: Schnelle Peitschenschwenks zwischen Egos wildem Pumpen und Motivations anfänglichem Jubel.",
+        "00:15 - 00:28: Split-Screen-Effekt und dramatischer Zoom auf Tag 8 und Tag 20 mit abfallenden Zählern bei Ego und Motivation.",
+        "00:28 - 00:40: Kurzer Tempowechsel in Zeitlupe, als Obsessions Zwangspause gezeigt wird, untermalt von einem gedämpften Sound.",
+        "00:40 - 00:55: Sanfter Aufwärts-Schwenk im warmen Abendlicht auf Discipline mit einblendender Kernbotschaft als finaler Freeze-Frame."
+      ],
+      "sound_plan": [
+        "00:00 - 00:05: Wuchtiger Sub-Bass-Drop zum Start, gefolgt von einem rhythmischen, akustischen Beat mit perkussivem Klatschen.",
+        "00:05 - 00:15: Metallisches Klacken von Hantelscheiben und satter Handschlag-Sound auf den Workout-Boden bei Egos Posen.",
+        "00:15 - 00:27: Disharmonischer Streicher-Akzent und abklingender Synth-Bass, als Motivation und Ego einbrechen.",
+        "00:27 - 00:38: Herzschlag-Effekt mit dumpfer Filterblende bei Obsessions Zwangspause und leisem Aufatmen.",
+        "00:38 - 00:55: Triumphale, warme Akustikmelodie mit gleichmäßigem Metronom-Klick für Disciplines finale Wiederholungen."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-13T03:52:51.561943+00:00"
     }
   ],
   "processed_comments": [],
@@ -115,15 +142,17 @@
     "topics": {
       "Seilspringen-Challenge": 1,
       "Treppen-Challenge": 1,
-      "Schwimm-Challenge": 1
+      "Schwimm-Challenge": 1,
+      "Liegestütze-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 3
+      "3D-Comic-Shorts": 4
     },
     "styles": {
       "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format. Stilisierte 3D-Charaktere in einer sonnend": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine futuristische Freiluft-Treppenanl": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Schwi": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Schwi": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein moderner Calisthenics-Park bei Son": 1
     },
     "recent_approaches": [
       {
@@ -146,6 +175,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Schwimmstadion mit türkisfarbenem Wasser, realistischen Lichtbrechungen (Caustics), dynamischer Wassersimulation und Tiefenschärfe. Vier plastische 3D-Figuren mit ausdrucksstarker Mimik und leuchtenden Farbakzenten.",
         "trend_reason": "Schwimm- und Ausdauer-Challenges begeistern auf YouTube Shorts durch dynamische Wasser-Visuals und vermitteln eindrucksvoll den Wert von Atemtechnik und Rhythmus."
+      },
+      {
+        "episode": 7,
+        "topic": "Liegestütze-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein moderner Calisthenics-Park bei Sonnenuntergang mit Holzböden, mattschwarzen Stahlstangen und warmem Gegenlicht über einer Skyline. Plastische 3D-Charaktere mit feinen Texturen, weichen Schatten, Tiefenschärfe und charakteristischen Farbpaletten.",
+        "trend_reason": "Push-up- und Calisthenics-Challenges zählen auf YouTube Shorts zu den reichweitenstärksten Fitnessthemen, da sie Fokus, Körperbeherrschung und Gewohnheitsbildung pointiert visualisieren."
       }
     ]
   }
