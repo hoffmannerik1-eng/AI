@@ -1,5 +1,5 @@
 {
-  "episode": 7,
+  "episode": 8,
   "history": [
     {
       "episode": 1,
@@ -135,6 +135,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-13T03:52:51.561943+00:00"
+    },
+    {
+      "episode": 8,
+      "title": "Folge 8: Der König der Serpentinen",
+      "topic": "Radfahren-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Radfahren",
+      "trend_reason": "Rennrad- und Ausdauer-Challenges boomen auf Social Media durch ästhetische Landschaftsaufnahmen und die zeitlose Botschaft von Pacing und Durchhaltevermögen.",
+      "story": "Vier stilisierte Freunde treten zu einer 500-Kilometer-Rennrad-Challenge über eine spektakuläre Alpenpassstraße an. Ego verausgabt sich sofort durch prahlerische Bergsprints, Motivation verliert bei anhaltender Steigung schnell den Schwung, und Obsession pedaliert verbissen ohne Schlaf, bis schmerzhafte Krämpfe eine vernünftige Erholungspause erzwingen. Discipline wählt von Beginn an die passende Übersetzung, spart Kräfte in den Kehren und erreicht gelassen als Einzige das monumentale Gipfelziel.",
+      "script": "Tag eins auf dem gewundenen Bergpass: Wer schafft fünfhundert Kilometer im Sattel? Ego spottet: „Ich rase im Wiegetritt allen davon!“ und sprintet bergauf. Motivation kurbelt euphorisch mit – doch an Tag acht verlassen sie die Kräfte. Obsession keucht verbissen durch die Nacht: „Keine Rast, der Pass ruft!“, bis Krämpfe sie zur Erholung zwingen. Ego schiebt keuchend. Nur Discipline kurbelt stoisch im steten Gang. Kehre für Kehre. Nicht blinde Hast bezwingt Berge – sondern kluge, unerschütterliche Beständigkeit.",
+      "edit_plan": [
+        "0-3s: Rasanter Aufmacher mit Split-Screen, Klickpedal-Nahaufnahme und animierter Challenge-Frage.",
+        "3-12s: Schneller Gegenschnitt zwischen Egos unruhigem Bergsprint und Disciplines harmonischem Rundtritt.",
+        "12-25s: Dynamischer Peitschenschwenk zu Tag 8 und Tag 20 mit rasant aufsteigenden Kilometerzählern.",
+        "25-42s: Spannungsbetonte Verlangsamung auf Obsessions Dehnpause und Egos Schiebepassage im Bergnebel.",
+        "42-55s: Triumphale Panoramafahrt am Berggipfel mit goldenem Glow und prägnanter Schlussbotschaft."
+      ],
+      "sound_plan": [
+        "Prägnantes Klicken von Rennrad-Klickpedalen und sattes Freilaufsurren direkt zu Beginn.",
+        "Treibender elektronischer Beat mit Akustik-Bass, der das rhythmische Treten der Pedale widerspiegelt.",
+        "Zischender Höhenwind und ein kurzes, dumpfes Bass-Wischen bei den Tageswechseln.",
+        "Sanftes Nachlassen der Musik mit leisem Windhauch während Obsessions heilsamer Dehnpause.",
+        "Majestätisch aufsteigender Synthie-Akkord mit vollem Stereo-Klangbild beim Erreichen des Passes."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-13T20:52:50.941389+00:00"
     }
   ],
   "processed_comments": [],
@@ -143,16 +170,18 @@
       "Seilspringen-Challenge": 1,
       "Treppen-Challenge": 1,
       "Schwimm-Challenge": 1,
-      "Liegestütze-Challenge": 1
+      "Liegestütze-Challenge": 1,
+      "Radfahren-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 4
+      "3D-Comic-Shorts": 5
     },
     "styles": {
       "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format. Stilisierte 3D-Charaktere in einer sonnend": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine futuristische Freiluft-Treppenanl": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Schwi": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein moderner Calisthenics-Park bei Son": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein moderner Calisthenics-Park bei Son": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine atemberaubende alpine Passstraße ": 1
     },
     "recent_approaches": [
       {
@@ -182,6 +211,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein moderner Calisthenics-Park bei Sonnenuntergang mit Holzböden, mattschwarzen Stahlstangen und warmem Gegenlicht über einer Skyline. Plastische 3D-Charaktere mit feinen Texturen, weichen Schatten, Tiefenschärfe und charakteristischen Farbpaletten.",
         "trend_reason": "Push-up- und Calisthenics-Challenges zählen auf YouTube Shorts zu den reichweitenstärksten Fitnessthemen, da sie Fokus, Körperbeherrschung und Gewohnheitsbildung pointiert visualisieren."
+      },
+      {
+        "episode": 8,
+        "topic": "Radfahren-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine atemberaubende alpine Passstraße mit geschwungenen Haarnadelkurven, dramatischem Bergpanorama, weichem Morgen- und Abendlicht sowie feiner Tiefenschärfe. Vier ausdrucksstarke 3D-Charaktere auf stylischen Rennrädern in ihren charakteristischen Signalfarben mit dynamischer Kurbel-Animation.",
+        "trend_reason": "Rennrad- und Ausdauer-Challenges boomen auf Social Media durch ästhetische Landschaftsaufnahmen und die zeitlose Botschaft von Pacing und Durchhaltevermögen."
       }
     ]
   }
