@@ -1,5 +1,5 @@
 {
-  "episode": 8,
+  "episode": 9,
   "history": [
     {
       "episode": 1,
@@ -162,6 +162,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-13T20:52:50.941389+00:00"
+    },
+    {
+      "episode": 9,
+      "title": "Folge 9: Der Lauf über den Klippentrail",
+      "topic": "Lauf-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Laufen",
+      "trend_reason": "Lauf- und Trailrunning-Challenges erzielen auf YouTube Shorts herausragende Klickzahlen, da Ausdauer und das richtige Tempo als universelle Metaphern für gesunde Gewohnheiten wirken.",
+      "story": "Vier Freunde stellen sich einer 100-Kilometer-Trailrun-Challenge entlang einer spektakulären Meeresküste. Ego startet mit übermütigen Bergsprints und bricht nach wenigen Tagen mit schweren Beinen ein. Motivation brennt nach der ersten Euphorie völlig aus, und Obsession läuft verbissen ohne Schlaf durch die Nächte, bis brennende Schienbeine sie zu einer heilsamen Erholungspause zwingen. Discipline vertraut von Beginn an auf eine gleichmäßige Schrittfrequenz, teilt die Kräfte klug ein und erreicht gelassen das Ziel am Leuchtturm.",
+      "script": "Tag eins auf dem rauen Küstentrail: Wer schafft hundert Kilometer im Laufschritt? Ego grinst: „Ich sprinte die Distanz im Schlaf!“ – und prescht los. Motivation stürmt begeistert voran, doch an Tag fünf verlässt sie die Kraft. Obsession hetzt verbissen durch die Nacht: „Keine Pause, niemals!“, bis ihre Muskeln streiken und Ruhe fordern. Ego kapituliert entkräftet. Nur Discipline hält ihr gemessenes Tempo. Schritt für Schritt. Denn nicht wildes Vorstürmen bezwingt die Weite – sondern stetiger Rhythmus.",
+      "edit_plan": [
+        "Schneller vertikaler Zoom-In auf das Trail-Startschild mit animierter Hook-Frage 'Wer schafft 100 km?'.",
+        "Dynamischer Match-Cut auf die laufenden Füße und Einblendung der Tages- und Kilometer-Zähler.",
+        "Schneller Whip-Pan zu Tag 5 mit Split-Reaktion: Motivation erschöpft, Ego schnaufend im Regen.",
+        "Dramatische Zeitlupe bei Tag 10, als Obsession vernünftig abbremst, gefolgt von sanfter Kamerafahrt auf Disciplines stetigen Schritt.",
+        "Zügiger Aufwärts-Kameraschwenk zum Leuchtturm am Finaltag, Einrasten der 100-km-Marke und sanftes Einblenden der Botschaft."
+      ],
+      "sound_plan": [
+        "Druckvoller Synth-Bass-Drop und Meeresrauschen zum Startpfiff bei Sekunde null.",
+        "Rhythmischer, treibender Beat mit knackigen Schritten auf Kieselboden im Trail-Takt.",
+        "Dumpfer Herzschlag-Sound und verstummende Musik bei Motivations und Egos Einbruch an Tag fünf.",
+        "Knisterndes Nachtwind-Geräusch mit sanfter Zäsur, als Obsession die Zwangspause einlegt.",
+        "Befreiender, harmonischer Akkord mit hellem Zähler-Pling bei Erreichen der 100-Kilometer-Marke."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-14T12:13:22.540144+00:00"
     }
   ],
   "processed_comments": [],
@@ -171,17 +198,19 @@
       "Treppen-Challenge": 1,
       "Schwimm-Challenge": 1,
       "Liegestütze-Challenge": 1,
-      "Radfahren-Challenge": 1
+      "Radfahren-Challenge": 1,
+      "Lauf-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 5
+      "3D-Comic-Shorts": 6
     },
     "styles": {
       "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format. Stilisierte 3D-Charaktere in einer sonnend": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine futuristische Freiluft-Treppenanl": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Schwi": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein moderner Calisthenics-Park bei Son": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine atemberaubende alpine Passstraße ": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine atemberaubende alpine Passstraße ": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine dramatische Küstenlandschaft mit ": 1
     },
     "recent_approaches": [
       {
@@ -218,6 +247,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine atemberaubende alpine Passstraße mit geschwungenen Haarnadelkurven, dramatischem Bergpanorama, weichem Morgen- und Abendlicht sowie feiner Tiefenschärfe. Vier ausdrucksstarke 3D-Charaktere auf stylischen Rennrädern in ihren charakteristischen Signalfarben mit dynamischer Kurbel-Animation.",
         "trend_reason": "Rennrad- und Ausdauer-Challenges boomen auf Social Media durch ästhetische Landschaftsaufnahmen und die zeitlose Botschaft von Pacing und Durchhaltevermögen."
+      },
+      {
+        "episode": 9,
+        "topic": "Lauf-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine dramatische Küstenlandschaft mit Klippen, tosender Gischt, windgebeugten Kiefern und weichem Morgen- und Abendlicht. Plastische 3D-Charaktere in leuchtenden Signalfarben mit ausdrucksstarker Mimik, realistischen Schatten, Bewegungsschärfe und dezent schwebenden Zähler-Overlays.",
+        "trend_reason": "Lauf- und Trailrunning-Challenges erzielen auf YouTube Shorts herausragende Klickzahlen, da Ausdauer und das richtige Tempo als universelle Metaphern für gesunde Gewohnheiten wirken."
       }
     ]
   }
