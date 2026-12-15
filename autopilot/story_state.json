@@ -1,5 +1,5 @@
 {
-  "episode": 9,
+  "episode": 10,
   "history": [
     {
       "episode": 1,
@@ -189,6 +189,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-14T12:13:22.540144+00:00"
+    },
+    {
+      "episode": 10,
+      "title": "Folge 10: Der Schwung an der Himmelsstange",
+      "topic": "Klimmzug-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Klimmzüge",
+      "trend_reason": "Klimmzug- und Calisthenics-Challenges dominieren YouTube Shorts durch visuell eindrucksvolle Kraftakte und vermitteln perfekt den Unterschied zwischen unsauberem Eifer und wahrer Form.",
+      "story": "Vier Freunde stellen sich an einem hoch aufragenden Calisthenics-Gerüst über einer sonnigen Skyline der 500-Klimmzug-Challenge. Ego prahlt mit wilden Kipping-Versuchen und einarmigen Zügen, verhebt sich aber prompt die Schulter. Motivation verausgabt sich in den ersten Tagen euphorisch und bricht früh ein. Obsession trainiert stur Tag und Nacht ohne Rücksicht auf Blasen, bis brennende Hände sie zu einer heilsamen Schonpause zwingen. Nur Discipline bewahrt volle Bewegungsamplitude, sauberen Dead-Hang und stetiges Pacing – und erreicht das Ziel mit makelloser Haltung.",
+      "script": "Tag eins an der gewaltigen Klimmzugstange: Wer knackt fünfhundert saubere Züge? Ego prahlt: „Ich ziehe mich mit einer Hand hoch!“ – und reißt unsauber an. Motivation jubelt wild drauflos, doch an Tag acht verlassen sie die Kräfte. Obsession keucht verbissen durch die Nacht: „Kein Loslassen!“, bis aufgerissene Hände eine Zwangspause erzwingen. Ego hält sich die schmerzenden Schultern. Nur Discipline zieht stoisch aus dem vollen Hang. Zug um Zug. Denn nicht rohe Hektik bezwingt die Stange – sondern stetige Beherrschung.",
+      "edit_plan": [
+        "0:00-0:05 Schneller Zoom-In auf die Reckstange mit dynamischem Titeleinblender und Day-1-Counter.",
+        "0:05-0:15 Rasante Jump-Cuts zwischen Egos wildem Kipping und Motivations verpuffender Energie.",
+        "0:15-0:28 Zeitraffer-Übergang von Tag 8 auf Tag 18 mit abdunkelndem Himmelslicht und Split-Screen.",
+        "0:28-0:42 Dramatische Nahaufnahmen von Egos Abbruch und Obsessions Einsicht zur Ruhepause.",
+        "0:42-0:55 Heroische Slow-Motion von Disciplines finalem Zug mit weichem Ausklang auf den Zählerstand."
+      ],
+      "sound_plan": [
+        "0:00-0:05 Metallisches Klirren beim Griff an die Stange, untermalt von einem wuchtigen Bass-Drop.",
+        "0:05-0:15 Schnelles Rhythmus-Pulsieren, begleitet von hechelnden Atemzügen und Egos kurzem Lachen.",
+        "0:15-0:28 Dumpfer Herzschlag-Soundeffekt bei Motivations Abrutschen und Obsessions Nacht-Training.",
+        "0:28-0:42 Spannungs-Pause im Beat bei Egos Stöhnen, gefolgt von einem warmen Pad-Klang für die Erholung.",
+        "0:42-0:55 Triumphaler, sauberer Synth-Akkord beim Einrasten des Zählers auf 500 mit sattem Ausklang."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-15T13:46:44.197561+00:00"
     }
   ],
   "processed_comments": [],
@@ -199,10 +226,11 @@
       "Schwimm-Challenge": 1,
       "Liegestütze-Challenge": 1,
       "Radfahren-Challenge": 1,
-      "Lauf-Challenge": 1
+      "Lauf-Challenge": 1,
+      "Klimmzug-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 6
+      "3D-Comic-Shorts": 7
     },
     "styles": {
       "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format. Stilisierte 3D-Charaktere in einer sonnend": 1,
@@ -210,7 +238,8 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Schwi": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein moderner Calisthenics-Park bei Son": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine atemberaubende alpine Passstraße ": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine dramatische Küstenlandschaft mit ": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine dramatische Küstenlandschaft mit ": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein moderner Outdoor-Gerüstpark aus ma": 1
     },
     "recent_approaches": [
       {
@@ -254,6 +283,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine dramatische Küstenlandschaft mit Klippen, tosender Gischt, windgebeugten Kiefern und weichem Morgen- und Abendlicht. Plastische 3D-Charaktere in leuchtenden Signalfarben mit ausdrucksstarker Mimik, realistischen Schatten, Bewegungsschärfe und dezent schwebenden Zähler-Overlays.",
         "trend_reason": "Lauf- und Trailrunning-Challenges erzielen auf YouTube Shorts herausragende Klickzahlen, da Ausdauer und das richtige Tempo als universelle Metaphern für gesunde Gewohnheiten wirken."
+      },
+      {
+        "episode": 10,
+        "topic": "Klimmzug-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein moderner Outdoor-Gerüstpark aus mattem Industriestahl auf einem Skydeck mit weiter Stadtsilhouette im Hintergrund. Warmes Streiflicht der goldenen Stunde, weiche Schattenwürfe, Schärfentiefe und ausdrucksstarke Mimik der vier stilisierten Charaktere.",
+        "trend_reason": "Klimmzug- und Calisthenics-Challenges dominieren YouTube Shorts durch visuell eindrucksvolle Kraftakte und vermitteln perfekt den Unterschied zwischen unsauberem Eifer und wahrer Form."
       }
     ]
   }
