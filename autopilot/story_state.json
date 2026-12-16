@@ -1,5 +1,5 @@
 {
-  "episode": 10,
+  "episode": 11,
   "history": [
     {
       "episode": 1,
@@ -216,6 +216,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-15T13:46:44.197561+00:00"
+    },
+    {
+      "episode": 11,
+      "title": "Folge 11: Der Hüter der goldenen Worte",
+      "topic": "Lern-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Lernen",
+      "trend_reason": "Lern- und Habit-Tracking-Challenges rund um Sprachen, Spaced Repetition und mentalen Fokus boomen auf YouTube Shorts als einprägsame Metapher für nachhaltige Lerngewohnheiten.",
+      "story": "Vier stilisierte Freunde stellen sich in einer atemberaubenden, sonnendurchfluteten Zukunfts-Bibliothek der Herausforderung, 1.000 Vokabeln einer neuen Sprache zu meistern. Ego prahlt großspurig damit, den gesamten Wortschatz an einem einzigen Wochenende ins Gedächtnis zu hämmern, leidet jedoch rasch unter schwerer Reizüberflutung. Motivation startet begeistert mit bunten Notizen, bricht aber schon nach wenigen Tagen ein. Obsession verzichtet verbissen auf Schlaf und lernt bis zur geistigen Erschöpfung, die eine heilsame Zwangspause fordert. Discipline hingegen setzt auf tägliche Spaced-Repetition mit genau fünfzig Karteikarten, behält einen klaren Kopf und meistert das Ziel mühelos.",
+      "script": "Tag eins in der lichterfüllten Bibliothek: Wer meistert tausend Vokabeln? Ego tönt: „Ich lerne die ganze Sprache an einem Wochenende!“ – und paukt wie besessen. Motivation blättert euphorisch durch die Bücher, doch an Tag sechs erlischt ihr Feuer. Obsession lernt stur drei Nächte durch: „Schlaf ist Zeitverschwendung!“, bis die Augen brennen und völlige Erschöpfung sie stoppt. Ego stöhnt mit dröhnendem Kopf. Nur Discipline wiederholt stoisch fünfzig Karten am Tag. Wort für Wort. Denn nicht wildes Einpauken öffnet den Verstand – sondern ruhige Beständigkeit.",
+      "edit_plan": [
+        "0:00-0:04: Schneller Match-Cut von der Bibliotheks-Totale auf die Gesichter der vier Charaktere, pulsierender Day-1-Timer.",
+        "0:04-0:15: Dynamischer Wechsel zwischen Egos prahlerischer Geste und Motivations schnellem Abdriften, Zähleranimation beschleunigt.",
+        "0:15-0:28: Split-Screen bei Tag 6: Links Motivations schlaffe Körperhaltung, rechts Egos überforderter Blick.",
+        "0:28-0:42: Lichtwechsel zu dramatischer Nachtstimmung, Zeitraffer auf Obsessions zittrige Hand mit Cut auf das plötzliche Einschlafen.",
+        "0:42-0:58: Ruhige, gleitende Kamerafahrt auf Disciplines fehlerfreie Ablage, Counter rast auf 1.000 hoch, Finale mit sanftem Glow."
+      ],
+      "sound_plan": [
+        "0:00-0:05: Sanftes Rascheln von Buchseiten, gefolgt von einem warmen, rhythmischen Lo-Fi-Beat mit akustischem Kontrabass.",
+        "0:05-0:15: Klingendes 'Pling' bei jedem aufploppenden Vokabel-Hologramm und Egos stolzem Lachen.",
+        "0:15-0:28: Gedämpfter Soundfilter, als Motivations Marker auf den Tisch klackert und der Beat langsamer wird.",
+        "0:28-0:42: Schnelles Ticken einer Taschenuhr, surrendes Neonflackern und ein dumpfer 'Thud'-Bass, als Obsession erschöpft pausiert.",
+        "0:42-0:58: Klarer, harmonischer Pianolauf, ein sattes haptisches 'Klick' der letzten Karteikarte und warmer Schlussakkord."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-16T08:26:01.987296+00:00"
     }
   ],
   "processed_comments": [],
@@ -227,10 +254,11 @@
       "Liegestütze-Challenge": 1,
       "Radfahren-Challenge": 1,
       "Lauf-Challenge": 1,
-      "Klimmzug-Challenge": 1
+      "Klimmzug-Challenge": 1,
+      "Lern-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 7
+      "3D-Comic-Shorts": 8
     },
     "styles": {
       "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format. Stilisierte 3D-Charaktere in einer sonnend": 1,
@@ -239,7 +267,8 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein moderner Calisthenics-Park bei Son": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine atemberaubende alpine Passstraße ": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine dramatische Küstenlandschaft mit ": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein moderner Outdoor-Gerüstpark aus ma": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein moderner Outdoor-Gerüstpark aus ma": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine lichtdurchflutete, zweistöckige Z": 1
     },
     "recent_approaches": [
       {
@@ -290,6 +319,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein moderner Outdoor-Gerüstpark aus mattem Industriestahl auf einem Skydeck mit weiter Stadtsilhouette im Hintergrund. Warmes Streiflicht der goldenen Stunde, weiche Schattenwürfe, Schärfentiefe und ausdrucksstarke Mimik der vier stilisierten Charaktere.",
         "trend_reason": "Klimmzug- und Calisthenics-Challenges dominieren YouTube Shorts durch visuell eindrucksvolle Kraftakte und vermitteln perfekt den Unterschied zwischen unsauberem Eifer und wahrer Form."
+      },
+      {
+        "episode": 11,
+        "topic": "Lern-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine lichtdurchflutete, zweistöckige Zukunfts-Bibliothek mit warmen Eichenholztischen, schwebenden holografischen Karteikarten und deckenhohen Bücherwänden. Warmes Sonnenlicht bricht durch riesige Rundbogenfenster, erzeugt weiche Schattenwürfe und subtile Schärfentiefe. Plastische Figuren mit lebendiger Mimik und individuellen Signalfarben.",
+        "trend_reason": "Lern- und Habit-Tracking-Challenges rund um Sprachen, Spaced Repetition und mentalen Fokus boomen auf YouTube Shorts als einprägsame Metapher für nachhaltige Lerngewohnheiten."
       }
     ]
   }
