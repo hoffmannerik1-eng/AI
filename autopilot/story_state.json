@@ -1,5 +1,5 @@
 {
-  "episode": 11,
+  "episode": 12,
   "history": [
     {
       "episode": 1,
@@ -243,6 +243,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-16T08:26:01.987296+00:00"
+    },
+    {
+      "episode": 12,
+      "title": "Folge 12: Der verlorene Kompass",
+      "topic": "Wandern",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Wandern",
+      "trend_reason": "Wanderungen und Natur-Challenges sind auf YouTube Shorts besonders gefragt, weil sie Ausdauer und mentale Stärke zeigen.",
+      "story": "Die vier Helden starten eine 50 km Wanderung, kämpfen mit Motivation, Ego, Obsession und finden durch Discipline den wahren Weg nach innen.",
+      "script": "Tag eins am Wanderpfad: Die vier Helden starten mutig. Motivation ruft: \"Los, wir schaffen das!\" Ego prahlt: \"Ich will die 50 km in einem Ritt!\" Obsession sprintet, doch nach Tag drei erschöpft sie sich. Discipline hält ihren Rhythmus, Schritt für Schritt. Am Ziel wartet die Überraschung: Ein verlorener Kompass zeigt den wahren Weg nach innen. Der Schluss: Jeder Schritt zählt, nicht die Geschwindigkeit.",
+      "edit_plan": [
+        "Schneller Einstieg mit Zoom auf die Startgruppe.",
+        "Dynamic Split‑Screen zeigt gleichzeitig die Fortschritte jeder Figur.",
+        "Timer‑Overlay countet die zurückgelegten Kilometer.",
+        "Tageswechsel mit Sonnenauf‑ und -untergang‑Effekten.",
+        "Langsame Zoom‑In auf Discipline beim Ziel, triumphierende Musik."
+      ],
+      "sound_plan": [
+        "Aufregende Hintergrundmusik mit leichten Waldgeräuschen.",
+        "Knackende Schrittgeräusche passend zum Tempo.",
+        "Timer tick‑tock sound für den Fortschritt.",
+        "Windrauschen beim steilen Anstieg.",
+        "Triumphierende Melodie beim Erreichen des Ziels."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-16T20:52:17.591553+00:00"
     }
   ],
   "processed_comments": [],
@@ -255,10 +282,11 @@
       "Radfahren-Challenge": 1,
       "Lauf-Challenge": 1,
       "Klimmzug-Challenge": 1,
-      "Lern-Challenge": 1
+      "Lern-Challenge": 1,
+      "Wandern": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 8
+      "3D-Comic-Shorts": 9
     },
     "styles": {
       "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format. Stilisierte 3D-Charaktere in einer sonnend": 1,
@@ -268,7 +296,8 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine atemberaubende alpine Passstraße ": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine dramatische Küstenlandschaft mit ": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein moderner Outdoor-Gerüstpark aus ma": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine lichtdurchflutete, zweistöckige Z": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine lichtdurchflutete, zweistöckige Z": 1,
+      "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format, realistische Waldlandschaft mit weichem Li": 1
     },
     "recent_approaches": [
       {
@@ -326,6 +355,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine lichtdurchflutete, zweistöckige Zukunfts-Bibliothek mit warmen Eichenholztischen, schwebenden holografischen Karteikarten und deckenhohen Bücherwänden. Warmes Sonnenlicht bricht durch riesige Rundbogenfenster, erzeugt weiche Schattenwürfe und subtile Schärfentiefe. Plastische Figuren mit lebendiger Mimik und individuellen Signalfarben.",
         "trend_reason": "Lern- und Habit-Tracking-Challenges rund um Sprachen, Spaced Repetition und mentalen Fokus boomen auf YouTube Shorts als einprägsame Metapher für nachhaltige Lerngewohnheiten."
+      },
+      {
+        "episode": 12,
+        "topic": "Wandern",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format, realistische Waldlandschaft mit weichem Licht, Tiefenschärfe und ausdrucksstarken Figuren in leuchtenden Farben.",
+        "trend_reason": "Wanderungen und Natur-Challenges sind auf YouTube Shorts besonders gefragt, weil sie Ausdauer und mentale Stärke zeigen."
       }
     ]
   }
