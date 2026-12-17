@@ -1,5 +1,5 @@
 {
-  "episode": 14,
+  "episode": 15,
   "history": [
     {
       "episode": 1,
@@ -324,6 +324,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-17T12:19:51.538615+00:00"
+    },
+    {
+      "episode": 15,
+      "title": "Folge 15: Die Kunst der eisernen Planke",
+      "topic": "Plank-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Plank",
+      "trend_reason": "Core- und Plank-Challenges sind virale Dauerbrenner auf Social Media, da sie mentale Willenskraft, Körperhaltung und Beständigkeit ohne teures Equipment visualisieren.",
+      "story": "Vier Freunde stellen sich in einem lichtdurchfluteten Athletik-Dojo der 300-Sekunden-Plank-Challenge. Ego prahlt großspurig mit übermenschlicher Haltedauer und bricht rasch zitternd ein. Motivation startet euphorisch, verliert aber bald die Rumpfspannung. Obsession trainiert verbissen nachts ohne Pause, bis ihr unterer Rücken rebelliert und eine nötige Schonpause verlangt. Nur Discipline achtet auf eine neutrale Wirbelsäule, gleichmäßige Atmung und stetige Steigerung – und meistert die volle Zeit mit vollendeter Gelassenheit.",
+      "script": "Tag eins im modernen Athletik-Dojo: Wer hält den perfekten Unterarmstütz? Ego spottet: „Ich planke locker zehn Minuten am Stück!“ – und zittert sofort los. Motivation feuert begeistert an, bricht aber an Tag fünf mit schmerzendem Rumpf zusammen. Obsession quält sich stur durch die Nacht: „Niemals absetzen!“, bis ihr Rücken protestiert – Zwangspause! Ego sackt stöhnend auf die Matte. Nur Discipline spannt ihren Körper wie eine goldene Brücke. Sekunde um Sekunde. Denn wahre Stabilität braucht keine Show – sondern innere Ruhe.",
+      "edit_plan": [
+        "0:00-0:03 - Rascher Einstieg mit Match-Cut auf die vier Figuren im Stütz und Einblendung der Challenge-Frage.",
+        "0:03-0:15 - Schnelle Jump-Cuts zwischen Egos Verkrampfung und Motivations frühem Ausstieg mit Zähler-Animation.",
+        "0:15-0:30 - Dynamischer Tempowechsel zu nächtlicher Szene; Zeitraffer-Effekt auf Obsessions verbissenen Kampf und den Knick zur Pause.",
+        "0:30-0:45 - Zeitlupen-Schwenk auf Disciplines unerschütterliche Haltung, während der Countdown auf 300 Sekunden tickt.",
+        "0:45-0:55 - Harmonischer Schlusskadrierung mit sanftem Zoom-Out und klarer Botschaftseinblendung."
+      ],
+      "sound_plan": [
+        "0:00-0:05 - Treibender, minimalistischer Synth-Beat mit rhythmischem Herzschlag-Subbass zur Eröffnung.",
+        "0:05-0:18 - Komischer 'Whoosh'-Effekt bei Egos Stolz, gefolgt von zittrigem Bassbrummen bei Muskelermüdung.",
+        "0:18-0:32 - Gedämpfter, atmosphärischer Klangteppich für die Nachtszene, akzentuiert durch ein dumpfes 'Thud' bei Obsessions Entlastungspause.",
+        "0:32-0:48 - Aufsteigender, warmer Akkord mit stetigem Metronom-Klicken zur Veranschaulichung von Disciplines Takt.",
+        "0:48-0:55 - Zufrieden ausklingender Zen-Gong mit weichem Ausblenden der Musik."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-17T21:47:50.691615+00:00"
     }
   ],
   "processed_comments": [],
@@ -339,10 +366,11 @@
       "Lern-Challenge": 1,
       "Wandern": 1,
       "Tanz-Challenge": 1,
-      "Kniebeugen-Challenge": 1
+      "Kniebeugen-Challenge": 1,
+      "Plank-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 11
+      "3D-Comic-Shorts": 12
     },
     "styles": {
       "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format. Stilisierte 3D-Charaktere in einer sonnend": 1,
@@ -355,7 +383,8 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine lichtdurchflutete, zweistöckige Z": 1,
       "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format, realistische Waldlandschaft mit weichem Li": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Tanzs": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Zen-G": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Zen-G": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Athle": 1
     },
     "recent_approaches": [
       {
@@ -434,6 +463,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Zen-Gym mit hellem Bambusparkett, großen Panoramafenstern zum japanischen Steingarten, weicher Global Illumination und Tiefenschärfe. Vier plastische 3D-Charaktere in leuchtenden Erkennungsfarben mit ausdrucksstarker Mimik und anatomisch klarer Bewegung.",
         "trend_reason": "Kniebeugen- und Form-Challenges sind auf YouTube Shorts extrem beliebt, da sie Körperhaltung, Verletzungsprävention und stetige Disziplin greifbar machen."
+      },
+      {
+        "episode": 15,
+        "topic": "Plank-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Athletik-Dojo mit Bambusböden, großen Papier-Schiebetüren, weichem warmem Sonnenlicht und dezenten Schattierungen. Plastische, stilisierte 3D-Figuren mit lebendiger Mimik, leuchtenden Signalfarben, Tiefenschärfe und minimalistisch schwebenden Zähler-Overlays.",
+        "trend_reason": "Core- und Plank-Challenges sind virale Dauerbrenner auf Social Media, da sie mentale Willenskraft, Körperhaltung und Beständigkeit ohne teures Equipment visualisieren."
       }
     ]
   }
