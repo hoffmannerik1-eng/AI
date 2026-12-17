@@ -1,5 +1,5 @@
 {
-  "episode": 13,
+  "episode": 14,
   "history": [
     {
       "episode": 1,
@@ -297,6 +297,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-17T04:34:55.220597+00:00"
+    },
+    {
+      "episode": 14,
+      "title": "Folge 14: Das Geheimnis der tiefen Kniebeuge",
+      "topic": "Kniebeugen-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Kniebeugen",
+      "trend_reason": "Kniebeugen- und Form-Challenges sind auf YouTube Shorts extrem beliebt, da sie Körperhaltung, Verletzungsprävention und stetige Disziplin greifbar machen.",
+      "story": "Vier Freunde stellen sich in einem lichtdurchfluteten Zen-Gym der 1.000-Squats-Challenge. Ego versucht sofort mit schweren Gewichten zu protzen und verkrampft völlig, Motivation brennt nach der ersten Woche mit zittrigen Beinen aus, und Obsession trainiert stur die Nächte durch, bis überlastete Knie eine heilsame Erholungspause erzwingen. Nur Discipline achtet auf perfekte Ausführung, kontrollierte Tiefe und stetiges Tempo, um das Ziel gesund und kraftvoll zu meistern.",
+      "script": "Tag eins im sonnigen Zen-Gym: Wer meistert tausend tiefe Kniebeugen? Ego prahlt: „Ich beuge mit Zusatzgewicht bis zum Boden!“ – und federt hektisch ein. Motivation powert begeistert an, doch an Tag sechs zittern ihre Oberschenkel – Ausstieg! Obsession pumpt verbissen durch die Nacht: „Kein Stillstand!“, bis die Knie brennen – Zwangspause! Ego sackt verkrampft zusammen. Nur Discipline senkt sich stoisch mit geradem Rücken ab. Kniebeuge für Kniebeuge. Denn nicht unbedachte Last baut echte Kraft – sondern saubere Tiefe.",
+      "edit_plan": [
+        "0:00-0:06 - Schneller Hook mit dynamischem Reißzoom auf das Dojo und die DAY 1 Frage",
+        "0:06-0:18 - Schnelle Gegenüberstellung von Egos hektischem Start und Motivations Einbruch an Tag 6",
+        "0:18-0:32 - Dramatischer Lichtwechsel zur Nachtszene mit Zeitlupen-Effekt bei Obsessions Knieüberlastung",
+        "0:32-0:46 - Flüssige Schnittsequenz mit Tageszähler-Morph von Tag 14 auf Tag 25",
+        "0:46-0:58 - Erhabener Freeze-Frame auf Disciplines perfekte Form, gefolgt vom Ausblenden der goldenen Weisheit"
+      ],
+      "sound_plan": [
+        "0:00-0:06 - Wuchtiger Taiko-Trommelschlag zur Titeleinblendung mit anschwellendem Synth-Pad",
+        "0:06-0:18 - Hektischer, treibender Beat mit dumpfem Federn von Egos unsauberen Wiederholungen",
+        "0:18-0:32 - Gedämpfter Low-Pass-Filter bei Obsessions Erschöpfung mit Herzschlag-Effekt und Zischlaut beim Stopp",
+        "0:32-0:46 - Aufsteigende, harmonische Streichermelodie mit klarem Klick-Klick der gleichmäßigen Zähler",
+        "0:46-0:58 - Ein klarer Klangschalenton hallt aus, untermalt von einem warmen Bass-Akkord zum Schlusssatz"
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-17T12:19:51.538615+00:00"
     }
   ],
   "processed_comments": [],
@@ -311,10 +338,11 @@
       "Klimmzug-Challenge": 1,
       "Lern-Challenge": 1,
       "Wandern": 1,
-      "Tanz-Challenge": 1
+      "Tanz-Challenge": 1,
+      "Kniebeugen-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 10
+      "3D-Comic-Shorts": 11
     },
     "styles": {
       "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format. Stilisierte 3D-Charaktere in einer sonnend": 1,
@@ -326,7 +354,8 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein moderner Outdoor-Gerüstpark aus ma": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine lichtdurchflutete, zweistöckige Z": 1,
       "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format, realistische Waldlandschaft mit weichem Li": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Tanzs": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Tanzs": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Zen-G": 1
     },
     "recent_approaches": [
       {
@@ -398,6 +427,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Tanzstudio mit hellem Parkettboden, verspiegelten Wänden, warmen Neon-Lichtleisten und weiter Fensterfront. Plastische 3D-Charaktere in leuchtenden Farben mit weichen Schatten, Tiefenschärfe und flüssiger Bewegungsanimation.",
         "trend_reason": "Tanz- und Rhythmus-Challenges dominieren YouTube Shorts durch dynamische Visuals, musikalische Synchronität und die inspirierende Botschaft von Körpergefühl statt blindem Ehrgeiz."
+      },
+      {
+        "episode": 14,
+        "topic": "Kniebeugen-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Zen-Gym mit hellem Bambusparkett, großen Panoramafenstern zum japanischen Steingarten, weicher Global Illumination und Tiefenschärfe. Vier plastische 3D-Charaktere in leuchtenden Erkennungsfarben mit ausdrucksstarker Mimik und anatomisch klarer Bewegung.",
+        "trend_reason": "Kniebeugen- und Form-Challenges sind auf YouTube Shorts extrem beliebt, da sie Körperhaltung, Verletzungsprävention und stetige Disziplin greifbar machen."
       }
     ]
   }
