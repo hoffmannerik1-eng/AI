@@ -1,5 +1,5 @@
 {
-  "episode": 16,
+  "episode": 17,
   "history": [
     {
       "episode": 1,
@@ -378,6 +378,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-18T03:47:46.922880+00:00"
+    },
+    {
+      "episode": 17,
+      "title": "Folge 17: Der Sprung auf den Himmelsturm",
+      "topic": "Box-Jump-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Box-Jumps",
+      "trend_reason": "Box-Jumps und plyometrisches Training trenden als explosive Fitness-Metaphern für Sprungkraft, Zielstrebigkeit und klug dosierte Belastung auf YouTube Shorts.",
+      "story": "Vier stilisierte Freunde treten in einem modernen Trainings-Loft zur 500-Box-Jump-Challenge an. Ego stapelt übermütig Schaumstoff- und Holzboxen auf Rekordhöhe und scheitert schmerzhaft an der unsauberen Landung. Motivation startet euphorisch mit schnellen Sprüngen, verliert aber bald die Kraft in den Waden. Obsession trainiert stur die Nächte durch, bis überlastete Schienbeine eine heilsame Schonpause fordern. Discipline hingegen wählt eine stabile Boxhöhe, federt jeden Sprung leise und gelenkschonend ab und meistert stetig das Ziel.",
+      "script": "Tag eins im sonnigen Cross-Loft: Wer meistert fünfhundert Box-Jumps? Ego prahlt: „Ich springe gleich auf die höchste Kiste!“ – und knallt unsauber auf. Motivation hüpft begeistert los, doch an Tag sechs streiken ihre Waden. Obsession springt stur bis tief in die Nacht: „Kein Landen ohne Knall!“, bis brennende Schienbeine eine Zwangspause erzwingen. Ego humpelt frustriert beiseite. Nur Discipline federt stoisch ab. Sprung für Sprung, sanft und präzise. Denn wahre Sprungkraft braucht keinen Lärm – sondern Kontrolle.",
+      "edit_plan": [
+        "0:00–0:12: Dynamischer Hook mit schnellem Kameraschwenk über die Plyo-Boxen, Einblendung der Challenge-Frage und animierter Start der vier Punktezähler.",
+        "0:12–0:24: Peitschender Schnitt zu Tag 6, Split-Zoom auf Motivations erschöpfte Waden und Egos verpatzte, laute Landung.",
+        "0:24–0:38: Schneller Tag-zu-Nacht-Lichtwechsel auf Tag 14; Zeitraffer von Obsessions unaufhörlichen Sprüngen bis zum Stolperer und dem Cut zur Schonpause.",
+        "0:38–0:48: Ruhiger, eleganter Zeitlupen-Zoom auf Disciplines leise, federleichte Landung im warmen Morgenlicht.",
+        "0:48–0:58: Schneller Zähler-Flash auf 500, triumphale Pose von Discipline und sanfte Überblendung zur Schlusspointe."
+      ],
+      "sound_plan": [
+        "0:00–0:12: Antreibender Beatsound mit rhythmischen Bass-Kicks und einem satten Holz-Plopp beim ersten Boxensprung.",
+        "0:12–0:24: Comic-Soundeffekt für Motivations pfeifenden Atemzug und ein dumpfes, unsauberes Poltern bei Egos harter Kantenlandung.",
+        "0:24–0:38: Gedämpfter, metallischer Nacht-Puls; kurzes Stolper-Geräusch gefolgt von einem knisternden Eisbeutel-Effekt bei Obsession.",
+        "0:38–0:48: Kristallklarer, leiser Swoosh-Effekt für die geschmeidige Federung von Discipline, untermalt von einem warmen Synth-Akkord.",
+        "0:48–0:58: Hell glockiges Zähler-Pling bei 500 und ein ausklingender, motivierender Bass-Akkord für das Finale."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-18T11:56:35.672597+00:00"
     }
   ],
   "processed_comments": [],
@@ -395,10 +422,11 @@
       "Tanz-Challenge": 1,
       "Kniebeugen-Challenge": 1,
       "Plank-Challenge": 1,
-      "Ruder-Challenge": 1
+      "Ruder-Challenge": 1,
+      "Box-Jump-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 13
+      "3D-Comic-Shorts": 14
     },
     "styles": {
       "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format. Stilisierte 3D-Charaktere in einer sonnend": 1,
@@ -413,7 +441,8 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Tanzs": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Zen-G": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Athle": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein modernes, sonnendurchflutetes Boot": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein modernes, sonnendurchflutetes Boot": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Train": 1
     },
     "recent_approaches": [
       {
@@ -506,6 +535,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein modernes, sonnendurchflutetes Bootshaus mit warmen Holzbalken, großen Glasfronten mit Blick auf ruhiges Wasser, Spiegelungen und weiche Schatten. Vier stilisierte 3D-Charaktere auf futuristischen Rudergeräten mit rotierenden Windrädern, digital leuchtenden Displays und klaren Signalfarben.",
         "trend_reason": "Ruderergometer- und Ausdauer-Challenges sind auf YouTube Shorts extrem beliebt, weil sie Ganzkörperkraft, Pacing und Beständigkeit bildgewaltig visualisieren."
+      },
+      {
+        "episode": 17,
+        "topic": "Box-Jump-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Trainingsloft mit rauem Sichtbeton, warmem Parkettboden und massiven Holz-Plyoboxen. Weiches Sonnenlicht durch bodentiefe Industrie-Fenster, cineastische Tiefenschärfe, dynamische Sprungphysik und ausdrucksstarke 3D-Figuren.",
+        "trend_reason": "Box-Jumps und plyometrisches Training trenden als explosive Fitness-Metaphern für Sprungkraft, Zielstrebigkeit und klug dosierte Belastung auf YouTube Shorts."
       }
     ]
   }
