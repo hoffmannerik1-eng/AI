@@ -1,5 +1,5 @@
 {
-  "episode": 17,
+  "episode": 18,
   "history": [
     {
       "episode": 1,
@@ -405,6 +405,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-18T11:56:35.672597+00:00"
+    },
+    {
+      "episode": 18,
+      "title": "Folge 18: Der Flug über den Dächern",
+      "topic": "Burpee-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Burpees",
+      "trend_reason": "Burpee- und Calisthenics-Challenges generieren auf YouTube Shorts enorme Reichweiten, da sie Ganzkörperkraft, Durchhaltevermögen und gesunde Selbsteinschätzung dynamisch veranschaulichen.",
+      "story": "Vier stilisierte Freunde treten auf einem sonnigen Hochhaus-Rooftop zur 500-Burpee-Challenge an. Ego will mit übermenschlicher Geschwindigkeit glänzen, verheizt seine Energie am ersten Tag und scheidet vor Erschöpfung aus. Motivation startet mit mitreißender Euphorie, bricht aber nach einer Woche mit schmerzenden Muskeln ein. Obsession trainiert stur die Nächte durch, ignoriert Erholungsphasen und wird durch schmerzende Gelenke zu einer heilsamen Zwangspause gezwungen. Discipline hingegen wählt einen gleichmäßigen Rhythmus, federt jede Landung sauber ab und meistert gelassen die vollen fünfhundert Wiederholungen.",
+      "script": "Tag eins im urbanen Rooftop-Gym: Wer schafft fünfhundert saubere Burpees? Ego prahlt: „Ich knalle zweihundert ohne Pause hin!“ – und schnappt sofort nach Luft. Motivation feuert explosiv an, bricht aber an Tag sieben entkräftet ein. Obsession drillt verbissen durch die Nacht: „Kein Hinlegen, spring weiter!“, bis die Knie streiken – Zwangspause! Ego krümmt sich stöhnend. Nur Discipline federt stoisch auf die Matte. Sprung für Sprung, sauber und kontrolliert. Denn wahre Sprungkraft braucht kein blindes Verheizen – sondern beständigen Atem.",
+      "edit_plan": [
+        "0:00-0:03: Schneller Zoom auf das Rooftop-Panorama mit dynamischer Texteinblendung der Challenge-Frage und rasantem Auftakt der vier Charaktere.",
+        "0:03-0:15: Schnelle Jump-Cuts zwischen Egos hektischem Übermut und Motivations raschem Einbruch an Tag 7.",
+        "0:15-0:30: Dramatische Zeitlupe auf Obsessions unsaubere Landung in der Nacht, gefolgt von einem harten Schnitt auf den pausierenden Zähler.",
+        "0:30-0:45: Fließende Montage von Disciplines gleichmäßigem Rhythmus über wechselnde Tageszeiten hinweg.",
+        "0:45-0:58: Triumphaler finaler Freeze-Frame bei Sonnenaufgang mit weichem Glühen und zentriertem Outro-Schriftzug."
+      ],
+      "sound_plan": [
+        "0:00-0:05: Energetischer Bass-Drop mit rhythmischem Whoosh-Sound bei der Titeleinblendung und satten Matten-Aufpralltönen.",
+        "0:05-0:18: Schnell tickender Rhythmus-Track, unterlegt mit keuchenden Comic-Atemeffekten für Ego und Motivation.",
+        "0:18-0:32: Gedämpfter Low-Pass-Filter und dumpfer Schlag bei Obsessions Fehltritt, gefolgt von einer kurzen dramatischen Stille.",
+        "0:32-0:48: Warmer, aufbauender Synthie-Beat im perfekten Takt von Disciplines gleichmäßigen Sprüngen.",
+        "0:48-0:58: Klarer, harmonischer Ausklang mit sattem Bestätigungs-Gong bei Erreichen der 500 Burpees."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-18T17:23:41.760134+00:00"
     }
   ],
   "processed_comments": [],
@@ -423,10 +450,11 @@
       "Kniebeugen-Challenge": 1,
       "Plank-Challenge": 1,
       "Ruder-Challenge": 1,
-      "Box-Jump-Challenge": 1
+      "Box-Jump-Challenge": 1,
+      "Burpee-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 14
+      "3D-Comic-Shorts": 15
     },
     "styles": {
       "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format. Stilisierte 3D-Charaktere in einer sonnend": 1,
@@ -442,7 +470,8 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Zen-G": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Athle": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein modernes, sonnendurchflutetes Boot": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Train": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Train": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein modernes, sonnendurchflutetes Roof": 1
     },
     "recent_approaches": [
       {
@@ -542,6 +571,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Trainingsloft mit rauem Sichtbeton, warmem Parkettboden und massiven Holz-Plyoboxen. Weiches Sonnenlicht durch bodentiefe Industrie-Fenster, cineastische Tiefenschärfe, dynamische Sprungphysik und ausdrucksstarke 3D-Figuren.",
         "trend_reason": "Box-Jumps und plyometrisches Training trenden als explosive Fitness-Metaphern für Sprungkraft, Zielstrebigkeit und klug dosierte Belastung auf YouTube Shorts."
+      },
+      {
+        "episode": 18,
+        "topic": "Burpee-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein modernes, sonnendurchflutetes Rooftop-Gym mit Holzdielen, Trainingsmatten und atemberaubendem Blick auf eine Skyline bei warmem Tageslicht und stimmungsvoller Dämmerung. Vier plastische 3D-Charaktere mit lebendiger Mimik, weichen Schatten, Tiefenschärfe und ihren unverwechselbaren Signalfarben.",
+        "trend_reason": "Burpee- und Calisthenics-Challenges generieren auf YouTube Shorts enorme Reichweiten, da sie Ganzkörperkraft, Durchhaltevermögen und gesunde Selbsteinschätzung dynamisch veranschaulichen."
       }
     ]
   }
