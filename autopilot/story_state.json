@@ -1,5 +1,5 @@
 {
-  "episode": 15,
+  "episode": 16,
   "history": [
     {
       "episode": 1,
@@ -351,6 +351,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-17T21:47:50.691615+00:00"
+    },
+    {
+      "episode": 16,
+      "title": "Folge 16: Der Rhythmus am Rudergerät",
+      "topic": "Ruder-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Rudern",
+      "trend_reason": "Ruderergometer- und Ausdauer-Challenges sind auf YouTube Shorts extrem beliebt, weil sie Ganzkörperkraft, Pacing und Beständigkeit bildgewaltig visualisieren.",
+      "story": "Vier stilisierte Freunde treten in einem modernen Bootshaus zur 10.000-Meter-Ruder-Challenge an. Ego stellt den Widerstand sofort auf Maximum und reißt mit Hohlkreuz an der Kette, bis die Kraft versagt. Motivation verausgabt sich in den ersten Tagen und scheidet erschöpft aus. Obsession rudert verbissen Tag und Nacht, bis Blasen an den Händen eine heilsame Schonpause erzwingen. Discipline hingegen setzt auf einen sauberen Beinstoß, gleichmäßige Schlagfrequenz und ruhige Atmung – und erreicht gelassen als Einzige das Ziel.",
+      "script": "Tag eins im modernen Bootshaus: Wer bezwingt zehntausend Meter am Rudergerät? Ego prahlt: „Ich ziehe auf Maximalstufe allen davon!“ – und reißt hektisch an der Kette. Motivation rudert begeistert mit, doch an Tag sechs verlässt sie die Puste. Obsession trainiert stur ohne Pause: „Kein Stopp!“, bis schmerzende Hände Erholung fordern. Ego sackt entkräftet vom Rollsitz. Nur Discipline zieht stoisch mit ruhigem Beinstoß. Schlag für Schlag. Denn echte Ausdauer braucht kein wildes Reißen – sondern gleichmäßigen Vortrieb.",
+      "edit_plan": [
+        "0:00 - 0:08: Packender Hook mit Zoom auf die Ruderkette und Einblendung der Challenge-Frage.",
+        "0:08 - 0:20: Schneller Rhythmus-Schnitt durch die ersten Ruderschläge mit Zähler-Animation DAY 1.",
+        "0:20 - 0:35: Tageswechsel zu DAY 6 mit abruptem Stopp von Motivation und dynamischem Sound-Drop.",
+        "0:35 - 0:48: Schwenk zu Tag 10 mit Zwangspause für Obsession und komödiantischem Sturz von Ego.",
+        "0:48 - 1:00: Ruhiger, epischer Schnitt auf Discipline bei DAY 14 mit finalem Zähler-Stand und Kernbotschaft."
+      ],
+      "sound_plan": [
+        "Rhythmisches, sonores Zischen der Windräder und treibender, warmer Percussion-Beat zum Start.",
+        "Metallisches Kettenrasseln und keuchende Atemstöße bei Egos hastigen Zügen.",
+        "Dumpfer Ton und Stilleffekt, als Motivation an Tag sechs den Griff loslässt.",
+        "Sanftes Knistern von Kühlpacks und beruhigender Ambient-Sound bei Obsessions heilsamer Pause.",
+        "Harmonischer, goldener Synthesizer-Akkord und gleichmäßiger Atemklang beim Erreichen der 10.000 Meter."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-18T03:47:46.922880+00:00"
     }
   ],
   "processed_comments": [],
@@ -367,10 +394,11 @@
       "Wandern": 1,
       "Tanz-Challenge": 1,
       "Kniebeugen-Challenge": 1,
-      "Plank-Challenge": 1
+      "Plank-Challenge": 1,
+      "Ruder-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 12
+      "3D-Comic-Shorts": 13
     },
     "styles": {
       "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format. Stilisierte 3D-Charaktere in einer sonnend": 1,
@@ -384,7 +412,8 @@
       "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format, realistische Waldlandschaft mit weichem Li": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Tanzs": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Zen-G": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Athle": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Athle": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein modernes, sonnendurchflutetes Boot": 1
     },
     "recent_approaches": [
       {
@@ -470,6 +499,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Athletik-Dojo mit Bambusböden, großen Papier-Schiebetüren, weichem warmem Sonnenlicht und dezenten Schattierungen. Plastische, stilisierte 3D-Figuren mit lebendiger Mimik, leuchtenden Signalfarben, Tiefenschärfe und minimalistisch schwebenden Zähler-Overlays.",
         "trend_reason": "Core- und Plank-Challenges sind virale Dauerbrenner auf Social Media, da sie mentale Willenskraft, Körperhaltung und Beständigkeit ohne teures Equipment visualisieren."
+      },
+      {
+        "episode": 16,
+        "topic": "Ruder-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein modernes, sonnendurchflutetes Bootshaus mit warmen Holzbalken, großen Glasfronten mit Blick auf ruhiges Wasser, Spiegelungen und weiche Schatten. Vier stilisierte 3D-Charaktere auf futuristischen Rudergeräten mit rotierenden Windrädern, digital leuchtenden Displays und klaren Signalfarben.",
+        "trend_reason": "Ruderergometer- und Ausdauer-Challenges sind auf YouTube Shorts extrem beliebt, weil sie Ganzkörperkraft, Pacing und Beständigkeit bildgewaltig visualisieren."
       }
     ]
   }
