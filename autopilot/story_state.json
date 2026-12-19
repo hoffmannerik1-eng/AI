@@ -1,5 +1,5 @@
 {
-  "episode": 21,
+  "episode": 22,
   "history": [
     {
       "episode": 1,
@@ -513,6 +513,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-19T11:29:18.078248+00:00"
+    },
+    {
+      "episode": 22,
+      "title": "Folge 22: Der Schritt über die Tartanbahn",
+      "topic": "Ausfallschritte-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Ausfallschritte",
+      "trend_reason": "Walking-Lunges- und Schritt-Challenges sind auf YouTube Shorts extrem reichweitenstark, da sie Ausdauer, Beinkraft und die Notwendigkeit von Regeneration anschaulich demonstrieren.",
+      "story": "Vier stilisierte Freunde wagen im sonnendurchfluteten Leichtathletikstadion die 1.000-Ausfallschritte-Challenge. Ego übertreibt sofort mit schweren Zusatzhanteln und überknöchelt übermütig. Motivation verbraucht ihren Schwung in den ersten Tagen und scheidet mit Muskelbrennen aus. Obsession stampft verbissen nachts im Flutlicht weiter, bis eine Kniesehnenreizung sie zu einer heilsamen Schonpause zwingt. Nur Discipline behält einen aufrechten Oberkörper, federt sanft über der Bahn ab und erreicht gelassen als Einzige die Ziellinie.",
+      "script": "Tag eins auf der Tartanbahn: Wer knackt tausend tiefe Ausfallschritte? Ego lacht: „Ich nehme Hanteln und rase vor!“ – und knickt sofort um. Motivation powert los, doch an Tag sechs brennen ihre Oberschenkel – Abbruch! Obsession marschiert stur durch die Nacht: „Kein Halt, Knie auf den Asphalt!“, bis pochende Sehnen eine Zwangspause erzwingen. Ego humpelt frustriert. Nur Discipline senkt das Knie stoisch im Takt ab. Schritt für Schritt. Denn echte Ausdauer braucht kein blindes Rasen – sondern präzisen Rhythmus.",
+      "edit_plan": [
+        "0:00-0:03 – Schneller dynamischer Einstieg mit Day-1-Grafik und Egos impulsivem Vorschnellen.",
+        "0:03-0:08 – Schneller Schnittwechsel auf Tag 6 mit Schock-Zoom auf die brennenden Beine von Motivation und Ego.",
+        "0:08-0:14 – Nachtsequenz unter Flutlicht mit Tempowechsel: Schneller Schnitt auf Obsessions Überlastung und Zwangspause.",
+        "0:14-0:20 – Kontrastreicher, ruhiger Gleitübergang ins goldene Licht zu Disciplines stetiger Schrittbewegung.",
+        "0:20-0:25 – Finaler Freeze-Frame auf der Ziellinie mit pulsierendem 1.000er-Zähler und Botschafts-Fade-out."
+      ],
+      "sound_plan": [
+        "0:00-0:03 – Kurzer dumpfer Bass-Drop beim Start, gefolgt von federndem Schrittgeräusch auf Tartan.",
+        "0:03-0:08 – Knackiger Metallklang abstellender Hanteln, hechelnder Atem-Effekt und leises Swish.",
+        "0:08-0:14 – Summen von Flutlichtmasten, dumpfer Knie-Aufprall und ein warnendes Sehnen-Knirschen.",
+        "0:14-0:20 – Warmer, rhythmischer Beat im 4/4-Takt, synchron zum gleichmäßigen Setzen von Disciplines Schritten.",
+        "0:20-0:25 – Majestätischer Synth-Akkord, metallischer Zähler-Klick bei 1.000 und warmer Schlussgong."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-19T16:29:48.449158+00:00"
     }
   ],
   "processed_comments": [],
@@ -535,10 +562,11 @@
       "Burpee-Challenge": 1,
       "Kettlebell-Swing-Challenge": 1,
       "Dips-Challenge": 1,
-      "Wandsitz-Challenge": 1
+      "Wandsitz-Challenge": 1,
+      "Ausfallschritte-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 18
+      "3D-Comic-Shorts": 19
     },
     "styles": {
       "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format. Stilisierte 3D-Charaktere in einer sonnend": 1,
@@ -558,7 +586,8 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein modernes, sonnendurchflutetes Roof": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine lichtdurchflutete, moderne Athlet": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine moderne, lichtdurchflutete Calist": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine minimalistische, moderne Outdoor-": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine minimalistische, moderne Outdoor-": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine moderne, sonnendurchflutete Leich": 1
     },
     "recent_approaches": [
       {
@@ -686,6 +715,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine minimalistische, moderne Outdoor-Arena mit Sichtbetonwänden, warmem Gegenlicht der tiefstehenden Sonne, weichen Schatten und Tiefenschärfe. Vier stilisierte 3D-Figuren mit lebendiger Mimik und unverwechselbaren Signalfarben.",
         "trend_reason": "Wall-Sit- und Durchhalte-Challenges boomen auf YouTube Shorts durch ihre packende visuelle Einfachheit und die Botschaft von mentalem Fokus."
+      },
+      {
+        "episode": 22,
+        "topic": "Ausfallschritte-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine moderne, sonnendurchflutete Leichtathletikanlage mit terrakottaroter Tartanbahn, weißen Bahnmarkierungen und weichem Morgenlicht. Plastische 3D-Charaktere mit feinen Gewebetexturen, weichen Schatten, Tiefenschärfe und charakteristischen Signalfarben.",
+        "trend_reason": "Walking-Lunges- und Schritt-Challenges sind auf YouTube Shorts extrem reichweitenstark, da sie Ausdauer, Beinkraft und die Notwendigkeit von Regeneration anschaulich demonstrieren."
       }
     ]
   }
