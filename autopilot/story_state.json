@@ -1,5 +1,5 @@
 {
-  "episode": 19,
+  "episode": 20,
   "history": [
     {
       "episode": 1,
@@ -459,6 +459,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-18T21:34:20.580883+00:00"
+    },
+    {
+      "episode": 20,
+      "title": "Folge 20: Die Kraft am stählernen Barren",
+      "topic": "Dips-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Dips",
+      "trend_reason": "Dips und Calisthenics-Kraftübungen boomen auf YouTube Shorts durch dynamische Körperbeherrschung und die klare Lektion über Schultergesundheit und kontrollierte Technik.",
+      "story": "Vier stilisierte Freunde treten in einer sonnendurchfluteten Calisthenics-Halle zur 500-Dips-Challenge an massiven Barrenholmen an. Ego prahlt großspurig mit einer schweren Zusatzkegel-Weste, verliert sofort die Stabilität und scheidet mit Schulterschmerzen aus. Motivation startet mit mitreißender Energie, brennt jedoch nach wenigen Tagen kraftlos aus. Obsession trainiert stur Tag und Nacht ohne Regenerationszeit, bis überlastete Trizepssehnen eine heilsame Schonpause erzwingen. Nur Discipline achtet auf kontrollierte Tiefe, aufrechte Rumpfspannung und gleichmäßige Atmung – und erreicht gelassen als Einzige das Ziel.",
+      "script": "Tag eins an den stählernen Barrenholmen: Wer schafft fünfhundert saubere Dips? Ego höhnt: „Ich drücke zweihundert mit Zusatzgewicht!“ – und sackt prompt in die Schultern. Motivation stürmt begeistert los, bricht aber an Tag fünf völlig ausgebrannt ein. Obsession pumpt verbissen durch die Nacht: „Keine Rast!“, bis stechende Sehnen eine Schonpause erzwingen. Ego verzieht das Gesicht. Nur Discipline senkt sich stoisch bis zum rechten Winkel ab. Dip für Dip, kontrolliert und ruhig. Denn echte Kraft entsteht nicht aus hastigem Druck – sondern aus stetiger Haltung.",
+      "edit_plan": [
+        "00:00 - Explosiver 9:16-Einstieg mit Zoom auf die Barren und Texteinblendung der Challenge-Frage.",
+        "00:03 - Schneller Match-Cut auf DAY 5, Split-Screen-Element für Egos Ausstieg und Motivations Erschöpfung.",
+        "00:07 - Dynamischer Lichtwechsel von Tag auf Nacht mit kühlem Color-Grading für Obsessions Zwangspause.",
+        "00:10 - Fokus-Pull auf Disciplines ruhige, stetige Bewegung im goldenen Morgenlicht.",
+        "00:13 - Elegante Zeitlupe beim 500. Dip und sanftes Einblenden der Abschluss-Weisheit ohne visuelle Überladung."
+      ],
+      "sound_plan": [
+        "00:00 - Wuchtiger metallischer Whoosh-Sound, gefolgt von einem treibenden, urbanen Hip-Hop-Beat mit Bass-Groove.",
+        "00:02 - Ego-Stimme mit prahlerischem Unterton, untermalt von einem hohlen Klirren der Gewichtskette.",
+        "00:06 - Dumpfes Abfedern und Ausatmen, als Motivation und Ego scheitern; Beat dünnt kurz rhythmisch aus.",
+        "00:08 - Zischender Atem und leises Sehnen-Reiben bei Obsession, gefolgt von einem entspannenden Pausen-Chime.",
+        "00:12 - Aufsteigender warmer Synth-Akkord, metallischer Klick beim perfekten Lockout von Discipline und inspirierender Schlusston."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-19T03:44:59.967196+00:00"
     }
   ],
   "processed_comments": [],
@@ -479,10 +506,11 @@
       "Ruder-Challenge": 1,
       "Box-Jump-Challenge": 1,
       "Burpee-Challenge": 1,
-      "Kettlebell-Swing-Challenge": 1
+      "Kettlebell-Swing-Challenge": 1,
+      "Dips-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 16
+      "3D-Comic-Shorts": 17
     },
     "styles": {
       "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format. Stilisierte 3D-Charaktere in einer sonnend": 1,
@@ -500,7 +528,8 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein modernes, sonnendurchflutetes Boot": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Train": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein modernes, sonnendurchflutetes Roof": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine lichtdurchflutete, moderne Athlet": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine lichtdurchflutete, moderne Athlet": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine moderne, lichtdurchflutete Calist": 1
     },
     "recent_approaches": [
       {
@@ -614,6 +643,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine lichtdurchflutete, moderne Athletikhalle aus rauem Sichtbeton und warmem Eichenparkett, im Hintergrund große Sprossenfenster mit warmem Sonnenlicht und dezentem Staubschimmer. Vier plastische 3D-Charaktere mit expressiver Mimik, weichen Schatten, Tiefenschärfe und matten Gusseisen-Kettlebells mit leuchtenden Farbmarkierungen.",
         "trend_reason": "Kettlebell-Workouts und funktionelle Kraft-Challenges sind auf YouTube Shorts extrem populär, weil sie Dynamik, Hüftpower und saubere Bewegungskontrolle visuell packend transportieren."
+      },
+      {
+        "episode": 20,
+        "topic": "Dips-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine moderne, lichtdurchflutete Calisthenics-Arena mit polierten Holz- und Betonböden, mattschwarzen Stahlbarren, weichem warmem Gegenlicht und feiner Tiefenschärfe. Vier plastische 3D-Charaktere mit lebendiger Mimik und klaren Signalfarben: Motivation (rot-orange), Ego (violett), Obsession (orange) und Discipline (goldgelb).",
+        "trend_reason": "Dips und Calisthenics-Kraftübungen boomen auf YouTube Shorts durch dynamische Körperbeherrschung und die klare Lektion über Schultergesundheit und kontrollierte Technik."
       }
     ]
   }
