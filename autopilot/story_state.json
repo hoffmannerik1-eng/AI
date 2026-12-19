@@ -1,5 +1,5 @@
 {
-  "episode": 22,
+  "episode": 23,
   "history": [
     {
       "episode": 1,
@@ -540,6 +540,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-19T16:29:48.449158+00:00"
+    },
+    {
+      "episode": 23,
+      "title": "Folge 23: Die Wellen der schweren Taue",
+      "topic": "Battle-Rope-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Battle-Ropes",
+      "trend_reason": "Battle-Rope-Workouts sind visuell extrem spektakulär auf YouTube Shorts und dienen als kraftvolle Metapher für Rhythmus, Atemkontrolle und nachhaltige Ausdauer.",
+      "story": "Vier stilisierte Freunde treten in einer sonnendurchfluteten Industrie-Sporthalle zur 1.000-Battle-Rope-Challenge an. Ego versucht sofort mit maximaler Wucht und unkontrollierten Doppelschlägen zu prahlen, verkrampft in den Schultern und scheidet vor Erschöpfung aus. Motivation verausgabt sich in den ersten Tagen euphorisch, leidet unter brennenden Unterarmen und gibt auf. Obsession peitscht stur die Nächte durch, ignoriert Warnsignale ihrer Gelenke und wird durch Überlastung zu einer heilsamen Erholungspause gezwungen. Nur Discipline setzt auf einen stabilen Stand, kontrollierte Wechselwellen und ruhigen Atem – und erreicht gelassen als Einzige das Ziel.",
+      "script": "Tag eins an den schweren Tauen: Wer schlägt tausend Wellen am Seil? Ego grinst spöttisch: „Ich peitsche den Boden in Stücke!“ – und schlägt wild um sich. Motivation powert jubelnd mit, doch an Tag fünf erlahmen ihre Unterarme – Abbruch! Obsession peitscht verbissen durch die Nacht: „Kein Stillstand!“, bis taube Handgelenke eine Zwangspause fordern. Ego schnappt zitternd nach Luft. Nur Discipline treibt die Taue stoisch im gleichmäßigen Rhythmus voran. Welle für Welle. Denn wahre Wellenkraft braucht keine blinde Wut – sondern stetigen Fluss.",
+      "edit_plan": [
+        "0:00-0:05: Schneller Hook mit Bildsprung auf die vier Taue, ploppende Day-1-Grafik und Zählerstart.",
+        "0:05-0:18: Rasanter Bildwechsel zwischen Egos Hektik und Motivations Einbruch an Tag fünf.",
+        "0:18-0:32: Atmosphärischer Tempowechsel bei Nacht mit Slow-Motion auf Obsessions Zwangspause.",
+        "0:32-0:48: Rhythmisches Schnittmuster im Takt von Disciplines Seilwellen bis zum finalen Zählersprung auf 1.000.",
+        "0:48-0:60: Statische, erhabene Schlusseinstellung mit dezenter Einblendung des finalen Erkenntnissatzes."
+      ],
+      "sound_plan": [
+        "0:00-0:05: Sattes Peitschen schwerer Seile auf Hallenboden, untermalt von einem treibenden Synthie-Puls.",
+        "0:05-0:18: Hechelnder Atem, hektisches Taue-Klatschen und ein dumpfer Bass-Drop beim Ausscheiden von Motivation.",
+        "0:18-0:32: Gedämpfter Hallen-Hall, vereinzeltes Seilrasseln und ein sanftes Ausblenden der Musik zur Zwangspause.",
+        "0:32-0:48: Hypnotischer, gleichmäßiger Rhythmus aus tiefen Basswellen im perfekten Einklang mit den Seilschlägen.",
+        "0:48-0:60: Warmer, triumphaler Akkordklang, gefolgt von sanft ausklingendem Wellenrauschen der Taue."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-19T20:53:25.416516+00:00"
     }
   ],
   "processed_comments": [],
@@ -563,10 +590,11 @@
       "Kettlebell-Swing-Challenge": 1,
       "Dips-Challenge": 1,
       "Wandsitz-Challenge": 1,
-      "Ausfallschritte-Challenge": 1
+      "Ausfallschritte-Challenge": 1,
+      "Battle-Rope-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 19
+      "3D-Comic-Shorts": 20
     },
     "styles": {
       "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format. Stilisierte 3D-Charaktere in einer sonnend": 1,
@@ -587,7 +615,8 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine lichtdurchflutete, moderne Athlet": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine moderne, lichtdurchflutete Calist": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine minimalistische, moderne Outdoor-": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine moderne, sonnendurchflutete Leich": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine moderne, sonnendurchflutete Leich": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete I": 1
     },
     "recent_approaches": [
       {
@@ -722,6 +751,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine moderne, sonnendurchflutete Leichtathletikanlage mit terrakottaroter Tartanbahn, weißen Bahnmarkierungen und weichem Morgenlicht. Plastische 3D-Charaktere mit feinen Gewebetexturen, weichen Schatten, Tiefenschärfe und charakteristischen Signalfarben.",
         "trend_reason": "Walking-Lunges- und Schritt-Challenges sind auf YouTube Shorts extrem reichweitenstark, da sie Ausdauer, Beinkraft und die Notwendigkeit von Regeneration anschaulich demonstrieren."
+      },
+      {
+        "episode": 23,
+        "topic": "Battle-Rope-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete Industriehalle mit poliertem Betonboden, Sichtmauerwerk und warmem Lichteinfall durch hohe Bogenfenster. Plastische 3D-Charaktere mit feinen Texturen, weichen Schatten, Tiefenschärfe und physikalisch akkuraten Seilwellen.",
+        "trend_reason": "Battle-Rope-Workouts sind visuell extrem spektakulär auf YouTube Shorts und dienen als kraftvolle Metapher für Rhythmus, Atemkontrolle und nachhaltige Ausdauer."
       }
     ]
   }
