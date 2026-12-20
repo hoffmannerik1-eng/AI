@@ -1,5 +1,5 @@
 {
-  "episode": 23,
+  "episode": 24,
   "history": [
     {
       "episode": 1,
@@ -567,6 +567,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-19T20:53:25.416516+00:00"
+    },
+    {
+      "episode": 24,
+      "title": "Folge 24: Der Gipfelsturm auf der Matte",
+      "topic": "Mountain-Climber-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Mountain Climbers",
+      "trend_reason": "Mountain Climbers und Core-Challenges trenden auf YouTube Shorts als dynamischer Fitnesstest für Körperbeherrschung und Durchhaltevermögen.",
+      "story": "Vier Freunde stellen sich in einer sonnendurchfluteten Functional-Training-Arena der 1.000-Mountain-Climber-Challenge. Ego prahlt großspurig mit Rekordtempo, verliert sofort die Rumpfspannung und scheidet entkräftet aus. Motivation stürmt enthusiastisch los, brennt jedoch nach wenigen Tagen mit brennenden Schultern aus. Obsession trainiert stur Tag und Nacht ohne Regeneration, bis überlastete Handgelenke eine heilsame Schonpause erzwingen. Discipline hingegen stabilisiert ihren Stütz, zieht die Knie in ruhigem, kraftvollem Rhythmus zur Brust und meistert gelassen die vollen tausend Wiederholungen.",
+      "script": "Tag eins im modernen Functional-Gym: Wer meistert tausend Mountain Climbers? Ego spottet: „Ich sprinte die Wand hoch!“ – und hetzt unkontrolliert los. Motivation zieht begeistert an, doch an Tag fünf streiken ihre Schultern – Abbruch! Obsession pumpt stur durch die Nacht: „Kein Absetzen, Knie zur Brust!“, bis zitternde Handgelenke eine Zwangspause erzwingen. Ego bricht keuchend ein. Nur Discipline treibt die Knie stoisch im gleichmäßigen Rhythmus voran. Tritt für Tritt. Denn wahre Schnellkraft braucht kein wildes Zappeln – sondern saubere, unerschütterliche Kontrolle.",
+      "edit_plan": [
+        "0:00-0:03 Schneller Match-Cut von der Challenge-Frage auf Egos hektischen Knieantritt.",
+        "0:03-0:12 Dynamischer Split-Screen mit hochzählenden Zahlen und Motivations frühem Ausstieg.",
+        "0:12-0:25 Dramatischer Tempowechsel zu Nachtbeleuchtung, schneller Zoom auf Obsessions zitternde Handgelenke.",
+        "0:25-0:42 Glatter Übergang in Zeitlupe zu Disciplines präzisem, rhythmischem Vorwärtstritt.",
+        "0:42-0:55 Triumphaler Zählersprung auf 1.000 mit sanftem Glow und Fokus auf der Kernbotschaft."
+      ],
+      "sound_plan": [
+        "0:00-0:03 Tiefer Bass-Impact gefolgt von einem schnellen Whoosh-Sound beim Start.",
+        "0:03-0:12 Hektisches Quischen von Sportschuhen auf Gummi, kombiniert mit schnellem Klick-Geräusch des Zählers.",
+        "0:12-0:25 Dumpfer Herzschlag-Sound und metallisches Knarren beim Überlastungsstopp von Obsession.",
+        "0:25-0:42 Rhythmisch-ruhiger, kraftvoller Beat im Takt von Disciplines Atem und Schritten.",
+        "0:42-0:55 Warmer, inspirierender Akkordausklang mit dezentem goldenen Klick beim Erreichen der 1.000 Reps."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-20T03:30:26.532463+00:00"
     }
   ],
   "processed_comments": [],
@@ -591,10 +618,11 @@
       "Dips-Challenge": 1,
       "Wandsitz-Challenge": 1,
       "Ausfallschritte-Challenge": 1,
-      "Battle-Rope-Challenge": 1
+      "Battle-Rope-Challenge": 1,
+      "Mountain-Climber-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 20
+      "3D-Comic-Shorts": 21
     },
     "styles": {
       "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format. Stilisierte 3D-Charaktere in einer sonnend": 1,
@@ -616,7 +644,8 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine moderne, lichtdurchflutete Calist": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine minimalistische, moderne Outdoor-": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine moderne, sonnendurchflutete Leich": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete I": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete I": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine futuristische, sonnendurchflutete": 1
     },
     "recent_approaches": [
       {
@@ -758,6 +787,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete Industriehalle mit poliertem Betonboden, Sichtmauerwerk und warmem Lichteinfall durch hohe Bogenfenster. Plastische 3D-Charaktere mit feinen Texturen, weichen Schatten, Tiefenschärfe und physikalisch akkuraten Seilwellen.",
         "trend_reason": "Battle-Rope-Workouts sind visuell extrem spektakulär auf YouTube Shorts und dienen als kraftvolle Metapher für Rhythmus, Atemkontrolle und nachhaltige Ausdauer."
+      },
+      {
+        "episode": 24,
+        "topic": "Mountain-Climber-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine futuristische, sonnendurchflutete Functional-Fitness-Arena mit mattschwarzem Gummiboden, Sichtbetonwänden und warmen Lichtschläuchen. Plastische 3D-Charaktere mit lebendiger Mimik, weicher globaler Ausleuchtung, realistischen Schatten und filmischer Tiefenschärfe.",
+        "trend_reason": "Mountain Climbers und Core-Challenges trenden auf YouTube Shorts als dynamischer Fitnesstest für Körperbeherrschung und Durchhaltevermögen."
       }
     ]
   }
