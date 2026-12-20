@@ -1,5 +1,5 @@
 {
-  "episode": 25,
+  "episode": 26,
   "history": [
     {
       "episode": 1,
@@ -621,6 +621,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-20T11:35:22.807646+00:00"
+    },
+    {
+      "episode": 26,
+      "title": "Folge 26: Der Rhythmus der Sternsprünge",
+      "topic": "Hampelmann-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Jumping Jacks",
+      "trend_reason": "Jumping-Jack- und Cardio-Habit-Challenges erfreuen sich auf YouTube Shorts enormer Beliebtheit, da sie leicht verständlich, hochdynamisch und voller Rhythmus sind.",
+      "story": "Vier Freunde stellen sich in einem lichtdurchfluteten, verglasten Fitness-Atrium der 1.000-Jumping-Jacks-Challenge. Ego prahlt mit wilden Tempo-Ausbrüchen und verliert rasch die Rhythmuskontrolle, ehe Erschöpfung ihn in die Knie zwingt. Motivation feuert anfangs explosive Energie ab, ermüdet jedoch rasch und scheidet früh aus. Obsession springt stur Tag und Nacht ohne Ruhephase durch, bis verkrampfte Wadenmuskeln sie zu einer heilsamen Erholungspause zwingen. Discipline federt stoisch, kontrolliert und leise auf den Fußballen ab und vollendet das Ziel in perfekter Balance.",
+      "script": "Tag eins im sonnigen Fitness-Atrium: Wer meistert tausend Jumping Jacks? Ego höhnt: „Ich springe wie ein Düsenjäger!“ – und wirbelt hektisch los. Motivation hüpft jubelnd an, bricht aber an Tag fünf hechelnd zusammen. Obsession springt verbissen drei Nächte durch: „Kein Stillstand!“, bis zuckende Waden eine Zwangspause erzwingen. Ego sackt entkräftet auf die Knie. Nur Discipline federt stoisch auf den Fußballen ab. Sprung für Sprung, in stetem Rhythmus. Denn echte Sprungkraft braucht keinen Lärm – sondern Geduld.",
+      "edit_plan": [
+        "0:00 - 0:08: Packender Hook mit Kameraschwenk auf die Challenge-Frage und schnellen Split-Screens aller vier Charaktere.",
+        "0:08 - 0:20: Rasante Schnitte auf Egos theatralischen Turbostart und Motivations frühes Ausbrennen.",
+        "0:20 - 0:34: Dramatischer Beleuchtungswechsel zu Obsessions Nachtsession, gefolgt von der heilsamen Zwangspause am Boden.",
+        "0:34 - 0:48: Rhythmisches Zeitraffer-Pacing auf Disciplines gleichmäßige, leise Sprünge mit aufsteigendem Zähler.",
+        "0:48 - 0:60: Epische Slow-Motion beim finalen Sprung auf 1.000, harmonisches Freeze-Frame und Ausblende auf den Lehrsatz."
+      ],
+      "sound_plan": [
+        "0:00 - 0:08: Aufsteigender Whoosh-Effekt, federnde Schuhgeräusche auf Parkett und ein treibender Kick-Beat.",
+        "0:08 - 0:20: Pfeifender Windeffekt bei Egos Überdrehen, gefolgt von einem dumpfen Erschöpfungs-Seufzer Motivations.",
+        "0:20 - 0:34: Düster pulsierender Basslauf, gefolgt von einem leisen Ploppen und Ausatmen bei Obsessions Zwangspause.",
+        "0:34 - 0:48: Rhythmisches, metronomartiges Schuhtippen auf Holz im perfekten Takt der Animation.",
+        "0:48 - 0:60: Warmer, triumphaler Synth-Akkord, glockenheller Zähler-Gong bei 1.000 und sanfter Nachhall zur Schlussbotschaft."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-20T17:21:04.701761+00:00"
     }
   ],
   "processed_comments": [],
@@ -647,10 +674,11 @@
       "Ausfallschritte-Challenge": 1,
       "Battle-Rope-Challenge": 1,
       "Mountain-Climber-Challenge": 1,
-      "Schattenbox-Challenge": 1
+      "Schattenbox-Challenge": 1,
+      "Hampelmann-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 22
+      "3D-Comic-Shorts": 23
     },
     "styles": {
       "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format. Stilisierte 3D-Charaktere in einer sonnend": 1,
@@ -674,7 +702,8 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine moderne, sonnendurchflutete Leich": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete I": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine futuristische, sonnendurchflutete": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Box-L": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Box-L": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiges, sonnendurchflutetes ": 1
     },
     "recent_approaches": [
       {
@@ -830,6 +859,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Box-Loft mit poliertem Holzparkett, mattschwarzen Hängeboxsäcken, Spiegelfronten und warmem goldenem Gegenlicht. Vier plastische 3D-Charaktere mit feinen Texturen, Boxbandagen, weichen Schatten, Tiefenschärfe und charakteristischen Farbpaletten.",
         "trend_reason": "Schattenboxen und Punch-Challenges sind auf YouTube Shorts extrem virale Visualisierungen für Rhythmusgefühl, Koordination und mentale Ausdauer."
+      },
+      {
+        "episode": 26,
+        "topic": "Hampelmann-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiges, sonnendurchflutetes Fitness-Atrium mit warmem Parkettboden, mattschwarzen Stahlstreben und deckenhohen Glasfronten mit Ausblick auf grüne Baumkronen. Vier stilisierte 3D-Charaktere mit plastischer Texturierung, lebendiger Mimik, weicher Umgebungsbeleuchtung und kinoreifer Tiefenschärfe.",
+        "trend_reason": "Jumping-Jack- und Cardio-Habit-Challenges erfreuen sich auf YouTube Shorts enormer Beliebtheit, da sie leicht verständlich, hochdynamisch und voller Rhythmus sind."
       }
     ]
   }
