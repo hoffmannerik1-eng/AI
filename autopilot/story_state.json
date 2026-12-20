@@ -1,5 +1,5 @@
 {
-  "episode": 24,
+  "episode": 25,
   "history": [
     {
       "episode": 1,
@@ -594,6 +594,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-20T03:30:26.532463+00:00"
+    },
+    {
+      "episode": 25,
+      "title": "Folge 25: Der Rhythmus der fliegenden Fäuste",
+      "topic": "Schattenbox-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Schattenboxen",
+      "trend_reason": "Schattenboxen und Punch-Challenges sind auf YouTube Shorts extrem virale Visualisierungen für Rhythmusgefühl, Koordination und mentale Ausdauer.",
+      "story": "Vier stilisierte Freunde wagen in einem sonnendurchfluteten Box-Loft die 1.000-Punches-Challenge. Ego will mit überhasteten Heumachern prahlen, verliert die Balance und bricht früh entkräftet ein. Motivation brennt in den ersten Tagen euphorisch drauflos, verliert jedoch bald die Ausdauer. Obsession boxt verbissen die Nächte durch, ignoriert schmerzende Sehnen und muss eine heilsame Zwangspause einlegen. Discipline hingegen wahrt eine saubere Deckung, arbeitet präzise aus der Hüftrotation und vollendet gelassen als Einzige die tausend Schläge.",
+      "script": "Tag eins im sonnigen Box-Loft: Wer landet tausend präzise Schläge? Ego spottet: „Ich haue jeden Sandsack mit einem Hieb um!“ – und schlägt wild um sich. Motivation feuert explosive Kombinationen ab, doch an Tag fünf erlahmt ihre Kraft. Obsession boxt verbissen durch die Nacht: „Keine Deckung senken!“, bis stechende Handgelenke eine Zwangspause erzwingen. Ego taumelt erschöpft zu Boden. Nur Discipline hält stoisch die Doppeldeckung. Schlag für Schlag, kontrolliert aus der Hüfte. Denn wahre Schlagkraft braucht kein blindes Dreschen – sondern Fokus und Rhythmus.",
+      "edit_plan": [
+        "0:00-0:06: Dynamischer Einstieg mit hartem Beat, schneller Zoom auf Egos übermütigen Schwung und Day-1-Counter.",
+        "0:06-0:18: Schneller Peitschenschnitt auf Tag 5, Zeitraffer-Effekt bei den Schlägen, Motivations Schultern sinken ab.",
+        "0:18-0:34: Atmosphärischer Schnitt zur Nachtszene, Nahaufnahme von Obsessions zitternden Handgelenken, Stoppuhr-Grafik leuchtet rot auf.",
+        "0:34-0:48: Ruhiger, filmischer Kameraschwenk um Disciplines geschmeidige Rotationsbewegung, Sound sync mit jedem Stoß.",
+        "0:48-0:60: Slow-Motion-Treffer auf die 1.000-Marke, warmer golden Glow-Effekt und eleganter Ausklang mit Kernbotschaft."
+      ],
+      "sound_plan": [
+        "0:00-0:06: Wuchtiger Sub-Drop gepaart mit zischenden Fausthieben durch die Luft und einem energiegeladenen Trap-Percussion-Beat.",
+        "0:06-0:18: Schneller werdender Rhythmus mit metallischem Zähler-Tickern und dumpfem Keuchen bei Egos Fehlschlägen.",
+        "0:18-0:34: Plötzlicher Filter-Downshift, gedämpfter Herzschlag-Sound und ein knisternder Schmerz-Akkord bei Obsessions Stop.",
+        "0:34-0:48: Klarer, harmonischer Synth-Puls, rhythmisch synchronisierte 'Whoosh'-Effekte bei Disciplines präzisen Geraden.",
+        "0:48-0:60: Befreiender, warmer Gong-Sound mit hellem Chimes-Finish und hallendem Ausklang der Musik."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-20T11:35:22.807646+00:00"
     }
   ],
   "processed_comments": [],
@@ -619,10 +646,11 @@
       "Wandsitz-Challenge": 1,
       "Ausfallschritte-Challenge": 1,
       "Battle-Rope-Challenge": 1,
-      "Mountain-Climber-Challenge": 1
+      "Mountain-Climber-Challenge": 1,
+      "Schattenbox-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 21
+      "3D-Comic-Shorts": 22
     },
     "styles": {
       "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format. Stilisierte 3D-Charaktere in einer sonnend": 1,
@@ -645,7 +673,8 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine minimalistische, moderne Outdoor-": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine moderne, sonnendurchflutete Leich": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete I": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine futuristische, sonnendurchflutete": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine futuristische, sonnendurchflutete": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Box-L": 1
     },
     "recent_approaches": [
       {
@@ -794,6 +823,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine futuristische, sonnendurchflutete Functional-Fitness-Arena mit mattschwarzem Gummiboden, Sichtbetonwänden und warmen Lichtschläuchen. Plastische 3D-Charaktere mit lebendiger Mimik, weicher globaler Ausleuchtung, realistischen Schatten und filmischer Tiefenschärfe.",
         "trend_reason": "Mountain Climbers und Core-Challenges trenden auf YouTube Shorts als dynamischer Fitnesstest für Körperbeherrschung und Durchhaltevermögen."
+      },
+      {
+        "episode": 25,
+        "topic": "Schattenbox-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Box-Loft mit poliertem Holzparkett, mattschwarzen Hängeboxsäcken, Spiegelfronten und warmem goldenem Gegenlicht. Vier plastische 3D-Charaktere mit feinen Texturen, Boxbandagen, weichen Schatten, Tiefenschärfe und charakteristischen Farbpaletten.",
+        "trend_reason": "Schattenboxen und Punch-Challenges sind auf YouTube Shorts extrem virale Visualisierungen für Rhythmusgefühl, Koordination und mentale Ausdauer."
       }
     ]
   }
