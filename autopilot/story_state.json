@@ -1,5 +1,5 @@
 {
-  "episode": 26,
+  "episode": 27,
   "history": [
     {
       "episode": 1,
@@ -648,6 +648,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-20T17:21:04.701761+00:00"
+    },
+    {
+      "episode": 27,
+      "title": "Folge 27: Der Rhythmus der stählernen Mitte",
+      "topic": "Crunches-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Crunches",
+      "trend_reason": "Core- und Sixpack-Challenges gehören zu den meistgesuchten Fitness- und Neujahrs-Trends auf YouTube Shorts und bieten starke visuelle Kontraste zwischen unsauberem Reißen und stoischer Kontrolle.",
+      "story": "Vier Freunde stellen sich in einem lichtdurchfluteten Pilates- und Core-Loft der 1.000-Crunches-Challenge. Ego will mit schnellen, unsauberen Hebelbewegungen am Nacken glänzen, erleidet prompt Verspannungen und scheidet früh aus. Motivation brennt nach euphorischem Beginn an Tag fünf kraftlos aus. Obsession trainiert stur die Nächte durch ohne Muskelentspannung, bis ein krampfartiger Muskeltonus sie zu einer heilsamen Erholungspause zwingt. Nur Discipline rollt die Wirbelsäule achtsam Segment für Segment auf, atmet ruhig aus der Bauchdecke und meistert gelassen die vollen tausend Wiederholungen.",
+      "script": "Tag eins im sonnigen Core-Studio: Wer knackt tausend saubere Crunches? Ego prahlt: „Ich ziehe die Dinger mit Nackenzug durch!“ – und reißt hektisch am Nacken. Motivation rollt begeistert an, bricht aber an Tag fünf entkräftet ein. Obsession pumpt verbissen durch die Nacht: „Kein Entspannen!“, bis stechende Krämpfe eine Zwangspause erzwingen. Ego stöhnt frustriert. Nur Discipline rollt sich stoisch Wirbel für Wirbel ein. Crunch für Crunch, kontrolliert und ruhig. Denn echte Kernkraft braucht kein Reißen – sondern präzise Haltung.",
+      "edit_plan": [
+        "0:00 - 0:03: Dynamischer Vertikal-Zoom aus der Vogelperspektive auf die Matten mit Einblendung der Challenge-Frage.",
+        "0:03 - 0:13: Schneller Schnittwechsel zwischen Egos unsauberem Rucken und Motivations rasantem Beginn; Zähler klettern rasant.",
+        "0:13 - 0:24: Zeitraffer-Übergang zu Tag 5 und Tag 15 mit Sound-Stopp, als Motivation und Ego aussteigen; dramatischer Freeze bei Obsessions Krampf.",
+        "0:24 - 0:38: Rhythmische Montage von Disciplines kontrollierter Bewegung im Wechsel Tag/Nacht mit stetigem Zähler-Tick.",
+        "0:38 - 0:50: Sanfter Dolly-Zoom auf Discipline beim finalen Tausender-Meilenstein, gefolgt von einer klaren Schlusseinblendung."
+      ],
+      "sound_plan": [
+        "0:00 - 0:03: Eingängiger Whoosh-Sound mit einem tiefen, dumpfen Synth-Bass-Puls zur Eröffnung.",
+        "0:03 - 0:13: Rhythmisches Matten-Klopfen, mechanisches Zähler-Klicken und ein überhebliches Lachen von Ego.",
+        "0:13 - 0:24: Dumpfer 'Thud'-Effekt bei Motivations Abbruch und ein schriller kleiner Warning-Chime bei Obsessions Muskelkrampf.",
+        "0:24 - 0:38: Ruhiges, rhythmisches Ein- und Ausatmen synchron zur Bewegung, untermalt von einem warmen, pulsierenden Lo-Fi-Beat.",
+        "0:38 - 0:50: Heller, metallisch-warmer Glocken-Akkord beim Erreichen der 1.000er-Marke, sanftes Ausklingen der Musik."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-20T21:06:32.592111+00:00"
     }
   ],
   "processed_comments": [],
@@ -675,10 +702,11 @@
       "Battle-Rope-Challenge": 1,
       "Mountain-Climber-Challenge": 1,
       "Schattenbox-Challenge": 1,
-      "Hampelmann-Challenge": 1
+      "Hampelmann-Challenge": 1,
+      "Crunches-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 23
+      "3D-Comic-Shorts": 24
     },
     "styles": {
       "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format. Stilisierte 3D-Charaktere in einer sonnend": 1,
@@ -703,7 +731,7 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete I": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine futuristische, sonnendurchflutete": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Box-L": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiges, sonnendurchflutetes ": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiges, sonnendurchflutetes ": 2
     },
     "recent_approaches": [
       {
@@ -866,6 +894,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiges, sonnendurchflutetes Fitness-Atrium mit warmem Parkettboden, mattschwarzen Stahlstreben und deckenhohen Glasfronten mit Ausblick auf grüne Baumkronen. Vier stilisierte 3D-Charaktere mit plastischer Texturierung, lebendiger Mimik, weicher Umgebungsbeleuchtung und kinoreifer Tiefenschärfe.",
         "trend_reason": "Jumping-Jack- und Cardio-Habit-Challenges erfreuen sich auf YouTube Shorts enormer Beliebtheit, da sie leicht verständlich, hochdynamisch und voller Rhythmus sind."
+      },
+      {
+        "episode": 27,
+        "topic": "Crunches-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiges, sonnendurchflutetes Core- und Pilates-Loft mit hellem Parkett, bodentiefen Panoramafenstern mit Blick auf eine begrünte Dachterrasse, minimalistischen Trainingsmatten und weicher Umgebungsbeleuchtung. Vier plastisch modellierte 3D-Charaktere mit lebendiger Mimik, feinen Stofftexturen und leuchtenden Farbakzenten.",
+        "trend_reason": "Core- und Sixpack-Challenges gehören zu den meistgesuchten Fitness- und Neujahrs-Trends auf YouTube Shorts und bieten starke visuelle Kontraste zwischen unsauberem Reißen und stoischer Kontrolle."
       }
     ]
   }
