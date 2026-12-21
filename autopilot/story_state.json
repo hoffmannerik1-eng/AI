@@ -1,5 +1,5 @@
 {
-  "episode": 27,
+  "episode": 28,
   "history": [
     {
       "episode": 1,
@@ -675,6 +675,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-20T21:06:32.592111+00:00"
+    },
+    {
+      "episode": 28,
+      "title": "Folge 28: Der Rhythmus der stählernen Waden",
+      "topic": "Wadenheben-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Wadenheben",
+      "trend_reason": "Waden- und Unterschenkel-Challenges boomen auf YouTube Shorts als virale Fitness-Metaphern für Sprungkraft, Stabilität und tägliche Ausdauer.",
+      "story": "Vier stilisierte Freunde treten an den monumentalen Natursteinstufen eines sonnigen Athletik-Parks zur 1.000-Wadenheber-Challenge an. Ego prahlt mit Zusatzgewichten und federt unsauber aus den Bändern, bis schwere Überlastung ihn stoppt. Motivation startet enthusiastisch, scheidet jedoch nach wenigen Tagen mit brennenden Sehnen aus. Obsession trainiert verbissen nachts ohne Fersenabsenkung weiter, bis plötzliche Wadenkrämpfe eine heilsame Erholungspause erzwingen. Nur Discipline achtet auf den vollen Bewegungsumfang, eine kontrollierte Dehnung auf der Stufenkante und gleichmäßiges Tempo – und meistert gelassen die vollen tausend Wiederholungen.",
+      "script": "Tag eins auf den Trainingsstufen: Wer meistert tausend saubere Wadenheber? Ego spottet: „Ich wippe locker mit Extragewicht durch!“ – und bounct hektisch los. Motivation federt begeistert an, bricht aber an Tag sechs mit brennenden Fesseln ein. Obsession pumpt stur durch die Nacht: „Kein Absenken der Fersen!“, bis stechende Krämpfe eine Zwangspause erzwingen. Ego sackt zittrig zusammen. Nur Discipline drückt sich stoisch über den vollen Radius nach oben. Wiederholung für Wiederholung. Denn wahre Sprungkraft wächst nicht im Rausch – sondern durch stetige Geduld.",
+      "edit_plan": [
+        "00:00 - 00:03: Dynamischer Einstieg mit Kameraschwenk über die Steinstufen, Overlay der Frage 'Wer knackt 1.000 Wadenheber?' und Tageszähler DAY 1.",
+        "00:03 - 00:15: Schnelle Jump-Cuts zwischen Egos hektischem Bouncen und Motivations euphorischem Antritt, animierte Zähleranzeigen steigen an.",
+        "00:15 - 00:28: Rasanter Übergang zu Tag 6 und Tag 12: Split-Screen zeigt Motivations Ausstieg und Obsessions verbissenen Nachttanz bis zum Krampf-Stopp.",
+        "00:28 - 00:45: Fokussierte Zeitlupe auf Disciplines saubere Fußstellung an der Stufenkante, kontinuierliches Ticken des goldenen Zählers.",
+        "00:45 - 00:58: Triumphales Einrasten der Zahl 1.000 bei Sonnenaufgang, Zoom-In auf Disciplines gelassenes Gesicht und kraftvoller Schlussakzent."
+      ],
+      "sound_plan": [
+        "00:00 - 00:05: Einleitender perkussiver Beat mit rhythmischem Steptanz-Klick auf Naturstein.",
+        "00:05 - 00:18: Schneller werdender Electro-Puls mit hohlen Rebound-Sounds für Egos unruhige Sprünge.",
+        "00:18 - 00:30: Gedämpfter Low-Pass-Filter mit dumpfem Pochen und scharfem, metallischem 'Snap'-Sound bei Obsessions Krampf.",
+        "00:30 - 00:48: Warmer, stoischer Synth-Bassline im 4/4-Takt, synchron zu jedem Auf- und Abdrücken von Discipline.",
+        "00:48 - 00:58: Glänzender, erhebender Akkord mit hellem Glockenschlag beim Erreichen der 1.000 Wiederholungen."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-21T03:48:37.795385+00:00"
     }
   ],
   "processed_comments": [],
@@ -703,10 +730,11 @@
       "Mountain-Climber-Challenge": 1,
       "Schattenbox-Challenge": 1,
       "Hampelmann-Challenge": 1,
-      "Crunches-Challenge": 1
+      "Crunches-Challenge": 1,
+      "Wadenheben-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 24
+      "3D-Comic-Shorts": 25
     },
     "styles": {
       "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format. Stilisierte 3D-Charaktere in einer sonnend": 1,
@@ -731,7 +759,7 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete I": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine futuristische, sonnendurchflutete": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Box-L": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiges, sonnendurchflutetes ": 2
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiges, sonnendurchflutetes ": 3
     },
     "recent_approaches": [
       {
@@ -901,6 +929,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiges, sonnendurchflutetes Core- und Pilates-Loft mit hellem Parkett, bodentiefen Panoramafenstern mit Blick auf eine begrünte Dachterrasse, minimalistischen Trainingsmatten und weicher Umgebungsbeleuchtung. Vier plastisch modellierte 3D-Charaktere mit lebendiger Mimik, feinen Stofftexturen und leuchtenden Farbakzenten.",
         "trend_reason": "Core- und Sixpack-Challenges gehören zu den meistgesuchten Fitness- und Neujahrs-Trends auf YouTube Shorts und bieten starke visuelle Kontraste zwischen unsauberem Reißen und stoischer Kontrolle."
+      },
+      {
+        "episode": 28,
+        "topic": "Wadenheben-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiges, sonnendurchflutetes Outdoor-Amphitheater mit monolithischen Werksteinstufen über einer urbanen Skyline. Weiche globale Beleuchtung, greifbare Oberflächentexturen, Tiefenschärfe, filmische Lichtbrechungen und ausdrucksstarke 3D-Figuren.",
+        "trend_reason": "Waden- und Unterschenkel-Challenges boomen auf YouTube Shorts als virale Fitness-Metaphern für Sprungkraft, Stabilität und tägliche Ausdauer."
       }
     ]
   }
