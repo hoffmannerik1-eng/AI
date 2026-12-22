@@ -1,5 +1,5 @@
 {
-  "episode": 30,
+  "episode": 31,
   "history": [
     {
       "episode": 1,
@@ -756,6 +756,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-22T00:19:12.521964+00:00"
+    },
+    {
+      "episode": 31,
+      "title": "Folge 31: Motivation vs Ego vs Obsession vs Discipline",
+      "topic": "Disziplin, Motivation, Ego und Obsession",
+      "format": "Cinematic 3D Animation Story",
+      "challenge": "WANDERN",
+      "trend_reason": "Eigenständige Folge im festgelegten Vergleichsformat.",
+      "story": "Vier Kräfte betreten die Bühne – und heute wartet wandern! Motivation ruft: \"Los, das schaffen wir!\" Doch nach dem ersten Rückschlag wird es still. Ego knurrt: \"Ich gebe niemals auf!\" Obsession will immer weiter, bis Discipline sie stoppt: \"Pause machen ist auch Stärke.\" Dann kommt die Wendung: Nicht der lauteste Start gewinnt, sondern wer klug und regelmäßig weitermacht!",
+      "script": "Vier Kräfte betreten die Bühne – und heute wartet wandern! Motivation ruft: \"Los, das schaffen wir!\" Doch nach dem ersten Rückschlag wird es still. Ego knurrt: \"Ich gebe niemals auf!\" Obsession will immer weiter, bis Discipline sie stoppt: \"Pause machen ist auch Stärke.\" Dann kommt die Wendung: Nicht der lauteste Start gewinnt, sondern wer klug und regelmäßig weitermacht!",
+      "edit_plan": [
+        "Sofortiger DAY-1-Hook mit Timer und Challenge-Frage",
+        "Vier Figuren nebeneinander, farbige Lichtkegel",
+        "Schnelle Tageswechsel und animierte Zähler",
+        "Spannender Vergleich kurz vor dem Ende",
+        "Discipline-Reveal und klare Schlussbotschaft"
+      ],
+      "sound_plan": [
+        "Tiefer atmosphärischer Auftakt",
+        "Leises rhythmisches Original-Ticken",
+        "Steigernder Original-Beat",
+        "Kurzer Spannungs-Whoosh",
+        "Ruhiger kraftvoller Abschlussklang"
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-22T06:35:53.706179+00:00"
     }
   ],
   "processed_comments": [],
@@ -786,11 +813,11 @@
       "Hampelmann-Challenge": 1,
       "Crunches-Challenge": 1,
       "Wadenheben-Challenge": 1,
-      "Disziplin, Motivation, Ego und Obsession": 2
+      "Disziplin, Motivation, Ego und Obsession": 3
     },
     "formats": {
       "3D-Comic-Shorts": 25,
-      "Cinematic 3D Animation Story": 2
+      "Cinematic 3D Animation Story": 3
     },
     "styles": {
       "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format. Stilisierte 3D-Charaktere in einer sonnend": 1,
@@ -816,7 +843,7 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine futuristische, sonnendurchflutete": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Box-L": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiges, sonnendurchflutetes ": 3,
-      "Cinematischer 3D-Animationsfilm-Look: stilisierte dreidimensional wirkende Figuren mit ausdrucksstar": 2
+      "Cinematischer 3D-Animationsfilm-Look: stilisierte dreidimensional wirkende Figuren mit ausdrucksstar": 3
     },
     "recent_approaches": [
       {
@@ -1003,6 +1030,13 @@
       },
       {
         "episode": 30,
+        "topic": "Disziplin, Motivation, Ego und Obsession",
+        "format": "Cinematic 3D Animation Story",
+        "style": "Cinematischer 3D-Animationsfilm-Look: stilisierte dreidimensional wirkende Figuren mit ausdrucksstarken Gesichtern, plastischen Materialien, weichen Schatten, volumetrischem Licht, Tiefenschärfe und farbigen Filmsets. Vertikales 9:16-Video.",
+        "trend_reason": "Eigenständige Folge im festgelegten Vergleichsformat."
+      },
+      {
+        "episode": 31,
         "topic": "Disziplin, Motivation, Ego und Obsession",
         "format": "Cinematic 3D Animation Story",
         "style": "Cinematischer 3D-Animationsfilm-Look: stilisierte dreidimensional wirkende Figuren mit ausdrucksstarken Gesichtern, plastischen Materialien, weichen Schatten, volumetrischem Licht, Tiefenschärfe und farbigen Filmsets. Vertikales 9:16-Video.",
