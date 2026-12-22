@@ -1,5 +1,5 @@
 {
-  "episode": 31,
+  "episode": 32,
   "history": [
     {
       "episode": 1,
@@ -783,6 +783,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-22T06:35:53.706179+00:00"
+    },
+    {
+      "episode": 32,
+      "title": "Folge 32: Der Halt an der steilen Wand",
+      "topic": "Bouldern-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Bouldern",
+      "trend_reason": "Bouldern und Kletter-Challenges boomen auf Social Media als packende Metaphern für Problemlösungskompetenz, mentale Stärke und Achtsamkeit.",
+      "story": "Vier stilisierte Freunde treten in einer lichtdurchfluteten, modernen Boulderhalle zur 100-Routen-Challenge an. Ego prahlt großspurig mit riskanten Sprungbewegungen (Dynos) ohne Aufwärmen, verfehlt den Griff und stürzt unsanft in die Weichbodenmatte. Motivation powert in den ersten Tagen mit purem Übermut, scheidet jedoch bald mit brennenden Unterarmen und Fingerkrämpfen aus. Obsession klettert verbissen Tag und Nacht durch den Schmerz, ignoriert offene Haut und wird durch Überlastung zu einer heilsamen Erholungspause gezwungen. Nur Discipline setzt auf saubere Fußtechnik, körperschonende Schwerpunktverlagerung und ruhigen Atem – und meistert gelassen alle hundert Routen bis zum finalen Top-Out.",
+      "script": "Tag eins an der gewaltigen Boulderwand: Wer bezwingt hundert schwere Kletterrouten? Ego prahlt: „Ich springe mit einem Dyno zur Spitze!“ – und stürzt prompt in die Matte. Motivation klettert voller Euphorie los, doch an Tag fünf brennen ihre Unterarme – Ausstieg! Obsession klammert stur durch die Nacht: „Kein Loslassen!“, bis zitternde Finger eine Schonpause erzwingen. Nur Discipline wählt stoisch präzise Tritte, Griff um Griff. Denn echte Kletterkunst braucht keine Hektik – sondern Balance und Bedacht.",
+      "edit_plan": [
+        "0:00 - 0:12: Schneller Zoom auf die gigantische Boulderwand, Hook-Frage eingeblendet, dynamischer Kameraschwenk auf Egos missglückten Sprung.",
+        "0:12 - 0:26: Schneller Schnitt zu Tag 5, Zeitraffer-Klettern von Motivation mit Fokus auf brennende Finger und Zähler-Update.",
+        "0:26 - 0:40: Dramatischer Beleuchtungswechsel auf Nachtlicht, Zeitlupe auf Obsessions zitternde Hände und abrupte Landung auf der Matte.",
+        "0:40 - 0:52: Fließende Kamerafahrt hinter Discipline empor, stetige Zähler-Animation springt präzise auf 100.",
+        "0:52 - 1:00: Nahaufnahme auf Disciplines zufriedenes Gesicht am Top-Griff, Ausblenden mit prägnantem Schlussakkord."
+      ],
+      "sound_plan": [
+        "0:00 - 0:12: Packender Hip-Hop-Beat mit energischem Klatschen von Kreidehänden und dumpfem Aufprall auf der Weichbodenmatte.",
+        "0:12 - 0:26: Antreibende Synthesizer-Melodie, untermalt von hechelndem Atem und reibendem Schuhgummi an der Wand.",
+        "0:26 - 0:40: Tiefes, dumpfes Pulsieren, metallisches Klicken von Karabinern und das Geräusch abrutschender Fingerspitzen.",
+        "0:40 - 0:52: Ruhiger, harmonischer Lo-Fi-Beat mit sanftem Griff-Feedback und stetigem, kontrolliertem Ausatmen.",
+        "0:52 - 1:00: Klarer, warmer Abschlussgong mit sanft ausklingendem Nachhall bei Erreichen des Ziels."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-22T18:43:13.072254+00:00"
     }
   ],
   "processed_comments": [],
@@ -813,10 +840,11 @@
       "Hampelmann-Challenge": 1,
       "Crunches-Challenge": 1,
       "Wadenheben-Challenge": 1,
-      "Disziplin, Motivation, Ego und Obsession": 3
+      "Disziplin, Motivation, Ego und Obsession": 3,
+      "Bouldern-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 25,
+      "3D-Comic-Shorts": 26,
       "Cinematic 3D Animation Story": 3
     },
     "styles": {
@@ -843,7 +871,8 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine futuristische, sonnendurchflutete": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Box-L": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiges, sonnendurchflutetes ": 3,
-      "Cinematischer 3D-Animationsfilm-Look: stilisierte dreidimensional wirkende Figuren mit ausdrucksstar": 3
+      "Cinematischer 3D-Animationsfilm-Look: stilisierte dreidimensional wirkende Figuren mit ausdrucksstar": 3,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine moderne, weitläufige Boulder- und": 1
     },
     "recent_approaches": [
       {
@@ -1041,6 +1070,13 @@
         "format": "Cinematic 3D Animation Story",
         "style": "Cinematischer 3D-Animationsfilm-Look: stilisierte dreidimensional wirkende Figuren mit ausdrucksstarken Gesichtern, plastischen Materialien, weichen Schatten, volumetrischem Licht, Tiefenschärfe und farbigen Filmsets. Vertikales 9:16-Video.",
         "trend_reason": "Eigenständige Folge im festgelegten Vergleichsformat."
+      },
+      {
+        "episode": 32,
+        "topic": "Bouldern-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine moderne, weitläufige Boulder- und Kletterhalle mit geometrischen Wandstrukturen, bunten Klettergriffen, warmem Oberlicht und weichen Schatten. Vier stilisierte, plastische Charaktere mit ausdrucksstarker Mimik, Kreidestaub-Partikeln in der Luft und kinoreifer Tiefenschärfe.",
+        "trend_reason": "Bouldern und Kletter-Challenges boomen auf Social Media als packende Metaphern für Problemlösungskompetenz, mentale Stärke und Achtsamkeit."
       }
     ]
   }
