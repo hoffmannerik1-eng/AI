@@ -1,5 +1,5 @@
 {
-  "episode": 33,
+  "episode": 34,
   "history": [
     {
       "episode": 1,
@@ -837,6 +837,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-23T04:45:23.657286+00:00"
+    },
+    {
+      "episode": 34,
+      "title": "Folge 34: Die Kunst des vertikalen Halts",
+      "topic": "Handstand-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Handstand an der Wand",
+      "trend_reason": "Handstand- und Calisthenics-Challenges zählen auf YouTube Shorts zu den optisch faszinierendsten und viralsten Fitnesstrends für Körperbeherrschung.",
+      "story": "Vier Freunde stellen sich in einer sonnendurchfluteten Calisthenics-Akademie an einer Sichtbetonwand der 300-Sekunden-Handstand-Challenge. Ego will mit einarmigem Freistehen protzen und stürzt sofort ab. Motivation startet mit überschäumendem Jubel, bricht aber an Tag fünf mit brennenden Schultern ein. Obsession trainiert stur die Nächte durch ohne Handgelenksentlastung, bis Taubheitsgefühle eine heilsame Schonpause erzwingen. Nur Discipline spannt ihren Körper wie eine goldene Säule auf, atmet ruhig und meistert gelassen die vollen dreihundert Sekunden.",
+      "script": "Tag eins an der Trainingswand: Wer meistert dreihundert Sekunden Handstand? Ego höhnt: „Ich stehe frei auf einer Hand!“ – und kippt krachend um. Motivation schwingt jubelnd hoch, bricht aber an Tag fünf mit brennenden Schultern ein. Obsession drückt verbissen Tag und Nacht gegen den Stein: „Niemals absetzen!“, bis taube Handgelenke eine Zwangspause erzwingen. Ego stöhnt frustriert. Nur Discipline stützt sich stoisch im lotrechten Stand. Sekunde um Sekunde. Denn wahre Balance braucht kein wildes Aufbäumen – sondern ruhige, stetige Zentrierung.",
+      "edit_plan": [
+        "0:00-0:12 Schneller, energetischer Einstieg mit Frage-Hook, Egos arrogantem Fehlstart und visuellem Mattensturz.",
+        "0:12-0:25 Rascher Schnitt zu Tag 5, Motivations zittriger Einbruch und erster animierter Zählersprung.",
+        "0:25-0:38 Düsterer Beleuchtungswechsel zu Tag 15, dramatischer Zoom auf Obsessions überlastete Handgelenke und Zwangspause.",
+        "0:38-0:50 Eleganter Übergang ins warme Sonnenlicht von Tag 30, stetiger Zähleranstieg bei Discipline.",
+        "0:50-0:60 Großaufnahme auf Disciplines meisterhaften Finish-Stand, Ausklang der Musik und prägnante Schlusspointe."
+      ],
+      "sound_plan": [
+        "0:00-0:12 Treibender, perkussiver Synth-Beat, gefolgt von einem dumpfen Comic-Aufprall, als Ego auf die Matte purzelt.",
+        "0:12-0:25 Hektisches Keuchen von Motivation, untermalt von einem sirrenden Ton für nachlassende Rumpfspannung.",
+        "0:25-0:38 Dumpfe, metallische Nachtbässe und ein knirschender Soundeffekt, gefolgt von einer dramatischen Stillepause bei Obsessions Stopp.",
+        "0:38-0:50 Sanft ansteigender, warmer Akkord mit harmonischem Metronom-Tick für Disciplines stetige Sekunden.",
+        "0:50-0:60 Feierlicher, sonorer Gong-Akzent bei Erreichen der 300 Sekunden mit hallendem, warmem Raumklang."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-23T13:05:26.424558+00:00"
     }
   ],
   "processed_comments": [],
@@ -869,10 +896,11 @@
       "Wadenheben-Challenge": 1,
       "Disziplin, Motivation, Ego und Obsession": 3,
       "Bouldern-Challenge": 1,
-      "Sonnengruß-Challenge": 1
+      "Sonnengruß-Challenge": 1,
+      "Handstand-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 27,
+      "3D-Comic-Shorts": 28,
       "Cinematic 3D Animation Story": 3
     },
     "styles": {
@@ -901,7 +929,8 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiges, sonnendurchflutetes ": 3,
       "Cinematischer 3D-Animationsfilm-Look: stilisierte dreidimensional wirkende Figuren mit ausdrucksstar": 3,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine moderne, weitläufige Boulder- und": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchflutetes Teakholz-Pavil": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchflutetes Teakholz-Pavil": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine minimalistische, moderne Athletik": 1
     },
     "recent_approaches": [
       {
@@ -1113,6 +1142,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchflutetes Teakholz-Pavillondeck vor einem asiatisch inspirierten Zengarten mit sanftem Wasserlauf, Bambusstauden und weichem Morgenlicht. Weiche globale Beleuchtung, cinematische Tiefenschärfe, plastische Texturen und vier wiedererkennbare 3D-Figuren mit ausdrucksstarker Mimik und klaren Leuchtfarben.",
         "trend_reason": "Yoga-, Mobility- und Mindset-Challenges erfreuen sich auf YouTube Shorts enormer Beliebtheit als visuelle Metapher für Fokus und innere Ruhe."
+      },
+      {
+        "episode": 34,
+        "topic": "Handstand-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine minimalistische, moderne Athletikhalle mit hellem Parkett und einer monumentalen glatten Sichtbetonwand. Warmes Sonnenlicht bricht durch riesige Industriefenster, wirft realistische Lichtkanten und volumetrische Strahlen. Vier plastische, stilisierte 3D-Figuren mit ausdrucksstarken Gesichtern und klaren Farbidentitäten, filmische Tiefenschärfe und dynamische Kamerafahrten.",
+        "trend_reason": "Handstand- und Calisthenics-Challenges zählen auf YouTube Shorts zu den optisch faszinierendsten und viralsten Fitnesstrends für Körperbeherrschung."
       }
     ]
   }
