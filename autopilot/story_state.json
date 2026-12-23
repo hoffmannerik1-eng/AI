@@ -1,5 +1,5 @@
 {
-  "episode": 32,
+  "episode": 33,
   "history": [
     {
       "episode": 1,
@@ -810,6 +810,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-22T18:43:13.072254+00:00"
+    },
+    {
+      "episode": 33,
+      "title": "Folge 33: Der Fluss des Sonnengrußes",
+      "topic": "Sonnengruß-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Sonnengrüße",
+      "trend_reason": "Yoga-, Mobility- und Mindset-Challenges erfreuen sich auf YouTube Shorts enormer Beliebtheit als visuelle Metapher für Fokus und innere Ruhe.",
+      "story": "Vier stilisierte Freunde treten auf einem weitläufigen Teakholz-Deck vor einem idyllischen Bambusgarten zur 500-Sonnengruß-Challenge an. Ego prahlt mit halsbrecherischem Tempo und schmerzhaftem Hohlkreuz, verkrampft im Lendenwirbelbereich und muss früh aufgeben. Motivation brennt in den ersten Tagen ihr ganzes Feuer ab, ermüdet jedoch rasch und gibt auf. Obsession übt verbissen ohne Erholung nachts im Mondschein weiter, bis überlastete Sehnen in den Handgelenken eine heilsame Schonpause erzwingen. Nur Discipline koppelt jede Bewegung an einen tiefen, ruhigen Atem, wahrt eine saubere Ausrichtung und meistert gelassen die vollen fünfhundert Runden.",
+      "script": "Tag eins auf dem sonnigen Holzdeck: Wer meistert fünfhundert fließende Sonnengrüße? Ego spottet: „Ich reiße hundert Runden im Sekundentakt ab!“ – und verkrampft sofort im Hohlkreuz. Motivation powert begeistert an, bricht aber an Tag fünf entkräftet ein. Obsession trainiert stur die Nächte durch: „Keine Atmung, nur Tempo!“, bis brennende Handgelenke eine Zwangspause erzwingen. Nur Discipline fließt stoisch von Atemzug zu Atemzug. Runde um Runde. Denn wahre Beweglichkeit entsteht nicht durch Gewalt – sondern durch bewusste Harmonie.",
+      "edit_plan": [
+        "0:00 - 0:03: Rasanter Zoom-In auf das sonnige Deck, Einblendung von DAY 1 und Challenge-Frage.",
+        "0:03 - 0:13: Peitschen-Schwenk auf Egos überhastete Pose und Motivations schnellen Erschöpfungsmoment.",
+        "0:13 - 0:24: Kameraschnitt in die Nacht-Atmosphäre mit Fokus auf Obsessions schmerzhafte Zwangspause.",
+        "0:24 - 0:38: Ruhige, gleitende Kamerafahrt um Discipline, Zähler springt rhythmisch auf 500.",
+        "0:38 - 0:45: Schärfentiefe-Nahaufnahme von Disciplines zentriertem Gesicht, Ausblenden der Schlusspointe."
+      ],
+      "sound_plan": [
+        "0:00 - 0:03: Heller Bambus-Klangstab gepaart mit einem tiefen, einladenden Gong-Auftakt.",
+        "0:03 - 0:13: Hektisches Stoffrascheln und ein dumpfer Aufprall-Soundeffekt bei Egos Verkrampfung.",
+        "0:13 - 0:24: Düster pulsierender Basston und das Knarzen von Holz bei Obsessions Stopp.",
+        "0:24 - 0:38: Harmonische Flötenmelodie und rhythmische, sanfte Atem-Geräusche im Takt der Bewegung.",
+        "0:38 - 0:45: Reiner, glockenklarer Klangschalen-Akkord, der in einer warmen Klangwolke ausklingt."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-23T04:45:23.657286+00:00"
     }
   ],
   "processed_comments": [],
@@ -841,10 +868,11 @@
       "Crunches-Challenge": 1,
       "Wadenheben-Challenge": 1,
       "Disziplin, Motivation, Ego und Obsession": 3,
-      "Bouldern-Challenge": 1
+      "Bouldern-Challenge": 1,
+      "Sonnengruß-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 26,
+      "3D-Comic-Shorts": 27,
       "Cinematic 3D Animation Story": 3
     },
     "styles": {
@@ -872,7 +900,8 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Box-L": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiges, sonnendurchflutetes ": 3,
       "Cinematischer 3D-Animationsfilm-Look: stilisierte dreidimensional wirkende Figuren mit ausdrucksstar": 3,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine moderne, weitläufige Boulder- und": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine moderne, weitläufige Boulder- und": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchflutetes Teakholz-Pavil": 1
     },
     "recent_approaches": [
       {
@@ -1077,6 +1106,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine moderne, weitläufige Boulder- und Kletterhalle mit geometrischen Wandstrukturen, bunten Klettergriffen, warmem Oberlicht und weichen Schatten. Vier stilisierte, plastische Charaktere mit ausdrucksstarker Mimik, Kreidestaub-Partikeln in der Luft und kinoreifer Tiefenschärfe.",
         "trend_reason": "Bouldern und Kletter-Challenges boomen auf Social Media als packende Metaphern für Problemlösungskompetenz, mentale Stärke und Achtsamkeit."
+      },
+      {
+        "episode": 33,
+        "topic": "Sonnengruß-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchflutetes Teakholz-Pavillondeck vor einem asiatisch inspirierten Zengarten mit sanftem Wasserlauf, Bambusstauden und weichem Morgenlicht. Weiche globale Beleuchtung, cinematische Tiefenschärfe, plastische Texturen und vier wiedererkennbare 3D-Figuren mit ausdrucksstarker Mimik und klaren Leuchtfarben.",
+        "trend_reason": "Yoga-, Mobility- und Mindset-Challenges erfreuen sich auf YouTube Shorts enormer Beliebtheit als visuelle Metapher für Fokus und innere Ruhe."
       }
     ]
   }
