@@ -1,5 +1,5 @@
 {
-  "episode": 34,
+  "episode": 35,
   "history": [
     {
       "episode": 1,
@@ -864,6 +864,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-23T13:05:26.424558+00:00"
+    },
+    {
+      "episode": 35,
+      "title": "Folge 35: Der Balanceakt auf dem schmalen Band",
+      "topic": "Slackline-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Slackline",
+      "trend_reason": "Slackline-, Gleichgewichts- und Achtsamkeits-Challenges erzielen auf YouTube Shorts hohe Viralität durch packende Dynamik und sichtbare Körperspannung.",
+      "story": "Vier Freunde stellen sich auf einer weitläufigen Parkwiese zwischen alten Eichen der 100-Meter-Slackline-Challenge. Ego prahlt mit blindem Sprinten und landet unsanft im Gras. Motivation startet mit Feuereifer, verliert jedoch bald die Konzentration. Obsession balanciert verbissen nachts im Scheinwerferlicht ohne Ruhephasen, bis schmerzende Fußgelenke sie zu einer heilsamen Schonpause zwingen. Nur Discipline fixiert stetig den Horizont, federt in den Knien und meistert gelassen die volle Distanz.",
+      "script": "Tag eins über dem grünen Stadtpark: Wer überquert hundert Meter auf der schmalen Slackline? Ego lacht: „Ich sprinte da mit geschlossenen Augen drüber!“ – und stürzt kopfüber ins Gras. Motivation jubelt euphorisch an, doch an Tag fünf fehlt ihr die Geduld. Obsession balanciert verbissen durch die Nacht: „Kein Runtergehen!“, bis verkrampfte Fesseln eine Zwangspause erzwingen. Ego schmollt im Schatten. Nur Discipline fixiert stoisch den Horizont. Schritt für Schritt, federnd und zentriert. Denn wahre Balance braucht kein blindes Vorstürmen – sondern innere Ruhe.",
+      "edit_plan": [
+        "0:00-0:05 Schneller Match-Cut von Egos prahlerischem Grinsen zu seinem Slapstick-Absturz ins Gras mit Schock-Zoom.",
+        "0:05-0:14 Schneller Whip-Pan zu Motivations zittrigen Schritten und animiertem Zähler-Tick von Tag 1 auf Tag 5.",
+        "0:14-0:28 Zeitraffer-Übergang zu stimmungsvoller Nachtbeleuchtung: Nahaufnahme von Obsessions zitternden Knöcheln und Notstopp.",
+        "0:28-0:45 Weicher Übergang in die strahlende Morgensonne, fließende Kamerafahrt entlang des schwingenden Bandes zu Disciplines ruhigen Schritten.",
+        "0:45-0:58 Minimalistischer Schnitt auf das Ziel-Label 100 m, gefolgt von einer warmen Totale aller vier Charaktere und dezentem Text-Fade-out."
+      ],
+      "sound_plan": [
+        "0:00-0:05 Elastischer 'Twang'-Sound der schwingenden Slackline, gefolgt von einem dumpfen, harmlosen Rasen-Aufprall und Egos kurzem Aufschrei.",
+        "0:05-0:14 Energetischer, perkussiver Synth-Beat, untermalt von leisem Blätterrauschen und Motivations Seufzen.",
+        "0:14-0:28 Düsterer, vibrierender Bass-Puls im Flutlicht, quietschendes Gurtband und Obsessions keuchendes Schnaufen.",
+        "0:28-0:45 Warme, fließende Lo-Fi-Akustikmelodie, sanft federnde Schritte und ein tiefer, beruhigender Atemzug.",
+        "0:45-0:58 Heller, resonanter Glockenton beim Erreichen der 100-Meter-Marke, ausklingend in harmonischer Basslinie."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-23T22:36:31.983658+00:00"
     }
   ],
   "processed_comments": [],
@@ -897,10 +924,11 @@
       "Disziplin, Motivation, Ego und Obsession": 3,
       "Bouldern-Challenge": 1,
       "Sonnengruß-Challenge": 1,
-      "Handstand-Challenge": 1
+      "Handstand-Challenge": 1,
+      "Slackline-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 28,
+      "3D-Comic-Shorts": 29,
       "Cinematic 3D Animation Story": 3
     },
     "styles": {
@@ -930,7 +958,8 @@
       "Cinematischer 3D-Animationsfilm-Look: stilisierte dreidimensional wirkende Figuren mit ausdrucksstar": 3,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine moderne, weitläufige Boulder- und": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchflutetes Teakholz-Pavil": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine minimalistische, moderne Athletik": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine minimalistische, moderne Athletik": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchfluteter Park mit uralt": 1
     },
     "recent_approaches": [
       {
@@ -1149,6 +1178,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine minimalistische, moderne Athletikhalle mit hellem Parkett und einer monumentalen glatten Sichtbetonwand. Warmes Sonnenlicht bricht durch riesige Industriefenster, wirft realistische Lichtkanten und volumetrische Strahlen. Vier plastische, stilisierte 3D-Figuren mit ausdrucksstarken Gesichtern und klaren Farbidentitäten, filmische Tiefenschärfe und dynamische Kamerafahrten.",
         "trend_reason": "Handstand- und Calisthenics-Challenges zählen auf YouTube Shorts zu den optisch faszinierendsten und viralsten Fitnesstrends für Körperbeherrschung."
+      },
+      {
+        "episode": 35,
+        "topic": "Slackline-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchfluteter Park mit uralten Eichen, saftig grünem Gras, plastischer Tiefenschärfe und weichem Sonnenlicht. Vier stilisierte 3D-Figuren mit ausdrucksstarker Mimik, elastischem Gurtband mit physikalischer Schwingung und klaren, dezenten Zähler-Overlays.",
+        "trend_reason": "Slackline-, Gleichgewichts- und Achtsamkeits-Challenges erzielen auf YouTube Shorts hohe Viralität durch packende Dynamik und sichtbare Körperspannung."
       }
     ]
   }
