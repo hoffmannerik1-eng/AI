@@ -1,5 +1,5 @@
 {
-  "episode": 35,
+  "episode": 36,
   "history": [
     {
       "episode": 1,
@@ -891,6 +891,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-23T22:36:31.983658+00:00"
+    },
+    {
+      "episode": 36,
+      "title": "Folge 36: Der Rhythmus der fliegenden Bälle",
+      "topic": "Jonglier-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Jonglieren",
+      "trend_reason": "Jonglieren und Hand-Auge-Koordination erleben als Gehirntraining und Konzentrations-Hack einen viralen Hype auf YouTube Shorts.",
+      "story": "Vier Freunde stellen sich in einem lichtdurchfluteten Akrobatik-Loft der 500-Catches-Jonglier-Challenge. Ego versucht sofort mit fünf Bällen und blindem Jonglieren zu prahlen, verliert die Kontrolle und scheidet beschämt aus. Motivation legt euphorisch los, wirft jedoch nach den ersten Fehlversuchen genervt das Handtuch. Obsession trainiert verbissen nachts ohne Pause, bis brennende Unterarme und steife Handgelenke eine heilsame Schonpause fordern. Nur Discipline wirft in sauberen Parabeln, atmet ruhig im Takt und vollendet gelassen als Einzige die vollen fünfhundert Fänge.",
+      "script": "Tag eins im sonnigen Akrobatik-Loft: Wer schafft fünfhundert Fänge beim Jonglieren? Ego prahlt: „Ich jongliere blind mit fünf Bällen!“ – und wirft alles ins Chaos. Motivation startet voller Schwung, doch an Tag fünf verlässt sie die Geduld – Abbruch! Obsession trainiert stur durch die Nacht: „Kein Ball fällt!“, bis steife Handgelenke eine Schonpause erzwingen. Ego schmollt am Boden. Nur Discipline fängt stoisch im steten Takt. Wurf für Wurf. Denn wahre Geschicklichkeit braucht keine Show – sondern Fokus.",
+      "edit_plan": [
+        "0:00-0:03 - Explosiver vertikaler Hook: Zoom ins Loft, Text 'DAY 1' und Challenge-Frage ploppen auf.",
+        "0:03-0:15 - Schneller Bildschnitt zwischen Egos Missgeschick und Motivations energischem Start mit ersten Zähler-Zahlen.",
+        "0:15-0:30 - Dynamischer Schnitt auf DAY 5, Motivations Ausstieg und Obsessions nächtliche Tempo-Eskapaden.",
+        "0:30-0:45 - Tempowechsel bei DAY 8: Kurze Zeitlupe bei Obsessions Handgelenks-Warnsignal und Schnitt auf Erholung.",
+        "0:45-1:00 - Beschleunigender Zähler-Sprint für Discipline bis zur 500, leuchtender Finale-Freeze und Outro-Botschaft."
+      ],
+      "sound_plan": [
+        "0:00-0:03 - Lebendiger Perkussions-Beat mit hellem rhythmischem Klacken von Holzbällen.",
+        "0:03-0:15 - Lustiger Comic-Plopp-Effekt beim Zusammenstoß von Egos Bällen, begleitet von treibendem Bass.",
+        "0:15-0:30 - Dumpfer Fall-Sound, als Motivation die Bälle abwirft, gefolgt von schnellem Ticken für Obsession.",
+        "0:30-0:45 - Sanfter, atmosphärischer Klangteppich mit nachhallendem Atemzug während Obsessions Regenerationspause.",
+        "0:45-1:00 - Heller, harmonischer Glöckchen-Akkord beim 500. Fang und warmer, triumphaler Synthie-Akkord zum Ausklang."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-24T04:44:37.519584+00:00"
     }
   ],
   "processed_comments": [],
@@ -925,10 +952,11 @@
       "Bouldern-Challenge": 1,
       "Sonnengruß-Challenge": 1,
       "Handstand-Challenge": 1,
-      "Slackline-Challenge": 1
+      "Slackline-Challenge": 1,
+      "Jonglier-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 29,
+      "3D-Comic-Shorts": 30,
       "Cinematic 3D Animation Story": 3
     },
     "styles": {
@@ -959,7 +987,8 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine moderne, weitläufige Boulder- und": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchflutetes Teakholz-Pavil": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine minimalistische, moderne Athletik": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchfluteter Park mit uralt": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchfluteter Park mit uralt": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Akrob": 1
     },
     "recent_approaches": [
       {
@@ -1185,6 +1214,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchfluteter Park mit uralten Eichen, saftig grünem Gras, plastischer Tiefenschärfe und weichem Sonnenlicht. Vier stilisierte 3D-Figuren mit ausdrucksstarker Mimik, elastischem Gurtband mit physikalischer Schwingung und klaren, dezenten Zähler-Overlays.",
         "trend_reason": "Slackline-, Gleichgewichts- und Achtsamkeits-Challenges erzielen auf YouTube Shorts hohe Viralität durch packende Dynamik und sichtbare Körperspannung."
+      },
+      {
+        "episode": 36,
+        "topic": "Jonglier-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Akrobatik-Loft mit hellem Parkettboden, bodentiefen Sprossenfenstern und warmem Sonnenlicht. Vier plastische 3D-Charaktere mit ausdrucksstarker Mimik und lebendigen Bewegungsabläufen. Schwebende, farblich passende Jonglierbälle mit dezentem Leuchteffekt und butterweiche Bewegungsunschärfe.",
+        "trend_reason": "Jonglieren und Hand-Auge-Koordination erleben als Gehirntraining und Konzentrations-Hack einen viralen Hype auf YouTube Shorts."
       }
     ]
   }
