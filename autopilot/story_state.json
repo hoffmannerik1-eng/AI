@@ -1,5 +1,5 @@
 {
-  "episode": 36,
+  "episode": 37,
   "history": [
     {
       "episode": 1,
@@ -918,6 +918,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-24T04:44:37.519584+00:00"
+    },
+    {
+      "episode": 37,
+      "title": "Folge 37: Der Schwung des leuchtenden Reifens",
+      "topic": "Hula-Hoop-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Hula-Hoop",
+      "trend_reason": "Hula-Hoop- und Core-Mobility-Workouts trenden auf Shorts als spaßige, visuell packende Rhythmus- und Ausdauer-Challenges.",
+      "story": "Vier stilisierte Freunde treten in einem sonnendurchfluteten Trainings-Loft zur 1.000-Hula-Hoop-Challenge an. Ego prahlt übermütig damit, gleich fünf Reifen auf einmal kreisen zu lassen, verliert sofort das Gleichgewicht und scheidet blamiert aus. Motivation startet mit mitreißender Euphorie, verliert jedoch nach wenigen Tagen die Rumpfkraft und gibt auf. Obsession trainiert stur die Nächte durch ohne Pause, bis schmerzhafte Überlastungen an der Hüfte sie zu einer heilsamen Zwangspause zwingen. Nur Discipline bewegt sich in ruhigem, kontinuierlichem Rhythmus aus der Körpermitte, schont ihre Kräfte und vollendet gelassen als Einzige die tausend Umdrehungen.",
+      "script": "Tag eins im sonnigen Retro-Loft: Wer meistert tausend Hula-Hoop-Umdrehungen? Ego prahlt: „Ich kreise gleich mit fünf Reifen gleichzeitig!“ – und verheddert sich sofort. Motivation wirbelt euphorisch los, doch an Tag fünf sackt der Reifen kraftlos ab. Obsession kreist stur durch die Nacht: „Kein Halten, die Hüfte brennt!“, bis blaue Flecken eine Zwangspause fordern. Ego schmollt geknickt. Nur Discipline kreist stoisch aus der Körpermitte. Schwung für Schwung. Denn echter Rhythmus braucht keine Show – sondern Gleichmaß.",
+      "edit_plan": [
+        "0:00-0:03: Dynamischer Snap-Zoom ins Loft, leuchtender Titel und animierte Challenge-Frage mit schnellem Ticken.",
+        "0:03-0:14: Schneller Kameraschnitt auf Egos selbstgefälligen 5-Reifen-Start und den Slapstick-Sturz ins Chaos.",
+        "0:14-0:27: Fließender Match-Cut zu Tag 5, Zähler laufen dynamisch hoch, Motivations Reifen fällt scheppernd zu Boden.",
+        "0:27-0:40: Dunkler Lichtübergang in die Nacht von Tag 8, Zeitlupe auf Obsessions schmerzverzerrte Zwangspause.",
+        "0:40-0:57: Sanfter 360-Grad-Orbit um Discipline im warmen Abendlicht, Zähler erreicht 1.000, gefolgt von der prägnanten Schlussbotschaft."
+      ],
+      "sound_plan": [
+        "0:00-0:03: Energetischer Bass-Drop mit pfeifendem Whoosh-Effekt zum Start.",
+        "0:03-0:14: Rhythmisches Surren der rotierenden Reifen, gefolgt von einem dumpfen, hölzernen Scheppern bei Egos Sturz.",
+        "0:14-0:27: Treibender Synth-Groove im Takt der Umdrehungen, auslaufendes Klappern von Motivations fallendem Reifen.",
+        "0:27-0:40: Dumpfer, gefilterter Bass mit leisem Nachtatmosphären-Wind, der Obsessions Erschöpfung spürbar macht.",
+        "0:40-0:57: Hell glockiger Chime-Sound beim Erreichen der 1.000 Umdrehungen, übergehend in einen warmen, triumphierenden Ausklang."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-24T13:13:14.946474+00:00"
     }
   ],
   "processed_comments": [],
@@ -953,10 +980,11 @@
       "Sonnengruß-Challenge": 1,
       "Handstand-Challenge": 1,
       "Slackline-Challenge": 1,
-      "Jonglier-Challenge": 1
+      "Jonglier-Challenge": 1,
+      "Hula-Hoop-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 30,
+      "3D-Comic-Shorts": 31,
       "Cinematic 3D Animation Story": 3
     },
     "styles": {
@@ -988,7 +1016,8 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchflutetes Teakholz-Pavil": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine minimalistische, moderne Athletik": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchfluteter Park mit uralt": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Akrob": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Akrob": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchflutetes, modernes Retr": 1
     },
     "recent_approaches": [
       {
@@ -1221,6 +1250,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Akrobatik-Loft mit hellem Parkettboden, bodentiefen Sprossenfenstern und warmem Sonnenlicht. Vier plastische 3D-Charaktere mit ausdrucksstarker Mimik und lebendigen Bewegungsabläufen. Schwebende, farblich passende Jonglierbälle mit dezentem Leuchteffekt und butterweiche Bewegungsunschärfe.",
         "trend_reason": "Jonglieren und Hand-Auge-Koordination erleben als Gehirntraining und Konzentrations-Hack einen viralen Hype auf YouTube Shorts."
+      },
+      {
+        "episode": 37,
+        "topic": "Hula-Hoop-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchflutetes, modernes Retro-Loft mit hellem Parkettboden, großen Bogenfenstern und warmem Lichteinfall. Plastische 3D-Charaktere mit lebendiger Mimik, weichen Kontaktschatten, feiner Tiefenschärfe und farbenfroh leuchtenden Hula-Hoop-Reifen mit dynamischen Bewegungsspuren.",
+        "trend_reason": "Hula-Hoop- und Core-Mobility-Workouts trenden auf Shorts als spaßige, visuell packende Rhythmus- und Ausdauer-Challenges."
       }
     ]
   }
