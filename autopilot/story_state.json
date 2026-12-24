@@ -1,5 +1,5 @@
 {
-  "episode": 37,
+  "episode": 38,
   "history": [
     {
       "episode": 1,
@@ -945,6 +945,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-24T13:13:14.946474+00:00"
+    },
+    {
+      "episode": 38,
+      "title": "Folge 38: Der Aufprall des schweren Balls",
+      "topic": "Medizinball-Slam-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Medizinball-Slams",
+      "trend_reason": "Funktionale Slam-Ball- und Calisthenics-Workouts erzielen auf YouTube Shorts durch ihre Wucht und Dynamik enorme virale Reichweiten.",
+      "story": "Vier stilisierte Freunde treten in einer sonnendurchfluteten Industrie-Trainingshalle zur 500-Medizinball-Slam-Challenge an. Ego greift überheblich zum schwersten Slam-Ball, reißt unsauber aus dem Hohlkreuz an und scheidet mit stechenden Rückenschmerzen sofort aus. Motivation schleudert den Ball in den ersten Tagen mit purem Feuer auf die Matte, brennt jedoch rasch aus und gibt erschöpft auf. Obsession trainiert verbissen nachts ohne Erholungsphase weiter, ignoriert schmerzende Handgelenke und wird durch eine Sehnenreizung zu einer heilsamen Ruhepause gezwungen. Nur Discipline holt gleichmäßig Schwung aus der Hüftstreckung, federt sauber in den Knien ab und meistert stetig die vollen fünfhundert Slams.",
+      "script": "Tag eins im sonnigen Athletik-Keller: Wer meistert fünfhundert Medizinball-Slams? Ego prahlt: „Ich knalle den Fünfzig-Kilo-Ball in den Boden!“ – und verhebt sich sofort das Kreuz. Motivation donnert begeistert los, bricht aber an Tag fünf entkräftet ein. Obsession hämmert stur durch die Nacht: „Kein Aufprall ohne Beben!“, bis brennende Handgelenke eine Zwangspause erzwingen. Ego stöhnt frustriert. Nur Discipline wählt den steten Schwung aus der Hüfte. Slam für Slam. Denn wahre Kraft braucht kein blindes Zerschmettern – sondern präzisen Rhythmus.",
+      "edit_plan": [
+        "Dynamischer 9:16-Vertikalschnitt: Eröffnung mit kraftvollem Match-Cut vom Aufprall des Balls auf die vier Figuren.",
+        "Schneller Peitschenschwenk von Egos verpatzter Pose zu Motivations verpuffender Energie.",
+        "Rasanter Zeitraffer-Übergang mit rollenden Zähler-Animationen für den Sprung von Tag 1 zu Tag 5.",
+        "Dramatischer Zoom-In auf Obsessions zitternde Handgelenke in der nächtlichen Halle an Tag 10.",
+        "Elegante Zeitlupe für Disciplines finalen 500. Wurf mit anschließendem Einblenden der goldenen Sieger-Zahl."
+      ],
+      "sound_plan": [
+        "Wuchtiger, tiefer Sub-Bass-Drop synchron zum ersten Aufschlag des Medizinballs auf die Matte.",
+        "Hektisches, metallisches Klirren und dumpfes Keuchen bei Egos und Motivations Einbruch.",
+        "Schnelles, rhythmisches digitales Ticken der Score-Zähler während der Tageswechsel.",
+        "Atmosphärisches, nächtliches Brummen der Hallenlampen mit dumpfen Echotönen in der Zwangspause von Obsession.",
+        "Klarer, triumphaler Synth-Akkord, der in eine warme, motivierende Outro-Melodie übergeht."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-24T22:29:39.157959+00:00"
     }
   ],
   "processed_comments": [],
@@ -981,10 +1008,11 @@
       "Handstand-Challenge": 1,
       "Slackline-Challenge": 1,
       "Jonglier-Challenge": 1,
-      "Hula-Hoop-Challenge": 1
+      "Hula-Hoop-Challenge": 1,
+      "Medizinball-Slam-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 31,
+      "3D-Comic-Shorts": 32,
       "Cinematic 3D Animation Story": 3
     },
     "styles": {
@@ -1017,7 +1045,8 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine minimalistische, moderne Athletik": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchfluteter Park mit uralt": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Akrob": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchflutetes, modernes Retr": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchflutetes, modernes Retr": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, lichtdurchflutete At": 1
     },
     "recent_approaches": [
       {
@@ -1257,6 +1286,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchflutetes, modernes Retro-Loft mit hellem Parkettboden, großen Bogenfenstern und warmem Lichteinfall. Plastische 3D-Charaktere mit lebendiger Mimik, weichen Kontaktschatten, feiner Tiefenschärfe und farbenfroh leuchtenden Hula-Hoop-Reifen mit dynamischen Bewegungsspuren.",
         "trend_reason": "Hula-Hoop- und Core-Mobility-Workouts trenden auf Shorts als spaßige, visuell packende Rhythmus- und Ausdauer-Challenges."
+      },
+      {
+        "episode": 38,
+        "topic": "Medizinball-Slam-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, lichtdurchflutete Athletikhalle mit rustikalen Ziegelwänden, stoßdämpfendem schwarzem Gummiboden und goldenen Sonnenstrahlen aus hohen Fabrikfenstern. Stilisierte 3D-Charaktere mit feinen Texturen, sichtbaren Staub- und Kreidepartikeln bei jedem Ballaufprall, weichen Lichtschatten und cineastischer Tiefenschärfe.",
+        "trend_reason": "Funktionale Slam-Ball- und Calisthenics-Workouts erzielen auf YouTube Shorts durch ihre Wucht und Dynamik enorme virale Reichweiten."
       }
     ]
   }
