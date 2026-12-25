@@ -1,5 +1,5 @@
 {
-  "episode": 38,
+  "episode": 39,
   "history": [
     {
       "episode": 1,
@@ -972,6 +972,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-24T22:29:39.157959+00:00"
+    },
+    {
+      "episode": 39,
+      "title": "Folge 39: Die Kunst des eisernen Griffs",
+      "topic": "Dead-Hang-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Dead Hang (Stangenhängen)",
+      "trend_reason": "Dead Hangs und Griffkraft-Challenges boomen als virale Gesundheitstrends auf YouTube Shorts für Wirbelsäulenentlastung und Griffstärke.",
+      "story": "Vier stilisierte Freunde treten an einer massiven Reckstange im sonnigen Outdoor-Park zur 300-Sekunden-Dead-Hang-Challenge an. Ego prahlt übermütig mit einarmigem Hängen und rutscht peinlich ab. Motivation startet feurig, doch ihre Unterarmkraft versiegt früh. Obsession hängt verbissen nachts ohne Erholungsphase durch den Schmerz, bis empfindliche Blasen sie zu einer heilsamen Schonpause zwingen. Nur Discipline achtet auf gleichmäßige Schulterblattaktivierung, ruhigen Atem und stetige Steigerung – und meistert gelassen die vollen dreihundert Sekunden.",
+      "script": "Tag eins an der monumentalen Reckstange: Wer meistert dreihundert Sekunden Stangenhängen? Ego prahlt: „Ich hänge hier den ganzen Tag einarmig!“ – und rutscht sofort ab. Motivation jubelt kraftvoll an, doch an Tag sechs versagen ihre Unterarme – Ausstieg! Obsession klammert stur durch die Nacht: „Kein Loslassen, niemals!“, bis brennende Schwielen eine Zwangspause erzwingen. Ego schüttelt frustriert die Hände. Nur Discipline hält den Griff stoisch geschlossen. Sekunde für Sekunde. Denn wahre Haltekraft braucht keinen Übermut – sondern ruhige, stetige Geduld.",
+      "edit_plan": [
+        "Dynamischer 9:16-Hook-Start mit rasantem Zoom auf die Edelstahl-Reckstange und animierter Titelfrage.",
+        "Tageswechsel mit kurzen Licht-Flashes und dezentem Countdown-Klick der Zählerstände.",
+        "Split-Screen-Vergleich an Tag 18 zwischen Obsessions brennenden Händen und Disciplines sauberer Haltung.",
+        "Spannungszoom auf Disciplines geschlossene Faust kurz vor Erreichen der 300-Sekunden-Marke.",
+        "Harmonischer Ausklang mit goldenem Glow und zentriertem Schlusssatz im Bildraum."
+      ],
+      "sound_plan": [
+        "Wuchtiger metallischer 'Clang'-Sound beim ersten Greifen der Reckstange.",
+        "Komisches 'Whoosh'-Rutschen gefolgt von einem dumpfen Aufprall, als Ego abrutscht.",
+        "Schneller werdender Klick-Rhythmus für die hochzählenden Sekundenanzeigen.",
+        "Düsteres, metallisches Knarzen während Obsessions nächtlicher Überlastung.",
+        "Warmer, triumphaler Bassakkord und ein tiefes Ausatmen beim Erreichen der 300 Sekunden durch Discipline."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-25T04:36:18.157767+00:00"
     }
   ],
   "processed_comments": [],
@@ -1009,10 +1036,11 @@
       "Slackline-Challenge": 1,
       "Jonglier-Challenge": 1,
       "Hula-Hoop-Challenge": 1,
-      "Medizinball-Slam-Challenge": 1
+      "Medizinball-Slam-Challenge": 1,
+      "Dead-Hang-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 32,
+      "3D-Comic-Shorts": 33,
       "Cinematic 3D Animation Story": 3
     },
     "styles": {
@@ -1046,7 +1074,8 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchfluteter Park mit uralt": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Akrob": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchflutetes, modernes Retr": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, lichtdurchflutete At": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, lichtdurchflutete At": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchfluteter Outdoor-Calisth": 1
     },
     "recent_approaches": [
       {
@@ -1293,6 +1322,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, lichtdurchflutete Athletikhalle mit rustikalen Ziegelwänden, stoßdämpfendem schwarzem Gummiboden und goldenen Sonnenstrahlen aus hohen Fabrikfenstern. Stilisierte 3D-Charaktere mit feinen Texturen, sichtbaren Staub- und Kreidepartikeln bei jedem Ballaufprall, weichen Lichtschatten und cineastischer Tiefenschärfe.",
         "trend_reason": "Funktionale Slam-Ball- und Calisthenics-Workouts erzielen auf YouTube Shorts durch ihre Wucht und Dynamik enorme virale Reichweiten."
+      },
+      {
+        "episode": 39,
+        "topic": "Dead-Hang-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchfluteter Outdoor-Calisthenics-Park bei Sonnenuntergang, monolithische Reckstangen aus mattem Edelstahl, warmes Streiflicht, sichtbare Tiefenschärfe und ausdrucksstarke 3D-Charaktere mit plastischen Gesichtszügen.",
+        "trend_reason": "Dead Hangs und Griffkraft-Challenges boomen als virale Gesundheitstrends auf YouTube Shorts für Wirbelsäulenentlastung und Griffstärke."
       }
     ]
   }
