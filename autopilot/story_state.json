@@ -1,5 +1,5 @@
 {
-  "episode": 40,
+  "episode": 41,
   "history": [
     {
       "episode": 1,
@@ -1026,13 +1026,40 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-25T13:22:39.513572+00:00"
+    },
+    {
+      "episode": 41,
+      "title": "Folge 41: Der Aufstieg über die Himmelstreppe",
+      "topic": "Treppen-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Treppensteigen",
+      "trend_reason": "Treppen- und Höhenmeter-Challenges erzeugen auf YouTube Shorts enorme virale Spannung durch sichtbare vertikale Progression und mentale Willenskraft.",
+      "story": "Vier stilisierte Freunde stellen sich an einer monumentalen Freiluft-Treppenanlage über einer sonnigen Metropole der 1.000-Stufen-Challenge. Ego prahlt großspurig damit, mehrere Stufen auf einmal zu nehmen, stolpert unkontrolliert und scheidet frühzeitig mit brennenden Oberschenkeln aus. Motivation powert euphorisch in den ersten Tagen los, verbrennt jedoch ihren gesamten Schwung und gibt erschöpft auf. Obsession sprintet stur durch die Nächte ohne Erholungsphase, bis plötzliche Wadenkrämpfe eine heilsame Zwangspause erzwingen. Nur Discipline steigt in gleichmäßigem Rhythmus, atmet kontrolliert und erreicht gelassen als Einzige das Ziel auf der Aussichtsplattform.",
+      "script": "Tag eins an der monumentalen Himmelstreppe: Wer bezwingt tausend steile Stufen? Ego spottet: „Ich nehme drei Stufen auf einmal!“ – und stolpert keuchend nach vorn. Motivation stürmt jubelnd los, doch an Tag fünf brennen ihre Oberschenkel – Abbruch! Obsession rennt verbissen durch die Nacht: „Kein Stehenbleiben!“, bis schwere Krämpfe eine Pause erzwingen. Ego sackt entkräftet auf die Stufen. Nur Discipline steigt stoisch Stufe um Stufe, mit ruhigem Atem. Denn wahre Höhe erreicht nicht blinde Eile – sondern steter Schritt.",
+      "edit_plan": [
+        "0:00 - 0:03: Pikanter Hook mit rasantem Zoom auf die gewaltige Himmelstreppe und ploppender Frage.",
+        "0:03 - 0:15: Schnelle Jump-Cuts zwischen Egos überheblichen Dreiersprüngen und Motivations flatterndem Sprint.",
+        "0:15 - 0:32: Zeitraffer-Übergang zur Nachtsequenz mit dramatischen Stopp-Momenten für Ego, Motivation und Obsession.",
+        "0:32 - 0:48: Ruhiger, harmonischer Schnittrhythmus fokussiert auf Disciplines gleichmäßige Fußarbeit.",
+        "0:48 - 0:58: Weitwinkel-Schlussbild im goldenen Sonnenaufgang mit eingeblendetem Schlusssatz."
+      ],
+      "sound_plan": [
+        "0:00 - 0:03: Energetischer Bass-Drop kombiniert mit dem hallenden Hallen von Sportschuhen auf Granit.",
+        "0:03 - 0:15: Rhythmischer, treibender Beat mit hektischen Tritt- und Keuch-Effekten bei Ego und Motivation.",
+        "0:15 - 0:32: Düsterer Synth-Akkord, metallischer Klick beim Zählerstopp und dumpfer Fall-Effekt für Egos Zusammenbruch.",
+        "0:32 - 0:48: Sanft fließende, majestätische Streichermelodie untermalt von einem synchronen, ruhigen Trittrhythmus.",
+        "0:48 - 0:58: Warmer, warmer Schlussgong mit aufsteigendem orchestralem Akkord für das finale Statement."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-25T22:28:52.057769+00:00"
     }
   ],
   "processed_comments": [],
   "learning": {
     "topics": {
       "Seilspringen-Challenge": 1,
-      "Treppen-Challenge": 1,
+      "Treppen-Challenge": 2,
       "Schwimm-Challenge": 1,
       "Liegestütze-Challenge": 1,
       "Radfahren-Challenge": 1,
@@ -1067,7 +1094,7 @@
       "Dead-Hang-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 33,
+      "3D-Comic-Shorts": 34,
       "Cinematic 3D Animation Story": 4
     },
     "styles": {
@@ -1102,7 +1129,8 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Akrob": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchflutetes, modernes Retr": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, lichtdurchflutete At": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchfluteter Outdoor-Calisth": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchfluteter Outdoor-Calisth": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, futuristische Granit": 1
     },
     "recent_approaches": [
       {
@@ -1363,6 +1391,13 @@
         "format": "Cinematic 3D Animation Story",
         "style": "Cinematischer 3D-Animationsfilm-Look: stilisierte dreidimensional wirkende Figuren mit ausdrucksstarken Gesichtern, plastischen Materialien, weichen Schatten, volumetrischem Licht, Tiefenschärfe und farbigen Filmsets. Vertikales 9:16-Video.",
         "trend_reason": "Eigenständige Folge im festgelegten Vergleichsformat."
+      },
+      {
+        "episode": 41,
+        "topic": "Treppen-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, futuristische Granit-Treppenanlage am Berghang einer sonnigen Metropole, umgeben von Zypressen und warmem goldenem Abendlicht. Subtile Tiefenschärfe, weiche Kontaktschatten und dynamische Aufwärts-Kamerafahrten entlang der Stufen.",
+        "trend_reason": "Treppen- und Höhenmeter-Challenges erzeugen auf YouTube Shorts enorme virale Spannung durch sichtbare vertikale Progression und mentale Willenskraft."
       }
     ]
   }
