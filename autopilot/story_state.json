@@ -1,5 +1,5 @@
 {
-  "episode": 41,
+  "episode": 42,
   "history": [
     {
       "episode": 1,
@@ -1053,6 +1053,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-25T22:28:52.057769+00:00"
+    },
+    {
+      "episode": 42,
+      "title": "Folge 42: Der Zug durch die blauen Wellen",
+      "topic": "Schwimm-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Schwimmen",
+      "trend_reason": "Schwimmen, Ausdauertraining und Pacing-Challenges generieren auf YouTube Shorts hohe Klickraten und Interaktionen.",
+      "story": "Vier stilisierte Freunde treten in einer hochmodernen, sonnendurchfluteten Schwimmarena zur 500-Bahnen-Challenge an. Ego versucht überheblich, die Distanz im anstrengenden Delphinschwung zu dominieren, verliert rasch die Puste und scheidet entkräftet aus. Motivation paddelt anfangs mit vollem Elan, bricht jedoch nach wenigen Tagen mit schweren Armen ab. Obsession schwimmt verbissen nachts ohne Pause durch, bis akute Schulterkrämpfe eine heilsame Schonpause erzwingen. Nur Discipline achtet auf eine stromlinienförmige Wasserlage, saubere Rollwenden und gleichmäßige Atemzüge – und vollendet gelassen als Einzige die vollen fünfhundert Bahnen.",
+      "script": "Tag eins im olympischen Schwimmbecken: Wer bezwingt fünfhundert Bahnen im kühlen Wasser? Ego spottet: „Ich ziehe die ganze Distanz im Schmetterlingsstil durch!“ – und schluckt sofort Wasser. Motivation krault euphorisch an, doch an Tag fünf verlassen sie die Kräfte. Obsession schwimmt stur durch die Nacht: „Kein Auftauchen!“, bis Schulterkrämpfe eine Zwangspause fordern. Ego taumelt hustend aus dem Becken. Nur Discipline zieht stoisch Bahn für Bahn mit ruhigem Kraulzug. Denn wahre Wellenkraft braucht kein wildes Spritzen – sondern Rhythmus und Gleiten.",
+      "edit_plan": [
+        "0:00-0:12 - Starker Hook: Dynamischer Kameraschwung über die Startblöcke, Einblendung von DAY 1 und Challenge-Frage, schneller Schnitt auf Egos wuchtigen Sprung.",
+        "0:12-0:25 - Temporeicher Schnitt zu Tag 5: Zähler rasen hoch, geteilter Bildausschnitt zeigt Motivations Einbruch und Egos hustenden Rückzug.",
+        "0:25-0:38 - Atmosphärischer Wechsel zu Tag 10: Dunkleres Lichtambiente, dramatischer Zeitlupenschnitt auf Obsessions Schulterkrampf und rettende Leiter.",
+        "0:38-0:50 - Flüssige Schnittfolge auf Tag 14: Schnelle Gegenüberstellung der Rhythmen, Fokus auf Disciplines kontinuierlichen Kraulzug.",
+        "0:50-0:60 - Finale: Goldener Glow beim Anschlag, Zähler rast auf 500, Zoom-Out zur Botschaft und sanfter Schnitt ins Schlussbild."
+      ],
+      "sound_plan": [
+        "0:00-0:12 - Startton der Schwimmuhr, sattes Klatschen des Wassersprungs und pumpender Beat im Uptempo.",
+        "0:12-0:25 - Hektisches Wasserplätschern, dumpfes Hustengeräusch von Ego und abfallende Synth-Tonleiter für Motivations Erschöpfung.",
+        "0:25-0:38 - Gedämpfte, hallende Unterwasser-Soundeffekte, nächtliches Gluckern und ein dumpfer Herzschlag-Bass bei Obsessions Zwangsstopp.",
+        "0:38-0:50 - Stetiges, rhythmisches Gleiten durchs Wasser, gleichmäßige Atemzüge und ein aufsteigender orchestraler Synthesizer.",
+        "0:50-0:60 - Helles Ziel-Chime-Signal beim Wandanschlag, befreiender Akkordakkent und sanft ausklingender Synthie-Nachhall."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-26T04:30:20.320145+00:00"
     }
   ],
   "processed_comments": [],
@@ -1060,7 +1087,7 @@
     "topics": {
       "Seilspringen-Challenge": 1,
       "Treppen-Challenge": 2,
-      "Schwimm-Challenge": 1,
+      "Schwimm-Challenge": 2,
       "Liegestütze-Challenge": 1,
       "Radfahren-Challenge": 1,
       "Lauf-Challenge": 1,
@@ -1094,7 +1121,7 @@
       "Dead-Hang-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 34,
+      "3D-Comic-Shorts": 35,
       "Cinematic 3D Animation Story": 4
     },
     "styles": {
@@ -1130,7 +1157,8 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchflutetes, modernes Retr": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, lichtdurchflutete At": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchfluteter Outdoor-Calisth": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, futuristische Granit": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, futuristische Granit": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, futuristische Schwim": 1
     },
     "recent_approaches": [
       {
@@ -1398,6 +1426,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, futuristische Granit-Treppenanlage am Berghang einer sonnigen Metropole, umgeben von Zypressen und warmem goldenem Abendlicht. Subtile Tiefenschärfe, weiche Kontaktschatten und dynamische Aufwärts-Kamerafahrten entlang der Stufen.",
         "trend_reason": "Treppen- und Höhenmeter-Challenges erzeugen auf YouTube Shorts enorme virale Spannung durch sichtbare vertikale Progression und mentale Willenskraft."
+      },
+      {
+        "episode": 42,
+        "topic": "Schwimm-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, futuristische Schwimmhalle mit glasklarem, türkisfarbenem Wasser, realistischen Lichtbrechungen (Caustics) auf dem Beckenboden, sanfter Tiefenschärfe und weichen Schattenwurf. Vier stilisierte 3D-Charaktere in aerodynamischer Schwimmkleidung mit markanter Mimik und plastischen Silhouetten.",
+        "trend_reason": "Schwimmen, Ausdauertraining und Pacing-Challenges generieren auf YouTube Shorts hohe Klickraten und Interaktionen."
       }
     ]
   }
