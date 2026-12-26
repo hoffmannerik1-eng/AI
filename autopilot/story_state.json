@@ -1,5 +1,5 @@
 {
-  "episode": 43,
+  "episode": 44,
   "history": [
     {
       "episode": 1,
@@ -1107,6 +1107,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-26T12:23:17.615983+00:00"
+    },
+    {
+      "episode": 44,
+      "title": "Folge 44: Der Schub auf der grünen Bahn",
+      "topic": "Schlittenschieben-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Schlittenschieben",
+      "trend_reason": "Hyrox- und Functional-Fitness-Workouts wie das Schlittenschieben (Sled Push) trenden viral für Ausdauer, mentale Härte und sauberes Pacing.",
+      "story": "Vier stilisierte Freunde treten auf einem sonnendurchfluteten Indoor-Kunstrasen-Track zur 500-Meter-Schlittenschieben-Challenge an. Ego überlädt den Prowler-Schlitten sofort mit massiven Scheiben, will im Vollsprint protzen und sackt nach wenigen Metern entkräftet zusammen. Motivation powert enthusiastisch los, verbraucht all ihre Energie in den ersten Tagen und gibt schließlich auf. Obsession stemmt sich verbissen durch die Nächte, ignoriert schwere Beine und wird durch Muskelkrämpfe zu einer heilsamen Erholungspause gezwungen. Nur Discipline wählt eine tiefe, stabile Körpervorlage, hält den Krafteinsatz gleichmäßig und erreicht gelassen als Einzige das 500-Meter-Ziel.",
+      "script": "Tag eins auf dem grünen Rasentrack: Wer bezwingt fünfhundert Meter Schlittenschieben? Ego spottet: „Ich packe Maximalgewicht drauf und renne los!“ – und bricht sofort ein. Motivation powert begeistert an, gibt aber an Tag fünf entkräftet auf. Obsession stemmt verbissen durch die Nacht: „Niemals anhalten!“, bis brennende Oberschenkel eine Zwangspause fordern. Ego stöhnt frustriert. Nur Discipline drückt stoisch Schritt für Schritt aus tiefer Haltung voran. Denn wahre Schubkraft braucht kein blindes Rasen – sondern stetigen Druck.",
+      "edit_plan": [
+        "0:00-0:03 - Schneller Hook mit Kameraschwenk über die 4 Schlitten und Einblendung der Challenge-Frage.",
+        "0:03-0:14 - Rascher Schnitt auf Egos gescheiterten Power-Sprint und Motivations feurigen, aber kurzen Vorstoß.",
+        "0:14-0:28 - Schneller Übergang zu Tag 10 mit Zähleranimation und dramatischer Pause bei Obsessions Zwangsstopp.",
+        "0:28-0:45 - Fließende Zeitraffer-Sequenz von Disciplines konstantem Schub mit synchron pulsierendem Meter-Zähler.",
+        "0:45-0:58 - Hero-Close-up an der 500-Meter-Marke, Freeze-Frame auf Disciplines gelassenem Lächeln und Kernbotschaft."
+      ],
+      "sound_plan": [
+        "Treibender, tiefer Hybrid-Bass-Beat mit stampfendem Trainingsrhythmus, der die Schubkraft untermalt.",
+        "Reales dumpfes Schleifgeräusch der Kufen über dichten Kunstrasen bei jedem Vorstoß.",
+        "Metallisches Klirren der Hantelscheiben beim kraftvollen Aufprall und rhythmisches Atmen.",
+        "Dramatischer Bass-Drop bei Motivations Ausstieg und sanfter Whoosh beim Nachtwechsel.",
+        "Warmer, triumphaler Synth-Akkord beim Erreichen der 500-Meter-Marke durch Discipline."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-26T21:22:19.938370+00:00"
     }
   ],
   "processed_comments": [],
@@ -1146,10 +1173,11 @@
       "Hula-Hoop-Challenge": 1,
       "Medizinball-Slam-Challenge": 1,
       "Dead-Hang-Challenge": 1,
-      "Farmer's-Walk-Challenge": 1
+      "Farmer's-Walk-Challenge": 1,
+      "Schlittenschieben-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 36,
+      "3D-Comic-Shorts": 37,
       "Cinematic 3D Animation Story": 4
     },
     "styles": {
@@ -1183,20 +1211,13 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchfluteter Park mit uralt": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Akrob": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchflutetes, modernes Retr": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, lichtdurchflutete At": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, lichtdurchflutete At": 2,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchfluteter Outdoor-Calisth": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, futuristische Granit": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, futuristische Schwim": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, von goldenem Abendli": 1
     },
     "recent_approaches": [
-      {
-        "episode": 4,
-        "topic": "Seilspringen-Challenge",
-        "format": "3D-Comic-Shorts",
-        "style": "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format. Stilisierte 3D-Charaktere in einer sonnendurchfluteten Turnhalle mit Holzboden, Tiefenschärfe, weichen Schatten und leuchtenden Farbakzenten passend zu den Figuren.",
-        "trend_reason": "Seilspringen und Habit-Tracking sind auf YouTube Shorts extrem populäre Fitness- und Selbstverbesserungsthemen."
-      },
       {
         "episode": 5,
         "topic": "Treppen-Challenge",
@@ -1469,6 +1490,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, von goldenem Abendlicht geflutete Freiluft-Athletikanlage mit roter Tartanbahn, markierten Tragekorridoren, schweren Farmer's-Walk-Hantelgriffen und plastischen 3D-Charakteren mit lebendiger Mimik, weichen Schatten und kinoreifer Tiefenschärfe.",
         "trend_reason": "Farmer's Walk und funktionelles Grip-Strength-Training boomen als ultimativer Test für Core-Stabilität, Willenskraft und gesunde Körperhaltung auf YouTube Shorts."
+      },
+      {
+        "episode": 44,
+        "topic": "Schlittenschieben-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, lichtdurchflutete Athletikhalle mit samtgrünem Kunstrasen-Sprintstreifen, massiven Prowler-Schlitten aus mattschwarzem Stahl und Hantelscheiben. Weiches Sonnenlicht durch raumhohe Fenster, sichtbare Bodenreflexionen, realistische Kontaktschatten und dynamische Kamerafahrten mit cineastischer Tiefenschärfe.",
+        "trend_reason": "Hyrox- und Functional-Fitness-Workouts wie das Schlittenschieben (Sled Push) trenden viral für Ausdauer, mentale Härte und sauberes Pacing."
       }
     ]
   }
