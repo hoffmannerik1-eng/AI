@@ -1,5 +1,5 @@
 {
-  "episode": 42,
+  "episode": 43,
   "history": [
     {
       "episode": 1,
@@ -1080,6 +1080,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-26T04:30:20.320145+00:00"
+    },
+    {
+      "episode": 43,
+      "title": "Folge 43: Die Last der stählernen Koffer",
+      "topic": "Farmer's-Walk-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Farmer's Walk",
+      "trend_reason": "Farmer's Walk und funktionelles Grip-Strength-Training boomen als ultimativer Test für Core-Stabilität, Willenskraft und gesunde Körperhaltung auf YouTube Shorts.",
+      "story": "Vier stilisierte Freunde treten auf der Tartanbahn eines sonnendurchfluteten Athletik-Parks zur 1.000-Meter-Farmer's-Walk-Challenge an. Ego greift überheblich zu überdimensionierten Gewichten, sprintet los und scheidet mit Hohlkreuz und verspanntem Nacken sofort aus. Motivation schleppt die Hanteln anfangs mit großem Jubel, bricht jedoch nach wenigen Tagen mit brennenden Unterarmen ein. Obsession trägt verbissen Tag und Nacht ohne Absetzen weiter, bis stechende Fingerkrämpfe eine heilsame Schonpause erzwingen. Nur Discipline achtet auf eine stolze, aufrechte Körperhaltung, aktivierte Schulterblätter und gleichmäßige Schritte – und erreicht gelassen als Einzige die Ziellinie.",
+      "script": "Tag eins im sonnigen Athletik-Park: Wer bezwingt tausend Meter Farmer’s Walk? Ego spottet: „Ich trage die schwersten Koffer im Dauerlauf!“ – und verzieht sofort den Rücken. Motivation marschiert begeistert los, bricht aber an Tag fünf mit brennenden Unterarmen ein. Obsession schleppt stur durch die Nacht: „Kein Absetzen, die Hände halten!“, bis Fingerkrämpfe eine Zwangspause erzwingen. Ego sackt ächzend zusammen. Nur Discipline schreitet stoisch mit aufrechtem Blick voran. Meter für Meter. Denn wahre Tragkraft braucht kein blindes Prahlen – sondern aufrechte Haltung und stetes Maß.",
+      "edit_plan": [
+        "0:00 - 0:12: Packender Hook mit wuchtigem Zoom auf die schweren Tragegriffe, Frage einblenden und Egos großspurigen Start zeigen.",
+        "0:12 - 0:25: Schneller Tageswechsel zu Tag 5 mit Whip-Pan auf Ego und Motivation, die unter brennendem Laktat kapitulieren.",
+        "0:25 - 0:38: Nächtlicher Kontrastwechsel mit kühlem Flutlicht; Zeitlupe auf Obsessions verkrampfte Griffhaltung und Zwangspause.",
+        "0:38 - 0:50: Gleichmäßige, erhabene Kamerafahrt mit Discipline im sonnigen Finale, Zähler klickt rhythmisch auf 1.000 m.",
+        "0:50 - 0:59: Weicher Zoom-out auf die Gruppe mit Discipline im Zentrum, Einblendung des prägnanten Schluss-Statements."
+      ],
+      "sound_plan": [
+        "0:00 - 0:12: Wuchtiger Bass-Boom beim Aufsetzen der Hanteln, gefolgt von einem perkussiven, vorwärtsdrängenden Beat.",
+        "0:12 - 0:25: Schepperndes Eisen-Geräusch beim Fallenlassen von Egos Koffern und erschöpftes Keuchen.",
+        "0:25 - 0:38: Düster pulsierende Synthie-Klänge der Nacht, knarzende Handgelenk-Bandagen und dumpfer Aufprall auf den Tartanbelag.",
+        "0:38 - 0:50: Harmonisch anschwellende Streicherakkorde mit rhythmisch gleichmäßigem Herzschlag-Puls im Takt von Disciplines Schritten.",
+        "0:50 - 0:59: Sanftes Ausklingen der Musik mit einem kristallklaren, goldenen Erfolgs-Chime und warmer Erzählerstimme."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-26T12:23:17.615983+00:00"
     }
   ],
   "processed_comments": [],
@@ -1118,10 +1145,11 @@
       "Jonglier-Challenge": 1,
       "Hula-Hoop-Challenge": 1,
       "Medizinball-Slam-Challenge": 1,
-      "Dead-Hang-Challenge": 1
+      "Dead-Hang-Challenge": 1,
+      "Farmer's-Walk-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 35,
+      "3D-Comic-Shorts": 36,
       "Cinematic 3D Animation Story": 4
     },
     "styles": {
@@ -1158,7 +1186,8 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, lichtdurchflutete At": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchfluteter Outdoor-Calisth": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, futuristische Granit": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, futuristische Schwim": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, futuristische Schwim": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, von goldenem Abendli": 1
     },
     "recent_approaches": [
       {
@@ -1433,6 +1462,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, futuristische Schwimmhalle mit glasklarem, türkisfarbenem Wasser, realistischen Lichtbrechungen (Caustics) auf dem Beckenboden, sanfter Tiefenschärfe und weichen Schattenwurf. Vier stilisierte 3D-Charaktere in aerodynamischer Schwimmkleidung mit markanter Mimik und plastischen Silhouetten.",
         "trend_reason": "Schwimmen, Ausdauertraining und Pacing-Challenges generieren auf YouTube Shorts hohe Klickraten und Interaktionen."
+      },
+      {
+        "episode": 43,
+        "topic": "Farmer's-Walk-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, von goldenem Abendlicht geflutete Freiluft-Athletikanlage mit roter Tartanbahn, markierten Tragekorridoren, schweren Farmer's-Walk-Hantelgriffen und plastischen 3D-Charakteren mit lebendiger Mimik, weichen Schatten und kinoreifer Tiefenschärfe.",
+        "trend_reason": "Farmer's Walk und funktionelles Grip-Strength-Training boomen als ultimativer Test für Core-Stabilität, Willenskraft und gesunde Körperhaltung auf YouTube Shorts."
       }
     ]
   }
