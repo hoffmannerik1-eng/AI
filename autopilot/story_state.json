@@ -1,5 +1,5 @@
 {
-  "episode": 44,
+  "episode": 45,
   "history": [
     {
       "episode": 1,
@@ -1134,6 +1134,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-26T21:22:19.938370+00:00"
+    },
+    {
+      "episode": 45,
+      "title": "Folge 45: Der Gang des eisernen Bären",
+      "topic": "Bärenkrabbeln-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Bärenkrabbeln",
+      "trend_reason": "Functional-Fitness- und Tiergang-Challenges (Animal Flow / Bear Crawl) trenden viral als ultimative Core- und Stabilitäts-Tests.",
+      "story": "Vier stilisierte Freunde stellen sich auf dem sonnendurchfluteten Rasen-Parcours eines modernen Sportparks der 500-Meter-Bärenkrabbeln-Challenge. Ego prahlt großspurig mit explosivem Vorwärtssprint auf allen vieren, verliert sofort das Gleichgewicht und stürzt vornüber ins Gras. Motivation legt in den ersten Tagen mit purem Übermut los, überlastet jedoch rasch Schultern und Handgelenke und gibt auf. Obsession krabbelt verbissen nachts unter Flutlicht weiter, verweigert Pausen und wird durch akute Wadenkrämpfe zu einer heilsamen Erholungspause gezwungen. Nur Discipline hält die Knie konstant wenige Zentimeter über dem Rasen, wahrt einen geraden Rücken und meistert gelassen die vollen fünfhundert Meter bis zur Ziellinie.",
+      "script": "Tag eins auf dem sonnigen Athletik-Rasen: Wer meistert fünfhundert Meter Bärenkrabbeln? Ego höhnt: „Ich sprinte auf allen vieren an euch vorbei!“ – und stürzt prompt vornüber ins Gras. Motivation krabbelt feurig los, doch an Tag sechs streiken ihre Handgelenke. Obsession kriecht verbissen durch die Nacht: „Kein Aufstehen!“, bis stechende Krämpfe eine Pause erzwingen. Ego stöhnt frustriert. Nur Discipline schiebt die Knie stoisch knapp über den Boden. Meter für Meter. Denn echte Rumpfkraft braucht kein blindes Rasen – sondern Haltung und Beständigkeit.",
+      "edit_plan": [
+        "0:00-0:12: Explosiver Hook mit Titelfrage, schneller Zoom auf Egos überheblichen Hechtsprung und abrupten Rasensturz.",
+        "0:12-0:24: Dynamischer Whip-Pan zu Tag 6, Fokus auf Motivations brennende Handgelenke und Aufgeben, Zähler steigen dezent ein.",
+        "0:24-0:36: Schneller Lichtwechsel zu Tag 16 im düsteren Flutlicht, Zeitraffer-Kriechen von Obsession bis zum plötzlichen Krampf-Stopp.",
+        "0:36-0:48: Fließender Match-Cut zu Tag 30, stetige Vorwärtsfahrt mit Discipline in tiefer, perfekter Knie- und Rückenhaltung.",
+        "0:48-0:60: Minimalistisches Einblenden des finalen 500-m-Counters, kurzes Innehalten und markante Schluss-Pose mit Botschaft."
+      ],
+      "sound_plan": [
+        "0:00-0:12: Kräftiger Start-Bass mit leisem Pfeifsignal, gefolgt von einem dumpfen Rasen-Plumps bei Egos Sturz.",
+        "0:12-0:24: Antreibender Drum-Beat, der beim Seufzer und Handgelenkschütteln von Motivation kurz filtergedämpft wird.",
+        "0:24-0:36: Düster-pulsierende Synthesizer-Klänge für die Flutlichtnacht, begleitet von schnellem Atmen und einem abrupten Stopp-Effekt.",
+        "0:36-0:48: Harmonische, warme Streicher- und Synth-Akkorde im gleichmäßigen 4/4-Takt, synchron zu Disciplines ruhigen Hand- und Fußschritten.",
+        "0:48-0:60: Klarer, goldener Bestätigungs-Chime beim Überqueren der Ziellinie, ausklingend in ruhiger, motivierender Musik."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-27T04:10:13.508373+00:00"
     }
   ],
   "processed_comments": [],
@@ -1174,10 +1201,11 @@
       "Medizinball-Slam-Challenge": 1,
       "Dead-Hang-Challenge": 1,
       "Farmer's-Walk-Challenge": 1,
-      "Schlittenschieben-Challenge": 1
+      "Schlittenschieben-Challenge": 1,
+      "Bärenkrabbeln-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 37,
+      "3D-Comic-Shorts": 38,
       "Cinematic 3D Animation Story": 4
     },
     "styles": {
@@ -1215,16 +1243,10 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchfluteter Outdoor-Calisth": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, futuristische Granit": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, futuristische Schwim": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, von goldenem Abendli": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, von goldenem Abendli": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiger, sonnendurchfluteter ": 1
     },
     "recent_approaches": [
-      {
-        "episode": 5,
-        "topic": "Treppen-Challenge",
-        "format": "3D-Comic-Shorts",
-        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine futuristische Freiluft-Treppenanlage aus hellem Beton und Glas über einer sonnigen Metropole. Plastische Texturen, weiche Lichtschatten, Tiefenschärfe und klare Leuchtakzente bei den Charakteren.",
-        "trend_reason": "Treppenlauf- und Stufen-Challenges boomen auf YouTube Shorts als visuell packende Metapher für Disziplin und Gewohnheiten."
-      },
       {
         "episode": 6,
         "topic": "Schwimm-Challenge",
@@ -1497,6 +1519,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, lichtdurchflutete Athletikhalle mit samtgrünem Kunstrasen-Sprintstreifen, massiven Prowler-Schlitten aus mattschwarzem Stahl und Hantelscheiben. Weiches Sonnenlicht durch raumhohe Fenster, sichtbare Bodenreflexionen, realistische Kontaktschatten und dynamische Kamerafahrten mit cineastischer Tiefenschärfe.",
         "trend_reason": "Hyrox- und Functional-Fitness-Workouts wie das Schlittenschieben (Sled Push) trenden viral für Ausdauer, mentale Härte und sauberes Pacing."
+      },
+      {
+        "episode": 45,
+        "topic": "Bärenkrabbeln-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiger, sonnendurchfluteter Athletik-Rasen mit markierten Bahnen, weichem warmem Morgenlicht, plastischen Schatten, realistischen Grashalmen und filmischer Tiefenschärfe. Vier stilisierte 3D-Figuren mit lebendiger Mimik, markanten Outfits und konsistentem Look.",
+        "trend_reason": "Functional-Fitness- und Tiergang-Challenges (Animal Flow / Bear Crawl) trenden viral als ultimative Core- und Stabilitäts-Tests."
       }
     ]
   }
