@@ -1,5 +1,5 @@
 {
-  "episode": 46,
+  "episode": 47,
   "history": [
     {
       "episode": 1,
@@ -1188,6 +1188,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-27T12:52:12.789397+00:00"
+    },
+    {
+      "episode": 47,
+      "title": "Folge 47: Der Zug an die Himmelsstange",
+      "topic": "Klimmzug-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Klimmzüge",
+      "trend_reason": "Klimmzüge gehören zu den ikonischsten Calisthenics-Übungen überhaupt und demonstrieren das Zusammenspiel von Geduld, Technik und Erholung.",
+      "story": "Vier stilisierte Freunde treten in einem weitläufigen Outdoor-Calisthenics-Park zur 500-Klimmzug-Challenge an einer massiven Stahlstange an. Ego will sofort mit einarmigen Klimmzügen und Schwungbewegungen imponieren, verliert jedoch jede Körperspannung und scheidet früh aus. Motivation powert euphorisch in den ersten Tagen drauflos, doch ihr Feuer erlischt rasch bei einsetzender Muskelermüdung. Obsession klammert sich verbissen Tag und Nacht an das Metall, ignoriert schmerzende Faszien und wird durch taube Unterarme zu einer heilsamen Schonpause gezwungen. Nur Discipline achtet auf vollen Bewegungsumfang, kontrollierten Zug aus dem Latissimus und gleichmäßige Atmung – und vollendet gelassen als Einzige die vollen fünfhundert Wiederholungen.",
+      "script": "Tag eins an der monumentalen Klimmzugstange: Wer schafft fünfhundert saubere Klimmzüge? Ego höhnt: „Ich ziehe fünfzig Stück mit einer Hand!“ – und baumelt zappelig im Wind. Motivation powert enthusiastisch los, doch an Tag fünf schwinden die Kräfte – Abbruch! Obsession pumpt verbissen durch die Nacht: „Kein Loslassen!“, bis zuckende Unterarme eine Schonpause erzwingen. Ego sackt entkräftet ab. Nur Discipline zieht sich stoisch nach oben. Zug für Zug. Denn wahre Zugkraft braucht kein wildes Reißen – sondern eiserne Geduld.",
+      "edit_plan": [
+        "0:00-0:03: Dynamischer Vertikal-Zoom vom Boden zur Stange mit Einstiegs-Hook und Pop-up der Challenge-Frage.",
+        "0:03-0:15: Schneller Schnitt auf Egos wackeligen Versuch, gefolgt von einer dynamischen Zähler-Animation an Tag 1.",
+        "0:15-0:28: Peitschen-Übergang zu Tag 5, Nahaufnahme von Motivations erschöpftem Gesicht und Score-Anstieg.",
+        "0:28-0:42: Atmosphärischer Lichtwechsel zur Nacht an Tag 15 mit Fokus auf Obsessions brennende Unterarme und heilsame Pause.",
+        "0:42-0:58: Gleitender Zeitraffer in die Morgensonne an Tag 25, Zeitlupen-Finish von Disciplines letztem Zug und markanter Schlusstitel."
+      ],
+      "sound_plan": [
+        "0:00-0:03: Metallisches Greifgeräusch (Klick-Klack von Kreide auf Stahl), untermalt von einem ansteigenden Synth-Whoosh.",
+        "0:03-0:15: Humorvoller Feder-Sound bei Egos unsauberem Hängen und rhythmischer Beat-Einstieg mit dezentem Tickern.",
+        "0:15-0:28: Dumpfer Bass-Hit beim Aufprall von Motivations Schuhen im Kies und sanftes Nachlassen des Drum-Patterns.",
+        "0:28-0:42: Nächtlicher Wind-Sound, gefolgt von einem knisternden Herzschlag-Effekt bei Obsessions Zwangspause.",
+        "0:42-0:58: Triumphaler, warmer Orchester-Akkord, metallisches Klirren der gelösten Stange und sanfter Ausklang des Synths."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-27T21:54:08.558075+00:00"
     }
   ],
   "processed_comments": [],
@@ -1199,7 +1226,7 @@
       "Liegestütze-Challenge": 1,
       "Radfahren-Challenge": 1,
       "Lauf-Challenge": 1,
-      "Klimmzug-Challenge": 1,
+      "Klimmzug-Challenge": 2,
       "Lern-Challenge": 1,
       "Wandern": 1,
       "Tanz-Challenge": 1,
@@ -1232,7 +1259,7 @@
       "Bärenkrabbeln-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 38,
+      "3D-Comic-Shorts": 39,
       "Cinematic 3D Animation Story": 5
     },
     "styles": {
@@ -1271,16 +1298,10 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, futuristische Granit": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, futuristische Schwim": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, von goldenem Abendli": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiger, sonnendurchfluteter ": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiger, sonnendurchfluteter ": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchfluteter Outdoor-Calist": 1
     },
     "recent_approaches": [
-      {
-        "episode": 7,
-        "topic": "Liegestütze-Challenge",
-        "format": "3D-Comic-Shorts",
-        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein moderner Calisthenics-Park bei Sonnenuntergang mit Holzböden, mattschwarzen Stahlstangen und warmem Gegenlicht über einer Skyline. Plastische 3D-Charaktere mit feinen Texturen, weichen Schatten, Tiefenschärfe und charakteristischen Farbpaletten.",
-        "trend_reason": "Push-up- und Calisthenics-Challenges zählen auf YouTube Shorts zu den reichweitenstärksten Fitnessthemen, da sie Fokus, Körperbeherrschung und Gewohnheitsbildung pointiert visualisieren."
-      },
       {
         "episode": 8,
         "topic": "Radfahren-Challenge",
@@ -1553,6 +1574,13 @@
         "format": "Cinematic 3D Animation Story",
         "style": "Cinematischer 3D-Animationsfilm-Look: stilisierte dreidimensional wirkende Figuren mit ausdrucksstarken Gesichtern, plastischen Materialien, weichen Schatten, volumetrischem Licht, Tiefenschärfe und farbigen Filmsets. Vertikales 9:16-Video.",
         "trend_reason": "Eigenständige Folge im festgelegten Vergleichsformat."
+      },
+      {
+        "episode": 47,
+        "topic": "Klimmzug-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchfluteter Outdoor-Calisthenics-Park mit Sichtbeton-Elementen, polierten Edelstahlstangen und feinem Kiesboden vor urbaner Skyline. Vier stilisierte 3D-Figuren: Motivation (rot-orange), Ego (violett), Obsession (orange), Discipline (goldgelb). Weiches Gegenlicht, volumetrischer Staub, cineastische Tiefenschärfe, plastische Schatten und minimalistisch animierte Zähleranzeigen.",
+        "trend_reason": "Klimmzüge gehören zu den ikonischsten Calisthenics-Übungen überhaupt und demonstrieren das Zusammenspiel von Geduld, Technik und Erholung."
       }
     ]
   }
