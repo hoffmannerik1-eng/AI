@@ -1,5 +1,5 @@
 {
-  "episode": 45,
+  "episode": 46,
   "history": [
     {
       "episode": 1,
@@ -1161,6 +1161,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-27T04:10:13.508373+00:00"
+    },
+    {
+      "episode": 46,
+      "title": "Folge 46: Motivation vs Ego vs Obsession vs Discipline",
+      "topic": "Disziplin, Motivation, Ego und Obsession",
+      "format": "Cinematic 3D Animation Story",
+      "challenge": "RADFAHREN",
+      "trend_reason": "Eigenständige Folge im festgelegten Vergleichsformat.",
+      "story": "Vier Kräfte betreten die Bühne – und heute wartet radfahren! Motivation ruft: \"Los, das schaffen wir!\" Doch nach dem ersten Rückschlag wird es still. Ego knurrt: \"Ich gebe niemals auf!\" Obsession will immer weiter, bis Discipline sie stoppt: \"Pause machen ist auch Stärke.\" Dann kommt die Wendung: Nicht der lauteste Start gewinnt, sondern wer klug und regelmäßig weitermacht!",
+      "script": "Vier Kräfte betreten die Bühne – und heute wartet radfahren! Motivation ruft: \"Los, das schaffen wir!\" Doch nach dem ersten Rückschlag wird es still. Ego knurrt: \"Ich gebe niemals auf!\" Obsession will immer weiter, bis Discipline sie stoppt: \"Pause machen ist auch Stärke.\" Dann kommt die Wendung: Nicht der lauteste Start gewinnt, sondern wer klug und regelmäßig weitermacht!",
+      "edit_plan": [
+        "Sofortiger DAY-1-Hook mit Timer und Challenge-Frage",
+        "Vier Figuren nebeneinander, farbige Lichtkegel",
+        "Schnelle Tageswechsel und animierte Zähler",
+        "Spannender Vergleich kurz vor dem Ende",
+        "Discipline-Reveal und klare Schlussbotschaft"
+      ],
+      "sound_plan": [
+        "Tiefer atmosphärischer Auftakt",
+        "Leises rhythmisches Original-Ticken",
+        "Steigernder Original-Beat",
+        "Kurzer Spannungs-Whoosh",
+        "Ruhiger kraftvoller Abschlussklang"
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-27T12:52:12.789397+00:00"
     }
   ],
   "processed_comments": [],
@@ -1191,7 +1218,7 @@
       "Hampelmann-Challenge": 1,
       "Crunches-Challenge": 1,
       "Wadenheben-Challenge": 1,
-      "Disziplin, Motivation, Ego und Obsession": 4,
+      "Disziplin, Motivation, Ego und Obsession": 5,
       "Bouldern-Challenge": 1,
       "Sonnengruß-Challenge": 1,
       "Handstand-Challenge": 1,
@@ -1206,7 +1233,7 @@
     },
     "formats": {
       "3D-Comic-Shorts": 38,
-      "Cinematic 3D Animation Story": 4
+      "Cinematic 3D Animation Story": 5
     },
     "styles": {
       "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format. Stilisierte 3D-Charaktere in einer sonnend": 1,
@@ -1232,7 +1259,7 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine futuristische, sonnendurchflutete": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Box-L": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiges, sonnendurchflutetes ": 3,
-      "Cinematischer 3D-Animationsfilm-Look: stilisierte dreidimensional wirkende Figuren mit ausdrucksstar": 4,
+      "Cinematischer 3D-Animationsfilm-Look: stilisierte dreidimensional wirkende Figuren mit ausdrucksstar": 5,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine moderne, weitläufige Boulder- und": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchflutetes Teakholz-Pavil": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine minimalistische, moderne Athletik": 1,
@@ -1247,13 +1274,6 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiger, sonnendurchfluteter ": 1
     },
     "recent_approaches": [
-      {
-        "episode": 6,
-        "topic": "Schwimm-Challenge",
-        "format": "3D-Comic-Shorts",
-        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Schwimmstadion mit türkisfarbenem Wasser, realistischen Lichtbrechungen (Caustics), dynamischer Wassersimulation und Tiefenschärfe. Vier plastische 3D-Figuren mit ausdrucksstarker Mimik und leuchtenden Farbakzenten.",
-        "trend_reason": "Schwimm- und Ausdauer-Challenges begeistern auf YouTube Shorts durch dynamische Wasser-Visuals und vermitteln eindrucksvoll den Wert von Atemtechnik und Rhythmus."
-      },
       {
         "episode": 7,
         "topic": "Liegestütze-Challenge",
@@ -1526,6 +1546,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiger, sonnendurchfluteter Athletik-Rasen mit markierten Bahnen, weichem warmem Morgenlicht, plastischen Schatten, realistischen Grashalmen und filmischer Tiefenschärfe. Vier stilisierte 3D-Figuren mit lebendiger Mimik, markanten Outfits und konsistentem Look.",
         "trend_reason": "Functional-Fitness- und Tiergang-Challenges (Animal Flow / Bear Crawl) trenden viral als ultimative Core- und Stabilitäts-Tests."
+      },
+      {
+        "episode": 46,
+        "topic": "Disziplin, Motivation, Ego und Obsession",
+        "format": "Cinematic 3D Animation Story",
+        "style": "Cinematischer 3D-Animationsfilm-Look: stilisierte dreidimensional wirkende Figuren mit ausdrucksstarken Gesichtern, plastischen Materialien, weichen Schatten, volumetrischem Licht, Tiefenschärfe und farbigen Filmsets. Vertikales 9:16-Video.",
+        "trend_reason": "Eigenständige Folge im festgelegten Vergleichsformat."
       }
     ]
   }
