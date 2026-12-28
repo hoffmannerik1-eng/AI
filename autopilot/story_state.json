@@ -1,5 +1,5 @@
 {
-  "episode": 47,
+  "episode": 48,
   "history": [
     {
       "episode": 1,
@@ -1215,6 +1215,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-27T21:54:08.558075+00:00"
+    },
+    {
+      "episode": 48,
+      "title": "Folge 48: Der Lauf durch das goldene Tal",
+      "topic": "Lauf-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Laufen",
+      "trend_reason": "Lauf- und Ausdauer-Challenges begeistern Millionen auf YouTube Shorts durch Dynamik, Naturkulissen und inspirierende Durchhalte-Geschichten.",
+      "story": "Vier stilisierte Freunde treten auf einem malerischen, sonnendurchfluteten Waldtrail zur 100-Kilometer-Lauf-Challenge an. Ego will mit halsbrecherischem Sprint-Tempo sofort dominieren, übersäuert rasant und bricht entkräftet zusammen. Motivation startet euphorisch und voller Feuer, brennt sich jedoch in der ersten Woche aus und scheidet mit zittrigen Beinen aus. Obsession läuft verbissen Tag und Nacht ohne Ruhephasen weiter, bis schwere Schienbeinschmerzen eine heilsame Erholungspause erzwingen. Nur Discipline achtet auf ökonomische Schrittfrequenz, kontrollierten Puls und stetiges Pacing – und erreicht gelassen als Einzige die 100-Kilometer-Marke.",
+      "script": "Tag eins auf dem sonnigen Waldtrail: Wer bezwingt hundert Kilometer Dauerlauf? Ego spottet: „Ich sprinte die Distanz in Rekordzeit ab!“ – und rast blindlings voran. Motivation rennt mit flammendem Jubel an, doch an Tag sechs streiken die Waden – Abbruch! Obsession läuft verbissen drei Nächte ohne Schlaf durch: „Kein Stehenbleiben!“, bis brennende Schienbeine eine Zwangspause fordern. Ego taumelt keuchend zu Boden. Nur Discipline hält stoisch die Schrittfrequenz. Kilometer für Kilometer, mit ruhigem Atem. Denn echte Ausdauer braucht kein wildes Rasen – sondern Beständigkeit.",
+      "edit_plan": [
+        "0:00 - 0:12: Dynamischer Start-Hook, Reißschwenk auf Egos überhasteten Vollsprint und Aufpoppen der Challenge-Frage.",
+        "0:12 - 0:24: Schneller Tageswechsel zu Tag sechs mit Kamera-Zoom auf Motivations zittrige Beine und entkräfteten Ausstieg.",
+        "0:24 - 0:38: Düsterer Farbwechsel zur Nachtszene, Zeitlupen-Detail auf Obsessions überlastetes Schienbein und Zwangspause.",
+        "0:38 - 0:48: Epischer Tracking-Shot hinter Discipline her, deren Schrittzähler in goldenem Licht stetig auf 100 km klettert.",
+        "0:48 - 0:58: Strahlende Schlusseinstellung mit weicher Tiefenschärfe, Finale-Zoom und Einblendung der Lebensweisheit."
+      ],
+      "sound_plan": [
+        "0:00 - 0:12: Schneller, treibender Akustik-Percussion-Beat, wirbelndes Blätterrauschen und Egos spöttischer Lacher.",
+        "0:12 - 0:24: Dumpfer Basston beim Ausscheiden Motivations, gefolgt von schwerem Keuchen.",
+        "0:24 - 0:38: Unheimlich hallender Herzschlag und dumpfes Knacken für Obsessions Überlastung, gefolgt von Stille.",
+        "0:38 - 0:48: Rhythmisches, metronomartiges Auftreten auf weichem Waldboden und ein warmer, aufsteigender Synth-Akkord.",
+        "0:48 - 0:58: Harmonisch aufgelöster Schlusston mit sanftem Windrauschen und klarer Sprecher-Pointe."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-28T04:42:58.372197+00:00"
     }
   ],
   "processed_comments": [],
@@ -1225,7 +1252,7 @@
       "Schwimm-Challenge": 2,
       "Liegestütze-Challenge": 1,
       "Radfahren-Challenge": 1,
-      "Lauf-Challenge": 1,
+      "Lauf-Challenge": 2,
       "Klimmzug-Challenge": 2,
       "Lern-Challenge": 1,
       "Wandern": 1,
@@ -1259,7 +1286,7 @@
       "Bärenkrabbeln-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 39,
+      "3D-Comic-Shorts": 40,
       "Cinematic 3D Animation Story": 5
     },
     "styles": {
@@ -1299,16 +1326,10 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, futuristische Schwim": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, von goldenem Abendli": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiger, sonnendurchfluteter ": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchfluteter Outdoor-Calist": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchfluteter Outdoor-Calist": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein malerischer Naturtrail durch einen": 1
     },
     "recent_approaches": [
-      {
-        "episode": 8,
-        "topic": "Radfahren-Challenge",
-        "format": "3D-Comic-Shorts",
-        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine atemberaubende alpine Passstraße mit geschwungenen Haarnadelkurven, dramatischem Bergpanorama, weichem Morgen- und Abendlicht sowie feiner Tiefenschärfe. Vier ausdrucksstarke 3D-Charaktere auf stylischen Rennrädern in ihren charakteristischen Signalfarben mit dynamischer Kurbel-Animation.",
-        "trend_reason": "Rennrad- und Ausdauer-Challenges boomen auf Social Media durch ästhetische Landschaftsaufnahmen und die zeitlose Botschaft von Pacing und Durchhaltevermögen."
-      },
       {
         "episode": 9,
         "topic": "Lauf-Challenge",
@@ -1581,6 +1602,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchfluteter Outdoor-Calisthenics-Park mit Sichtbeton-Elementen, polierten Edelstahlstangen und feinem Kiesboden vor urbaner Skyline. Vier stilisierte 3D-Figuren: Motivation (rot-orange), Ego (violett), Obsession (orange), Discipline (goldgelb). Weiches Gegenlicht, volumetrischer Staub, cineastische Tiefenschärfe, plastische Schatten und minimalistisch animierte Zähleranzeigen.",
         "trend_reason": "Klimmzüge gehören zu den ikonischsten Calisthenics-Übungen überhaupt und demonstrieren das Zusammenspiel von Geduld, Technik und Erholung."
+      },
+      {
+        "episode": 48,
+        "topic": "Lauf-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein malerischer Naturtrail durch einen sonnendurchfluteten Kiefernwald mit goldenen Lichtstrahlen, weichem Waldboden und sichtbarer Tiefenschärfe. Vier stilisierte 3D-Charaktere mit lebendiger Mimik und dynamischer Lauf-Physik. Subtile digitale Zähler und Tages-Banner.",
+        "trend_reason": "Lauf- und Ausdauer-Challenges begeistern Millionen auf YouTube Shorts durch Dynamik, Naturkulissen und inspirierende Durchhalte-Geschichten."
       }
     ]
   }
