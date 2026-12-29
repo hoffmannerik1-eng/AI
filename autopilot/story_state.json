@@ -1,5 +1,5 @@
 {
-  "episode": 51,
+  "episode": 52,
   "history": [
     {
       "episode": 1,
@@ -1323,6 +1323,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-29T14:36:46.678461+00:00"
+    },
+    {
+      "episode": 52,
+      "title": "Folge 52: Motivation vs Ego vs Obsession vs Discipline",
+      "topic": "Disziplin, Motivation, Ego und Obsession",
+      "format": "Cinematic 3D Animation Story",
+      "challenge": "SEILSPRINGEN",
+      "trend_reason": "Eigenständige Folge im festgelegten Vergleichsformat.",
+      "story": "Vier Kräfte betreten die Bühne – und heute wartet seilspringen! Motivation ruft: \"Los, das schaffen wir!\" Doch nach dem ersten Rückschlag wird es still. Ego knurrt: \"Ich gebe niemals auf!\" Obsession will immer weiter, bis Discipline sie stoppt: \"Pause machen ist auch Stärke.\" Dann kommt die Wendung: Nicht der lauteste Start gewinnt, sondern wer klug und regelmäßig weitermacht!",
+      "script": "Vier Kräfte betreten die Bühne – und heute wartet seilspringen! Motivation ruft: \"Los, das schaffen wir!\" Doch nach dem ersten Rückschlag wird es still. Ego knurrt: \"Ich gebe niemals auf!\" Obsession will immer weiter, bis Discipline sie stoppt: \"Pause machen ist auch Stärke.\" Dann kommt die Wendung: Nicht der lauteste Start gewinnt, sondern wer klug und regelmäßig weitermacht!",
+      "edit_plan": [
+        "Sofortiger DAY-1-Hook mit Timer und Challenge-Frage",
+        "Vier Figuren nebeneinander, farbige Lichtkegel",
+        "Schnelle Tageswechsel und animierte Zähler",
+        "Spannender Vergleich kurz vor dem Ende",
+        "Discipline-Reveal und klare Schlussbotschaft"
+      ],
+      "sound_plan": [
+        "Tiefer atmosphärischer Auftakt",
+        "Leises rhythmisches Original-Ticken",
+        "Steigernder Original-Beat",
+        "Kurzer Spannungs-Whoosh",
+        "Ruhiger kraftvoller Abschlussklang"
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-29T23:08:35.486299+00:00"
     }
   ],
   "processed_comments": [],
@@ -1353,7 +1380,7 @@
       "Hampelmann-Challenge": 1,
       "Crunches-Challenge": 1,
       "Wadenheben-Challenge": 1,
-      "Disziplin, Motivation, Ego und Obsession": 7,
+      "Disziplin, Motivation, Ego und Obsession": 8,
       "Bouldern-Challenge": 1,
       "Sonnengruß-Challenge": 1,
       "Handstand-Challenge": 1,
@@ -1368,7 +1395,7 @@
     },
     "formats": {
       "3D-Comic-Shorts": 41,
-      "Cinematic 3D Animation Story": 7
+      "Cinematic 3D Animation Story": 8
     },
     "styles": {
       "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format. Stilisierte 3D-Charaktere in einer sonnend": 1,
@@ -1394,7 +1421,7 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine futuristische, sonnendurchflutete": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Box-L": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiges, sonnendurchflutetes ": 3,
-      "Cinematischer 3D-Animationsfilm-Look: stilisierte dreidimensional wirkende Figuren mit ausdrucksstar": 7,
+      "Cinematischer 3D-Animationsfilm-Look: stilisierte dreidimensional wirkende Figuren mit ausdrucksstar": 8,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine moderne, weitläufige Boulder- und": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchflutetes Teakholz-Pavil": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine minimalistische, moderne Athletik": 1,
@@ -1411,13 +1438,6 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein malerischer Naturtrail durch einen": 1
     },
     "recent_approaches": [
-      {
-        "episode": 12,
-        "topic": "Wandern",
-        "format": "3D-Comic-Shorts",
-        "style": "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format, realistische Waldlandschaft mit weichem Licht, Tiefenschärfe und ausdrucksstarken Figuren in leuchtenden Farben.",
-        "trend_reason": "Wanderungen und Natur-Challenges sind auf YouTube Shorts besonders gefragt, weil sie Ausdauer und mentale Stärke zeigen."
-      },
       {
         "episode": 13,
         "topic": "Tanz-Challenge",
@@ -1690,6 +1710,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiger, sonnendurchfluteter Athletik-Dome mit hellem Eschenparkett, deckenhohen Fensterfronten und dezentem Morgennebel. Warme globale Beleuchtung, weiche Bodenschatten, lebendige Mimik und plastische 3D-Figuren.",
         "trend_reason": "Bodyweight-Challenges und Kniebeugen-Formchecks erzeugen auf YouTube Shorts enorme Watchtime durch messbare Wiederholungszähler und klare Haltungslektionen."
+      },
+      {
+        "episode": 52,
+        "topic": "Disziplin, Motivation, Ego und Obsession",
+        "format": "Cinematic 3D Animation Story",
+        "style": "Cinematischer 3D-Animationsfilm-Look: stilisierte dreidimensional wirkende Figuren mit ausdrucksstarken Gesichtern, plastischen Materialien, weichen Schatten, volumetrischem Licht, Tiefenschärfe und farbigen Filmsets. Vertikales 9:16-Video.",
+        "trend_reason": "Eigenständige Folge im festgelegten Vergleichsformat."
       }
     ]
   }
