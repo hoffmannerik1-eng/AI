@@ -1,5 +1,5 @@
 {
-  "episode": 50,
+  "episode": 51,
   "history": [
     {
       "episode": 1,
@@ -1296,6 +1296,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-29T01:43:13.350140+00:00"
+    },
+    {
+      "episode": 51,
+      "title": "Folge 51: Das Fundament der eisernen Kniebeuge",
+      "topic": "Kniebeugen-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Kniebeugen-Challenge",
+      "trend_reason": "Bodyweight-Challenges und Kniebeugen-Formchecks erzeugen auf YouTube Shorts enorme Watchtime durch messbare Wiederholungszähler und klare Haltungslektionen.",
+      "story": "Vier stilisierte Freunde treten in einem lichtdurchfluteten Athletik-Dome zur 1.000-Kniebeugen-Challenge an. Ego prahlt mit halsbrecherischem Tempo und unsauberer Halbtiefe, verliert jede Rumpfstabilität und scheidet frustriert mit Rückenschmerzen aus. Motivation stürmt mitreißend los, verausgabt sich in den ersten Tagen und gibt wegen brennenden Oberschenkeln auf. Obsession trainiert stur die Nächte durch ohne Erholung, bis überlastete Kniegelenke eine heilsame Schonpause erzwingen. Nur Discipline senkt die Hüfte kontrolliert bis in den vollen Bewegungsumfang, federt sanft aus den Fersen ab und vollendet gelassen als Einzige alle tausend Wiederholungen.",
+      "script": "Tag eins im sonnigen Athletik-Dome: Wer schafft tausend tiefe Kniebeugen? Ego spottet: „Ich fege im Rekordtempo durch!“ – und sackt prompt ins Hohlkreuz. Motivation powert begeistert los, bricht aber an Tag sechs mit Muskelbrennen ein. Obsession beugt stur durch die Nacht: „Niemals aufrichten!“, bis brennende Knie eine Pause erzwingen. Ego stöhnt frustriert. Nur Discipline senkt die Hüfte stoisch in die Parallele. Kniebeuge für Kniebeuge, stabil und präzise. Denn wahre Beinkraft braucht keine Hektik – sondern stete Haltung!",
+      "edit_plan": [
+        "0:00-0:10: Rasanter Zoom-In auf das Quartett, Day-1-Badge knallt ins Bild mit Challenge-Frage.",
+        "0:10-0:22: Dynamischer Split-Cut zwischen Egos unsauberen Halbbeugen und Motivations euphorischem Blitzstart.",
+        "0:22-0:36: Schneller Wischblenden-Übergang zu Tag sechs und Nachtmodus mit rot pulsierenden Zählern für Überlastung.",
+        "0:36-0:48: Nahaufnahme auf Disciplines saubere Knie- und Fersenausrichtung im zeitlupenhaften Abwärtstrend.",
+        "0:48-0:58: Triumphaler Zoom auf Disciplines finale Wiederholung, Zähler rast auf 1.000, Schlusssatz mit Core-Botschaft."
+      ],
+      "sound_plan": [
+        "0:00-0:10: Tiefer Whoosh-Effekt zum Start, gefolgt von einem rhythmischen, treibenden Drum-Beat.",
+        "0:10-0:22: Trockenes Klick-Geräusch beim Zählerhochlauf, gefolgt von einem dumpfen Knirschen bei Egos Fehlhaltung.",
+        "0:22-0:36: Zischender Soundeffekt für den Tag-Nacht-Wechsel, tiefes Dröhnen bei Obsessions Knieüberlastung.",
+        "0:36-0:48: Beruhigender, warmer Akkord und synchroner Atem-Soundeffekt bei Disciplines Bewegung.",
+        "0:48-0:58: Glasklarer metallischer 'Ding'-Sound bei Erreichen der 1.000, gefolgt von einem harmonischen Bass-Ausklingen."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-29T14:36:46.678461+00:00"
     }
   ],
   "processed_comments": [],
@@ -1311,7 +1338,7 @@
       "Lern-Challenge": 1,
       "Wandern": 1,
       "Tanz-Challenge": 1,
-      "Kniebeugen-Challenge": 1,
+      "Kniebeugen-Challenge": 2,
       "Plank-Challenge": 1,
       "Ruder-Challenge": 1,
       "Box-Jump-Challenge": 1,
@@ -1340,7 +1367,7 @@
       "Bärenkrabbeln-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 40,
+      "3D-Comic-Shorts": 41,
       "Cinematic 3D Animation Story": 7
     },
     "styles": {
@@ -1379,18 +1406,11 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, futuristische Granit": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, futuristische Schwim": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, von goldenem Abendli": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiger, sonnendurchfluteter ": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiger, sonnendurchfluteter ": 2,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchfluteter Outdoor-Calist": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein malerischer Naturtrail durch einen": 1
     },
     "recent_approaches": [
-      {
-        "episode": 11,
-        "topic": "Lern-Challenge",
-        "format": "3D-Comic-Shorts",
-        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine lichtdurchflutete, zweistöckige Zukunfts-Bibliothek mit warmen Eichenholztischen, schwebenden holografischen Karteikarten und deckenhohen Bücherwänden. Warmes Sonnenlicht bricht durch riesige Rundbogenfenster, erzeugt weiche Schattenwürfe und subtile Schärfentiefe. Plastische Figuren mit lebendiger Mimik und individuellen Signalfarben.",
-        "trend_reason": "Lern- und Habit-Tracking-Challenges rund um Sprachen, Spaced Repetition und mentalen Fokus boomen auf YouTube Shorts als einprägsame Metapher für nachhaltige Lerngewohnheiten."
-      },
       {
         "episode": 12,
         "topic": "Wandern",
@@ -1663,6 +1683,13 @@
         "format": "Cinematic 3D Animation Story",
         "style": "Cinematischer 3D-Animationsfilm-Look: stilisierte dreidimensional wirkende Figuren mit ausdrucksstarken Gesichtern, plastischen Materialien, weichen Schatten, volumetrischem Licht, Tiefenschärfe und farbigen Filmsets. Vertikales 9:16-Video.",
         "trend_reason": "Eigenständige Folge im festgelegten Vergleichsformat."
+      },
+      {
+        "episode": 51,
+        "topic": "Kniebeugen-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiger, sonnendurchfluteter Athletik-Dome mit hellem Eschenparkett, deckenhohen Fensterfronten und dezentem Morgennebel. Warme globale Beleuchtung, weiche Bodenschatten, lebendige Mimik und plastische 3D-Figuren.",
+        "trend_reason": "Bodyweight-Challenges und Kniebeugen-Formchecks erzeugen auf YouTube Shorts enorme Watchtime durch messbare Wiederholungszähler und klare Haltungslektionen."
       }
     ]
   }
