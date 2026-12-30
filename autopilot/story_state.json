@@ -1,5 +1,5 @@
 {
-  "episode": 54,
+  "episode": 55,
   "history": [
     {
       "episode": 1,
@@ -1404,6 +1404,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-30T13:53:39.290665+00:00"
+    },
+    {
+      "episode": 55,
+      "title": "Folge 55: Das Fundament der stählernen Liegestütze",
+      "topic": "Liegestütze-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Liegestütze",
+      "trend_reason": "Klassische Eigengewichts-Challenges erzeugen durch klare Zählerstände, sichtbare Körperspannung und den Kontrast von Übermut zu stoischer Konstanz enorme Verweildauer auf YouTube Shorts.",
+      "story": "Vier stilisierte Freunde treten in einem weitläufigen Industrie-Loft mit poliertem Eichenboden zur 500-Liegestütze-Challenge an. Ego prahlt großspurig mit einarmigen Posen, verliert sofort jede Stabilität und scheidet blamiert aus. Motivation legt mit purem Übermut los, verausgabt sich in den ersten Tagen und gibt mit brennender Brustmuskulatur auf. Obsession trainiert stur Tag und Nacht ohne Regenerationspause weiter, bis überlastete Schultern eine heilsame Schonpause fordern. Nur Discipline hält eine brettflache Linie, kontrolliert das Absenken bis zur Faustbreite über dem Boden und meistert gelassen als Einzige alle fünfhundert Liegestütze.",
+      "script": "Tag eins im sonnendurchfluteten Trainings-Loft: Wer bezwingt fünfhundert saubere Liegestütze? Ego spottet: „Ich pumpe hundert Stück einarmig weg!“ – und knickt sofort kraftlos ein. Motivation drückt euphorisch an, doch an Tag fünf brennt die Brust – Abbruch! Obsession pumpt verbissen durch die Nacht: „Niemals absetzen!“, bis zitternde Schultern eine Schonpause erzwingen. Ego stöhnt frustriert. Nur Discipline senkt die Brust stoisch bis knapp über den Holzboden. Liegestütz für Liegestütz, mit stabiler Körperspannung. Denn wahre Druckkraft braucht kein Showgehabe – sondern Ausdauer und Rhythmus!",
+      "edit_plan": [
+        "0:00 - Schneller Zoom-In auf den Bodenstart, kräftige Texteinblendung der Challenge-Frage.",
+        "0:04 - Wischblende nach rechts auf Egos Einsturz und Motivations ermüdende Brustmuskeln.",
+        "0:08 - Dunkler Farbübergang zur Nachtszene mit schnellem Zählertick für Obsession.",
+        "0:12 - Harter Schnitt ins sonnige Finale, Zeitlupe auf Disciplines saubere Absenkung.",
+        "0:16 - Dynamischer Zoom auf den 500er-Goldzähler mit finalem Schlusssatz-Standbild."
+      ],
+      "sound_plan": [
+        "0:00 - Wuchtiger Cinematic-Boom und hallender Startgong, gefolgt von einem treibenden Lo-Fi-Beat.",
+        "0:03 - Dumpfer dumpfer Aufprall-Sound (Thud), als Ego den Boden küsst.",
+        "0:06 - Zischender Atemzug und erlöschendes Feuer-Whoosh bei Motivations Abbruch.",
+        "0:09 - Schnelles metallisches Zähler-Klicken, abgelöst von einem tiefen Erschöpfungs-Echo bei Nacht.",
+        "0:14 - Heller, harmonischer Synth-Akkord und warmer Erfolgs-Klang beim Erreichen der 500."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-30T23:41:36.493784+00:00"
     }
   ],
   "processed_comments": [],
@@ -1412,7 +1439,7 @@
       "Seilspringen-Challenge": 1,
       "Treppen-Challenge": 2,
       "Schwimm-Challenge": 2,
-      "Liegestütze-Challenge": 1,
+      "Liegestütze-Challenge": 2,
       "Radfahren-Challenge": 1,
       "Lauf-Challenge": 2,
       "Klimmzug-Challenge": 2,
@@ -1449,7 +1476,7 @@
       "Monkey-Bar-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 42,
+      "3D-Comic-Shorts": 43,
       "Cinematic 3D Animation Story": 9
     },
     "styles": {
@@ -1475,7 +1502,7 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete I": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine futuristische, sonnendurchflutete": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Box-L": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiges, sonnendurchflutetes ": 3,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiges, sonnendurchflutetes ": 4,
       "Cinematischer 3D-Animationsfilm-Look: stilisierte dreidimensional wirkende Figuren mit ausdrucksstar": 9,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine moderne, weitläufige Boulder- und": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchflutetes Teakholz-Pavil": 1,
@@ -1494,13 +1521,6 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete O": 1
     },
     "recent_approaches": [
-      {
-        "episode": 15,
-        "topic": "Plank-Challenge",
-        "format": "3D-Comic-Shorts",
-        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Athletik-Dojo mit Bambusböden, großen Papier-Schiebetüren, weichem warmem Sonnenlicht und dezenten Schattierungen. Plastische, stilisierte 3D-Figuren mit lebendiger Mimik, leuchtenden Signalfarben, Tiefenschärfe und minimalistisch schwebenden Zähler-Overlays.",
-        "trend_reason": "Core- und Plank-Challenges sind virale Dauerbrenner auf Social Media, da sie mentale Willenskraft, Körperhaltung und Beständigkeit ohne teures Equipment visualisieren."
-      },
       {
         "episode": 16,
         "topic": "Ruder-Challenge",
@@ -1773,6 +1793,13 @@
         "format": "Cinematic 3D Animation Story",
         "style": "Cinematischer 3D-Animationsfilm-Look: stilisierte dreidimensional wirkende Figuren mit ausdrucksstarken Gesichtern, plastischen Materialien, weichen Schatten, volumetrischem Licht, Tiefenschärfe und farbigen Filmsets. Vertikales 9:16-Video.",
         "trend_reason": "Eigenständige Folge im festgelegten Vergleichsformat."
+      },
+      {
+        "episode": 55,
+        "topic": "Liegestütze-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiges, sonnendurchflutetes Trainings-Loft mit polierten Eichendielen, Industrie-Sprossenfenstern und warmem Gegenlicht. Plastische, stilisierte Figuren mit weicher Lichtstreuung, natürlicher Tiefenschärfe und dezent schwebenden Zahlen-Overlays.",
+        "trend_reason": "Klassische Eigengewichts-Challenges erzeugen durch klare Zählerstände, sichtbare Körperspannung und den Kontrast von Übermut zu stoischer Konstanz enorme Verweildauer auf YouTube Shorts."
       }
     ]
   }
