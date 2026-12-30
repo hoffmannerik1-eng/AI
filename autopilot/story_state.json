@@ -1,5 +1,5 @@
 {
-  "episode": 53,
+  "episode": 54,
   "history": [
     {
       "episode": 1,
@@ -1377,6 +1377,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-30T04:48:20.320028+00:00"
+    },
+    {
+      "episode": 54,
+      "title": "Folge 54: Motivation vs Ego vs Obsession vs Discipline",
+      "topic": "Disziplin, Motivation, Ego und Obsession",
+      "format": "Cinematic 3D Animation Story",
+      "challenge": "RADFAHREN",
+      "trend_reason": "Eigenständige Folge im festgelegten Vergleichsformat.",
+      "story": "Vier Kräfte betreten die Bühne – und heute wartet radfahren! Motivation ruft: \"Los, das schaffen wir!\" Doch nach dem ersten Rückschlag wird es still. Ego knurrt: \"Ich gebe niemals auf!\" Obsession will immer weiter, bis Discipline sie stoppt: \"Pause machen ist auch Stärke.\" Dann kommt die Wendung: Nicht der lauteste Start gewinnt, sondern wer klug und regelmäßig weitermacht!",
+      "script": "Vier Kräfte betreten die Bühne – und heute wartet radfahren! Motivation ruft: \"Los, das schaffen wir!\" Doch nach dem ersten Rückschlag wird es still. Ego knurrt: \"Ich gebe niemals auf!\" Obsession will immer weiter, bis Discipline sie stoppt: \"Pause machen ist auch Stärke.\" Dann kommt die Wendung: Nicht der lauteste Start gewinnt, sondern wer klug und regelmäßig weitermacht!",
+      "edit_plan": [
+        "Sofortiger DAY-1-Hook mit Timer und Challenge-Frage",
+        "Vier Figuren nebeneinander, farbige Lichtkegel",
+        "Schnelle Tageswechsel und animierte Zähler",
+        "Spannender Vergleich kurz vor dem Ende",
+        "Discipline-Reveal und klare Schlussbotschaft"
+      ],
+      "sound_plan": [
+        "Tiefer atmosphärischer Auftakt",
+        "Leises rhythmisches Original-Ticken",
+        "Steigernder Original-Beat",
+        "Kurzer Spannungs-Whoosh",
+        "Ruhiger kraftvoller Abschlussklang"
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-30T13:53:39.290665+00:00"
     }
   ],
   "processed_comments": [],
@@ -1407,7 +1434,7 @@
       "Hampelmann-Challenge": 1,
       "Crunches-Challenge": 1,
       "Wadenheben-Challenge": 1,
-      "Disziplin, Motivation, Ego und Obsession": 8,
+      "Disziplin, Motivation, Ego und Obsession": 9,
       "Bouldern-Challenge": 1,
       "Sonnengruß-Challenge": 1,
       "Handstand-Challenge": 1,
@@ -1423,7 +1450,7 @@
     },
     "formats": {
       "3D-Comic-Shorts": 42,
-      "Cinematic 3D Animation Story": 8
+      "Cinematic 3D Animation Story": 9
     },
     "styles": {
       "Hochwertiger 3D-Animationsfilm im vertikalen 9:16-Format. Stilisierte 3D-Charaktere in einer sonnend": 1,
@@ -1449,7 +1476,7 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine futuristische, sonnendurchflutete": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Box-L": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiges, sonnendurchflutetes ": 3,
-      "Cinematischer 3D-Animationsfilm-Look: stilisierte dreidimensional wirkende Figuren mit ausdrucksstar": 8,
+      "Cinematischer 3D-Animationsfilm-Look: stilisierte dreidimensional wirkende Figuren mit ausdrucksstar": 9,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine moderne, weitläufige Boulder- und": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchflutetes Teakholz-Pavil": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine minimalistische, moderne Athletik": 1,
@@ -1467,13 +1494,6 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete O": 1
     },
     "recent_approaches": [
-      {
-        "episode": 14,
-        "topic": "Kniebeugen-Challenge",
-        "format": "3D-Comic-Shorts",
-        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Zen-Gym mit hellem Bambusparkett, großen Panoramafenstern zum japanischen Steingarten, weicher Global Illumination und Tiefenschärfe. Vier plastische 3D-Charaktere in leuchtenden Erkennungsfarben mit ausdrucksstarker Mimik und anatomisch klarer Bewegung.",
-        "trend_reason": "Kniebeugen- und Form-Challenges sind auf YouTube Shorts extrem beliebt, da sie Körperhaltung, Verletzungsprävention und stetige Disziplin greifbar machen."
-      },
       {
         "episode": 15,
         "topic": "Plank-Challenge",
@@ -1746,6 +1766,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete Outdoor-Parcours-Arena mit massiven anthrazitfarbenen Hangelgerüsten, weichem Fallschutzboden, warmem Sonnenlicht mit weichen Schatten, subtilem Tiefenschärfe-Effekt und leuchtenden Charakterfarben.",
         "trend_reason": "Calisthenics, Ninja-Warrior-Elemente und funktionelles Hangeltraining boomen auf YouTube Shorts durch dynamische Kameras und sichtbaren Progress."
+      },
+      {
+        "episode": 54,
+        "topic": "Disziplin, Motivation, Ego und Obsession",
+        "format": "Cinematic 3D Animation Story",
+        "style": "Cinematischer 3D-Animationsfilm-Look: stilisierte dreidimensional wirkende Figuren mit ausdrucksstarken Gesichtern, plastischen Materialien, weichen Schatten, volumetrischem Licht, Tiefenschärfe und farbigen Filmsets. Vertikales 9:16-Video.",
+        "trend_reason": "Eigenständige Folge im festgelegten Vergleichsformat."
       }
     ]
   }
