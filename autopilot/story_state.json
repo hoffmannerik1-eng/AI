@@ -1,5 +1,5 @@
 {
-  "episode": 57,
+  "episode": 58,
   "history": [
     {
       "episode": 1,
@@ -1485,6 +1485,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-31T13:52:54.310590+00:00"
+    },
+    {
+      "episode": 58,
+      "title": "Folge 58: Der Schwung der eisernen Kugel",
+      "topic": "Kettlebell-Swing-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Kettlebell-Swings",
+      "trend_reason": "Kettlebell-Workouts boomen als funktionelles Kraft- und Ausdauertraining auf YouTube Shorts und inspirieren Millionen Fitness-Fans.",
+      "story": "Vier stilisierte Freunde stellen sich in einer sonnendurchfluteten Industrie-Trainingshalle mit poliertem Betonboden der 500-Kettlebell-Swing-Challenge. Ego greift überheblich zur schwersten Gusseisenkugel, reißt unsauber mit den Armen aus dem Hohlkreuz an und scheidet sofort mit schmerzendem Rücken aus. Motivation startet mit mitreißender Euphorie, verausgabt sich jedoch an den ersten Tagen und gibt wegen brennenden Oberschenkeln auf. Obsession trainiert stur Tag und Nacht ohne Regenerationsphasen durch, bis überlastete Unterarme und Sehnen eine heilsame Schonpause erzwingen. Nur Discipline holt den Impuls sauber aus einer kraftvollen Hüftstreckung, hält die Wirbelsäule stabil und vollendet gelassen als Einzige alle fünfhundert Wiederholungen.",
+      "script": "Tag eins in der sonnigen Eisenhalle: Wer meistert fünfhundert explosive Kettlebell-Swings? Ego spottet: „Ich reiße die schwerste Kugel mit den Armen hoch!“ – und verhebt sich sofort den Rücken. Motivation schwingt jubelnd an, bricht aber an Tag fünf erschöpft ein. Obsession hämmert stur durch die Nacht: „Kein Absetzen, die Kugel fliegt!“, bis stechende Sehnen eine Zwangspause erzwingen. Nur Discipline stößt stoisch aus der Hüfte nach vorn. Schwung für Schwung. Denn wahre Schnellkraft braucht kein Reißen – sondern Fokus und Rhythmus.",
+      "edit_plan": [
+        "0:00 - 0:03: Rasanter Hook-Einstieg mit DAY 1 und Einblendung der Challenge-Frage.",
+        "0:03 - 0:13: Schneller Schnitt auf Ego und Motivations scheiternde Tempo-Versuche mit Zähler-Stopp.",
+        "0:13 - 0:26: Dunklerer Lichtwechsel auf Tag 8 mit schnellem Zoom auf Obsessions Zwangspause.",
+        "0:26 - 0:38: Fließende Zeitlupe auf Disciplines saubere Hüftstreckung mit hochzählender Ziffer 500.",
+        "0:38 - 0:45: Goldenes Finale mit zentrierter Botschaft und knackigem Ausklang."
+      ],
+      "sound_plan": [
+        "0:00 - 0:03: Wuchtiger metallischer Gong, gefolgt von einem treibenden, rhythmischen Bass-Beat.",
+        "0:03 - 0:13: Schweres dumpfes Aufprallgeräusch von Egos Kugel und kurzes Seufzen bei Motivations Abbruch.",
+        "0:13 - 0:26: Bedrohlicher Synthesizer-Puls und metallisches Kettenrasseln während der Nachtszene.",
+        "0:26 - 0:38: Rhythmischer, kraftvoller Luftzug bei jedem perfekten Swing von Discipline.",
+        "0:38 - 0:45: Klarer, harmonischer Ausklang mit erhebendem Blechbläser-Akkord zum Zählerstand 500."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-31T23:07:49.532476+00:00"
     }
   ],
   "processed_comments": [],
@@ -1505,7 +1532,7 @@
       "Ruder-Challenge": 1,
       "Box-Jump-Challenge": 2,
       "Burpee-Challenge": 2,
-      "Kettlebell-Swing-Challenge": 1,
+      "Kettlebell-Swing-Challenge": 2,
       "Dips-Challenge": 1,
       "Wandsitz-Challenge": 1,
       "Ausfallschritte-Challenge": 1,
@@ -1530,7 +1557,7 @@
       "Monkey-Bar-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 45,
+      "3D-Comic-Shorts": 46,
       "Cinematic 3D Animation Story": 9
     },
     "styles": {
@@ -1573,16 +1600,10 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchfluteter Outdoor-Calist": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein malerischer Naturtrail durch einen": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete O": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete F": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete F": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete T": 1
     },
     "recent_approaches": [
-      {
-        "episode": 18,
-        "topic": "Burpee-Challenge",
-        "format": "3D-Comic-Shorts",
-        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein modernes, sonnendurchflutetes Rooftop-Gym mit Holzdielen, Trainingsmatten und atemberaubendem Blick auf eine Skyline bei warmem Tageslicht und stimmungsvoller Dämmerung. Vier plastische 3D-Charaktere mit lebendiger Mimik, weichen Schatten, Tiefenschärfe und ihren unverwechselbaren Signalfarben.",
-        "trend_reason": "Burpee- und Calisthenics-Challenges generieren auf YouTube Shorts enorme Reichweiten, da sie Ganzkörperkraft, Durchhaltevermögen und gesunde Selbsteinschätzung dynamisch veranschaulichen."
-      },
       {
         "episode": 19,
         "topic": "Kettlebell-Swing-Challenge",
@@ -1855,6 +1876,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, lichtdurchflutete Athletik-Arena mit bodentiefen Glasfronten, strukturiertem Sichtbeton und hellem Parkett. Plastische, stilisierte 3D-Charaktere mit ausdrucksstarker Mimik, weicher globaler Ausleuchtung, feinen Schattenwürfen und kinoreifer Tiefenschärfe.",
         "trend_reason": "Ganzkörper-Fitness-Challenges mit schnellem Rhythmus und klaren Charakterkontrasten erzielen im 9:16-Format maximale Verweildauer und Interaktion."
+      },
+      {
+        "episode": 58,
+        "topic": "Kettlebell-Swing-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete Trainingshalle aus rauem Sichtbeton und anthrazitfarbenem Gummiboden, dramatische Lichtstreifen durch hohe Sprossenfenster, plastische Gusseisen-Kettlebells und weiche Schatten mit filmischer Tiefenschärfe.",
+        "trend_reason": "Kettlebell-Workouts boomen als funktionelles Kraft- und Ausdauertraining auf YouTube Shorts und inspirieren Millionen Fitness-Fans."
       }
     ]
   }
