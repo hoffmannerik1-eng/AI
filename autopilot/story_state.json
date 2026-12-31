@@ -1,5 +1,5 @@
 {
-  "episode": 55,
+  "episode": 56,
   "history": [
     {
       "episode": 1,
@@ -1431,6 +1431,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-30T23:41:36.493784+00:00"
+    },
+    {
+      "episode": 56,
+      "title": "Folge 56: Der Sprung auf den Holzquader",
+      "topic": "Box-Jump-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Box Jumps",
+      "trend_reason": "Plyometrisches Training und Sprung-Challenges faszinieren Millionen auf Social Media durch Dynamik, Athletik und den Kontrast zwischen ungestümer Wucht und sauberer Landetechnik.",
+      "story": "Vier stilisierte Freunde treten in einer sonnendurchfluteten Athletikhalle zur 500-Box-Jump-Challenge vor massiven hölzernen Plyo-Boxen an. Ego will sofort mit maximaler Höhe und blindem Tempo imponieren, verfehlt die Kante und scheidet blamiert aus. Motivation startet mit mitreißendem Feuereifer, übersäuert jedoch ihre Waden nach wenigen Tagen und gibt auf. Obsession trainiert stur die Nächte durch ohne Schonung der Achillessehnen, bis stechende Reizungen eine heilsame Zwangspause erzwingen. Nur Discipline springt aus stabiler Kniebeuge ab, landet weich wie eine Katze auf der Kastenmitte, steigt kontrolliert herab und vollendet gelassen alle fünfhundert Sprünge.",
+      "script": "Tag eins vor dem massiven Holzquader: Wer bezwingt fünfhundert explosive Box Jumps? Ego prahlt: „Ich springe blind über den höchsten Kasten!“ – und stolpert sofort ab. Motivation federt euphorisch los, bricht aber an Tag fünf mit brennenden Waden ein. Obsession springt verbissen durch die Nacht: „Kein Ausruhen!“, bis überlastete Sehnen eine Zwangspause fordern. Ego schmollt frustriert. Nur Discipline federt stoisch auf das Holz. Sprung für Sprung, mit leiser Landung. Denn wahre Sprungkraft braucht keine Show – sondern Kontrolle und Geduld.",
+      "edit_plan": [
+        "0:00-0:10: Rasanter Hook mit DAY 1-Overlay, Fragestellung und Egos spektakulärem Fehltritt.",
+        "0:10-0:25: Schneller Schnitt zu Tag 5, animierte Zähler-Scores fliegen ein, Motivations Energie verglüht.",
+        "0:25-0:40: Dramatischer Beleuchtungswechsel zu Tag 12 in der Nacht, Fokus auf Obsessions Zwangspause.",
+        "0:40-0:52: Fließender Übergang zu Tag 20 mit goldenem Sonnenaufgang und Disciplines perfektem Sprungrhythmus.",
+        "0:52-1:00: Finaler Zählerstopp auf 500, Slow-Motion-Freeze auf Disciplines ruhigem Lächeln und Kernbotschaft."
+      ],
+      "sound_plan": [
+        "0:00-0:10: Trockener Holz-Aufprall (Thud!), humorvoller Cartoon-Stolper-Sound und Egos überhebliches Lachen.",
+        "0:10-0:25: Schneller werdender Bassbeat, zischendes Aufschnappen und Motivations hechelndes Ausatmen.",
+        "0:25-0:40: Dumpfer, rhythmischer Nacht-Puls, metallisches Sehnen-Pochen und ein sanfter Zisch-Effekt für die Pause.",
+        "0:40-0:52: Energetischer, warmer Orchester-Synth-Akkord, kombiniert mit einem federleichten, satten Landegeräusch.",
+        "0:52-1:00: Heller Erfolgs-Chime beim Erreichen der 500 Sprünge und ein warmer Ausklang für das Voiceover."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-31T04:54:49.521028+00:00"
     }
   ],
   "processed_comments": [],
@@ -1449,7 +1476,7 @@
       "Kniebeugen-Challenge": 2,
       "Plank-Challenge": 1,
       "Ruder-Challenge": 1,
-      "Box-Jump-Challenge": 1,
+      "Box-Jump-Challenge": 2,
       "Burpee-Challenge": 1,
       "Kettlebell-Swing-Challenge": 1,
       "Dips-Challenge": 1,
@@ -1476,7 +1503,7 @@
       "Monkey-Bar-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 43,
+      "3D-Comic-Shorts": 44,
       "Cinematic 3D Animation Story": 9
     },
     "styles": {
@@ -1518,16 +1545,10 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiger, sonnendurchfluteter ": 2,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchfluteter Outdoor-Calist": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein malerischer Naturtrail durch einen": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete O": 1
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete O": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete F": 1
     },
     "recent_approaches": [
-      {
-        "episode": 16,
-        "topic": "Ruder-Challenge",
-        "format": "3D-Comic-Shorts",
-        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein modernes, sonnendurchflutetes Bootshaus mit warmen Holzbalken, großen Glasfronten mit Blick auf ruhiges Wasser, Spiegelungen und weiche Schatten. Vier stilisierte 3D-Charaktere auf futuristischen Rudergeräten mit rotierenden Windrädern, digital leuchtenden Displays und klaren Signalfarben.",
-        "trend_reason": "Ruderergometer- und Ausdauer-Challenges sind auf YouTube Shorts extrem beliebt, weil sie Ganzkörperkraft, Pacing und Beständigkeit bildgewaltig visualisieren."
-      },
       {
         "episode": 17,
         "topic": "Box-Jump-Challenge",
@@ -1800,6 +1821,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiges, sonnendurchflutetes Trainings-Loft mit polierten Eichendielen, Industrie-Sprossenfenstern und warmem Gegenlicht. Plastische, stilisierte Figuren mit weicher Lichtstreuung, natürlicher Tiefenschärfe und dezent schwebenden Zahlen-Overlays.",
         "trend_reason": "Klassische Eigengewichts-Challenges erzeugen durch klare Zählerstände, sichtbare Körperspannung und den Kontrast von Übermut zu stoischer Konstanz enorme Verweildauer auf YouTube Shorts."
+      },
+      {
+        "episode": 56,
+        "topic": "Box-Jump-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete Functional-Training-Arena mit warmem Holzfußboden, massiven Plyo-Boxen aus hellem Birkensperrholz und goldenen Sonnenstrahlen durch industrielle Sprossenfenster. Plastische 3D-Charaktere mit lebendiger Mimik, feinen Schattenwürfen, subtiler Bewegungsunschärfe und kinoähnlicher Tiefenschärfe.",
+        "trend_reason": "Plyometrisches Training und Sprung-Challenges faszinieren Millionen auf Social Media durch Dynamik, Athletik und den Kontrast zwischen ungestümer Wucht und sauberer Landetechnik."
       }
     ]
   }
