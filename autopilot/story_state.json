@@ -1,5 +1,5 @@
 {
-  "episode": 56,
+  "episode": 57,
   "history": [
     {
       "episode": 1,
@@ -1458,6 +1458,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-31T04:54:49.521028+00:00"
+    },
+    {
+      "episode": 57,
+      "title": "Folge 57: Der Rhythmus des eisernen Burpees",
+      "topic": "Burpee-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Burpees",
+      "trend_reason": "Ganzkörper-Fitness-Challenges mit schnellem Rhythmus und klaren Charakterkontrasten erzielen im 9:16-Format maximale Verweildauer und Interaktion.",
+      "story": "Vier stilisierte Freunde treten in einer sonnendurchfluteten Athletik-Arena aus Sichtbeton und warmem Eichenparkett zur 500-Burpee-Challenge an. Ego prahlt großspurig mit maximaler Sprunghöhe und überhastetem Tempo, übersäuert im Eiltempo und scheidet blamiert aus. Motivation startet mit flammender Begeisterung, verausgabt sich an den ersten Tagen komplett und bricht entkräftet ab. Obsession springt stur Tag und Nacht ohne Ruhepause durch, bis überlastete Sehnen eine heilsame Erholungspause erzwingen. Nur Discipline federt stetig in die Hocke, hält die Rumpfspannung beim Liegestütz und landet kontrolliert auf den Fußballen – und vollendet gelassen als Einzige die vollen fünfhundert Burpees.",
+      "script": "Tag eins in der sonnigen Trainingsarena: Wer bezwingt fünfhundert explosive Burpees? Ego prahlt: „Ich springe mit Liegestütz durch die Decke!“ – und bricht sofort entkräftet ein. Motivation hechtet euphorisch los, doch an Tag fünf brennt jeder Muskel – Abbruch! Obsession pumpt stur durch die Nacht: „Keine Pause, immer weiter!“, bis zitternde Gelenke eine Zwangspause erzwingen. Nur Discipline federt stoisch vom Boden ab. Burpee für Burpee. Denn wahre Schnellkraft braucht keine Show – sondern kontinuierliche Ausdauer.",
+      "edit_plan": [
+        "0:00 - Schneller Hook mit 3D-Kamerafahrt auf alle vier Figuren und Texteinblendung der Challenge-Frage.",
+        "0:04 - Rasanter Zoom auf Egos überstürzten Sprung und plötzlicher Freeze-Frame beim Scheitern.",
+        "0:08 - Split-Screen-Moment: Motivations Einbruch bei Tag 5 gegen Obsessions nächtliche Endlosschleife.",
+        "0:12 - Ruhiger, eleganter Schnittwechsel zu Discipline mit fließender Zeitlupen-Landung.",
+        "0:15 - Finaler Zähler-Klick auf 500 mit warmem Glanzeffekt und Einblendung der Kernbotschaft."
+      ],
+      "sound_plan": [
+        "0:00 - Kraftvoller Eröffnungs-Beat mit sattem Whoosh und energischem Bass-Kick.",
+        "0:04 - Komischer Slapstick-Akkord und dumpfer Aufprall-Effekt bei Egos Bauchlandung.",
+        "0:08 - Schneller Rhythmuswechsel, gefolgt von tiefem Ausatmungs-Sound bei Motivations Abbruch.",
+        "0:11 - Gedämpfter Herzschlag-Sound und ein knisternder Pausen-Effekt bei Obsession.",
+        "0:13 - Harmonische, aufsteigende Synth-Fanfare und leises, präzises Boden-Feder-Geräusch bei Disciplines Finale."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2026-12-31T13:52:54.310590+00:00"
     }
   ],
   "processed_comments": [],
@@ -1477,7 +1504,7 @@
       "Plank-Challenge": 1,
       "Ruder-Challenge": 1,
       "Box-Jump-Challenge": 2,
-      "Burpee-Challenge": 1,
+      "Burpee-Challenge": 2,
       "Kettlebell-Swing-Challenge": 1,
       "Dips-Challenge": 1,
       "Wandsitz-Challenge": 1,
@@ -1503,7 +1530,7 @@
       "Monkey-Bar-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 44,
+      "3D-Comic-Shorts": 45,
       "Cinematic 3D Animation Story": 9
     },
     "styles": {
@@ -1537,7 +1564,7 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchfluteter Park mit uralt": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Akrob": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchflutetes, modernes Retr": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, lichtdurchflutete At": 2,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, lichtdurchflutete At": 3,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchfluteter Outdoor-Calisth": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, futuristische Granit": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, futuristische Schwim": 1,
@@ -1549,13 +1576,6 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete F": 1
     },
     "recent_approaches": [
-      {
-        "episode": 17,
-        "topic": "Box-Jump-Challenge",
-        "format": "3D-Comic-Shorts",
-        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Trainingsloft mit rauem Sichtbeton, warmem Parkettboden und massiven Holz-Plyoboxen. Weiches Sonnenlicht durch bodentiefe Industrie-Fenster, cineastische Tiefenschärfe, dynamische Sprungphysik und ausdrucksstarke 3D-Figuren.",
-        "trend_reason": "Box-Jumps und plyometrisches Training trenden als explosive Fitness-Metaphern für Sprungkraft, Zielstrebigkeit und klug dosierte Belastung auf YouTube Shorts."
-      },
       {
         "episode": 18,
         "topic": "Burpee-Challenge",
@@ -1828,6 +1848,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete Functional-Training-Arena mit warmem Holzfußboden, massiven Plyo-Boxen aus hellem Birkensperrholz und goldenen Sonnenstrahlen durch industrielle Sprossenfenster. Plastische 3D-Charaktere mit lebendiger Mimik, feinen Schattenwürfen, subtiler Bewegungsunschärfe und kinoähnlicher Tiefenschärfe.",
         "trend_reason": "Plyometrisches Training und Sprung-Challenges faszinieren Millionen auf Social Media durch Dynamik, Athletik und den Kontrast zwischen ungestümer Wucht und sauberer Landetechnik."
+      },
+      {
+        "episode": 57,
+        "topic": "Burpee-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, lichtdurchflutete Athletik-Arena mit bodentiefen Glasfronten, strukturiertem Sichtbeton und hellem Parkett. Plastische, stilisierte 3D-Charaktere mit ausdrucksstarker Mimik, weicher globaler Ausleuchtung, feinen Schattenwürfen und kinoreifer Tiefenschärfe.",
+        "trend_reason": "Ganzkörper-Fitness-Challenges mit schnellem Rhythmus und klaren Charakterkontrasten erzielen im 9:16-Format maximale Verweildauer und Interaktion."
       }
     ]
   }
