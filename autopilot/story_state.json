@@ -1,5 +1,5 @@
 {
-  "episode": 59,
+  "episode": 60,
   "history": [
     {
       "episode": 1,
@@ -1539,6 +1539,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2027-01-01T05:11:49.238453+00:00"
+    },
+    {
+      "episode": 60,
+      "title": "Folge 60: Die Wellen der schweren Taue",
+      "topic": "Battle-Rope-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Battle Ropes",
+      "trend_reason": "Battle-Rope-Workouts und visuelle Rhythmus-Challenges performen auf YouTube Shorts durch ihre kraftvolle Dynamik, intensive Klangeffekte und klare Ausdauer-Lehren hervorragend.",
+      "story": "Vier stilisierte Freunde treten in einer sonnendurchfluteten Athletikhalle mit geschliffenem Betonboden zur 500-Battle-Rope-Challenge an. Ego prahlt großspurig damit, die Seile mit roher Armkraft bis zur Decke zu peitschen, verliert prompt das Gleichgewicht und scheidet blamiert aus. Motivation startet mit mitreißendem Feuereifer, verausgabt sich an den ersten Tagen und gibt wegen brennenden Schultern auf. Obsession schwingt stur Tag und Nacht ohne Schonung der Handgelenke weiter, bis stechende Sehnenreizungen eine heilsame Schonpause erzwingen. Nur Discipline geht stabil in die tiefe Hocke, holt die Schwingung kontrolliert aus der Körpermitte und vollendet gelassen als Einzige alle fünfhundert Wellen.",
+      "script": "Tag eins an den schweren Tauen: Wer schlägt fünfhundert Wellen mit den Battle Ropes? Ego spottet: „Ich peitsche die Seile bis an die Decke!“ – und verliert sofort den Stand. Motivation hämmert begeistert los, bricht aber an Tag fünf entkräftet ein. Obsession peitscht stur durch die Nacht: „Kein Innehalten!“, bis taube Handgelenke eine Pause erzwingen. Nur Discipline hält stoisch die tiefe Hocke. Welle für Welle, aus Schultern und Rumpf. Denn wahre Schwingung braucht kein blindes Reißen – sondern stetigen Rhythmus!",
+      "edit_plan": [
+        "0:00-0:03 – Schneller Hook: Wuchtiger Seilaufprall, Ego stürzt; Einblendung der Frage und Tageszähler TAG 1.",
+        "0:03-0:13 – Rascher Szenenwechsel zu Tag 5: Motivations feuriger Start verpufft; Zähler-Vergleich springt dynamisch an.",
+        "0:13-0:25 – Lichtwechsel auf Nacht: Obsessions verbissenes Peitschen endet in erzwungener Regenerationspause.",
+        "0:25-0:42 – Fließender Übergang zu Discipline: Stabile Körperhaltung, rhythmische Wellenanimation und stetiges Hochzählen bis 500.",
+        "0:42-0:50 – Freeze-Frame auf die vollendete 500er-Marke, finale Botschaft blendet dezent aus."
+      ],
+      "sound_plan": [
+        "0:00-0:03 – Dumpfes, schweres Aufklatschen dicker Hanfseile auf Beton, gefolgt von einem comicartigen Stolper-Sound.",
+        "0:03-0:13 – Schnelles, rhythmisches Peitschen der Seile, das leiser wird und mit erschöpftem Ausatmen verstummt.",
+        "0:13-0:25 – Hallendes Klatschen im Nacht-Loft, dumpfer Herzschlag-Bass, abgelöst von einem schmerzhaften Knirschen und Stille.",
+        "0:25-0:42 – Hypnotischer, warmer Percussion-Beat im präzisen Sekundentakt, synchron zu den geschmeidigen Seilwellen.",
+        "0:42-0:50 – Heller, harmonischer Synth-Akkord beim Erreichen der 500 mit warmem Ausklang für das Fazit."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2027-01-01T14:30:39.918754+00:00"
     }
   ],
   "processed_comments": [],
@@ -1563,7 +1590,7 @@
       "Dips-Challenge": 1,
       "Wandsitz-Challenge": 1,
       "Ausfallschritte-Challenge": 2,
-      "Battle-Rope-Challenge": 1,
+      "Battle-Rope-Challenge": 2,
       "Mountain-Climber-Challenge": 1,
       "Schattenbox-Challenge": 1,
       "Hampelmann-Challenge": 1,
@@ -1584,7 +1611,7 @@
       "Monkey-Bar-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 47,
+      "3D-Comic-Shorts": 48,
       "Cinematic 3D Animation Story": 9
     },
     "styles": {
@@ -1607,7 +1634,7 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine moderne, lichtdurchflutete Calist": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine minimalistische, moderne Outdoor-": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine moderne, sonnendurchflutete Leich": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete I": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete I": 2,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine futuristische, sonnendurchflutete": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Box-L": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiges, sonnendurchflutetes ": 5,
@@ -1631,13 +1658,6 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete T": 1
     },
     "recent_approaches": [
-      {
-        "episode": 20,
-        "topic": "Dips-Challenge",
-        "format": "3D-Comic-Shorts",
-        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine moderne, lichtdurchflutete Calisthenics-Arena mit polierten Holz- und Betonböden, mattschwarzen Stahlbarren, weichem warmem Gegenlicht und feiner Tiefenschärfe. Vier plastische 3D-Charaktere mit lebendiger Mimik und klaren Signalfarben: Motivation (rot-orange), Ego (violett), Obsession (orange) und Discipline (goldgelb).",
-        "trend_reason": "Dips und Calisthenics-Kraftübungen boomen auf YouTube Shorts durch dynamische Körperbeherrschung und die klare Lektion über Schultergesundheit und kontrollierte Technik."
-      },
       {
         "episode": 21,
         "topic": "Wandsitz-Challenge",
@@ -1910,6 +1930,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiges, sonnendurchflutetes Leichtathletikstadion mit satter roter Tartanbahn, weichen Schlagschatten, filmischem Tiefenschärfe-Effekt und lebendig animierten 3D-Charakteren mit klarer Mimik.",
         "trend_reason": "Walking-Lunges und funktionelle Bein-Workouts boomen als virale Fitness-Herausforderungen auf Social Media."
+      },
+      {
+        "episode": 60,
+        "topic": "Battle-Rope-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete Industrie-Trainingshalle mit poliertem Betonboden, freiliegenden Stahlträgern und massiven schwarzen Tauen, die an einer soliden Bodenverankerung fixiert sind. Warme globale Beleuchtung mit cinematischer Tiefenschärfe, plastischen Schatten und feinem, in Lichtkegeln schwebendem Kreidestaub.",
+        "trend_reason": "Battle-Rope-Workouts und visuelle Rhythmus-Challenges performen auf YouTube Shorts durch ihre kraftvolle Dynamik, intensive Klangeffekte und klare Ausdauer-Lehren hervorragend."
       }
     ]
   }
