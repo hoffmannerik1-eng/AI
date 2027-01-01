@@ -1,5 +1,5 @@
 {
-  "episode": 58,
+  "episode": 59,
   "history": [
     {
       "episode": 1,
@@ -1512,6 +1512,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2026-12-31T23:07:49.532476+00:00"
+    },
+    {
+      "episode": 59,
+      "title": "Folge 59: Der Schritt der eisernen Beine",
+      "topic": "Ausfallschritte-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Ausfallschritte",
+      "trend_reason": "Walking-Lunges und funktionelle Bein-Workouts boomen als virale Fitness-Herausforderungen auf Social Media.",
+      "story": "Vier stilisierte Freunde treten auf der leuchtend roten Tartanbahn eines sonnendurchfluteten Leichtathletikstadions zur 1.000-Ausfallschritte-Challenge an. Ego prahlt großspurig mit gewaltigen Ausfallschritten im Sprinttempo, verliert die Rumpfbalance und knickt frühzeitig mit schmerzenden Knien ein. Motivation stürmt mit mitreißendem Jubel voran, verausgabt sich an den ersten Tagen komplett und bricht mit brennenden Oberschenkeln entkräftet ab. Obsession schreitet stur Tag und Nacht unter Flutlicht weiter, verweigert Pausen und wird durch Überlastung der Patellasehnen zu einer heilsamen Erholungspause gezwungen. Nur Discipline setzt kontrolliert Schritt für Schritt, achtet auf einen stabilen 90-Grad-Winkel und aufrechte Haltung – und vollendet gelassen als Einzige alle tausend Ausfallschritte bis zur Ziellinie.",
+      "script": "Tag eins auf der roten Tartanbahn: Wer meistert tausend tiefe Ausfallschritte? Ego spottet: „Ich rase mit Riesen-Sprüngen ins Ziel!“ – und knickt sofort mit den Knien ein. Motivation stürmt begeistert an, bricht aber an Tag fünf mit brennenden Schenkeln ab. Obsession schreitet stur durch die Nacht: „Kein Stehenbleiben, tiefer runter!“, bis stechende Sehnen eine Zwangspause erzwingen. Nur Discipline senkt das hintere Knie stoisch im rechten Winkel. Schritt für Schritt, in stabiler Achse. Denn wahre Beinkraft braucht keine Hast – sondern stetige Haltung.",
+      "edit_plan": [
+        "0:00 - 0:03 | Rasanter Hook auf Tag 1 mit dynamischem Zoom auf die Startlinie und Titelfrage.",
+        "0:03 - 0:13 | Schneller Schnitt auf Egos Fehltritt und Motivations feurigen, aber kurzen Ansturm.",
+        "0:13 - 0:26 | Tageswechsel mit Zeitraffer-Lichtwechsel in die Nacht zu Tag 14 und Obsessions Stopp.",
+        "0:26 - 0:45 | Sanfter Übergang ins Morgenlicht zu Tag 30, Fokus auf Disciplines gleichmäßige Schritte.",
+        "0:45 - 0:58 | Majestätischer Freeze-Frame an der 1.000er-Marke mit Ausblendung zur Schlussbotschaft."
+      ],
+      "sound_plan": [
+        "0:00 - 0:05 | Startpfiff gefolgt von einem rhythmischen, motivierenden Synth-Beat und federnden Schrittgeräuschen auf Tartan.",
+        "0:05 - 0:15 | Dumpfer Cartoon-Aufprallton bei Egos Einknicken und ein zischender Soundeffekt für Motivations Ausbrennen.",
+        "0:15 - 0:28 | Surrende Flutlicht-Atmosphäre in der Nacht, gedämpfter Herzschlag und ein kurzes Knarzen bei Obsessions Stopp.",
+        "0:28 - 0:45 | Befreiende, warme Streicher-Melodie im steten Metronom-Takt von Disciplines Ausfallschritten.",
+        "0:45 - 0:58 | Harmonischer Schluss-Akkord mit dezentem digitalem Erfolgs-Pling bei Erreichen der 1.000."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2027-01-01T05:11:49.238453+00:00"
     }
   ],
   "processed_comments": [],
@@ -1535,7 +1562,7 @@
       "Kettlebell-Swing-Challenge": 2,
       "Dips-Challenge": 1,
       "Wandsitz-Challenge": 1,
-      "Ausfallschritte-Challenge": 1,
+      "Ausfallschritte-Challenge": 2,
       "Battle-Rope-Challenge": 1,
       "Mountain-Climber-Challenge": 1,
       "Schattenbox-Challenge": 1,
@@ -1557,7 +1584,7 @@
       "Monkey-Bar-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 46,
+      "3D-Comic-Shorts": 47,
       "Cinematic 3D Animation Story": 9
     },
     "styles": {
@@ -1583,7 +1610,7 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete I": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine futuristische, sonnendurchflutete": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Box-L": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiges, sonnendurchflutetes ": 4,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiges, sonnendurchflutetes ": 5,
       "Cinematischer 3D-Animationsfilm-Look: stilisierte dreidimensional wirkende Figuren mit ausdrucksstar": 9,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine moderne, weitläufige Boulder- und": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchflutetes Teakholz-Pavil": 1,
@@ -1604,13 +1631,6 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete T": 1
     },
     "recent_approaches": [
-      {
-        "episode": 19,
-        "topic": "Kettlebell-Swing-Challenge",
-        "format": "3D-Comic-Shorts",
-        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine lichtdurchflutete, moderne Athletikhalle aus rauem Sichtbeton und warmem Eichenparkett, im Hintergrund große Sprossenfenster mit warmem Sonnenlicht und dezentem Staubschimmer. Vier plastische 3D-Charaktere mit expressiver Mimik, weichen Schatten, Tiefenschärfe und matten Gusseisen-Kettlebells mit leuchtenden Farbmarkierungen.",
-        "trend_reason": "Kettlebell-Workouts und funktionelle Kraft-Challenges sind auf YouTube Shorts extrem populär, weil sie Dynamik, Hüftpower und saubere Bewegungskontrolle visuell packend transportieren."
-      },
       {
         "episode": 20,
         "topic": "Dips-Challenge",
@@ -1883,6 +1903,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete Trainingshalle aus rauem Sichtbeton und anthrazitfarbenem Gummiboden, dramatische Lichtstreifen durch hohe Sprossenfenster, plastische Gusseisen-Kettlebells und weiche Schatten mit filmischer Tiefenschärfe.",
         "trend_reason": "Kettlebell-Workouts boomen als funktionelles Kraft- und Ausdauertraining auf YouTube Shorts und inspirieren Millionen Fitness-Fans."
+      },
+      {
+        "episode": 59,
+        "topic": "Ausfallschritte-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein weitläufiges, sonnendurchflutetes Leichtathletikstadion mit satter roter Tartanbahn, weichen Schlagschatten, filmischem Tiefenschärfe-Effekt und lebendig animierten 3D-Charakteren mit klarer Mimik.",
+        "trend_reason": "Walking-Lunges und funktionelle Bein-Workouts boomen als virale Fitness-Herausforderungen auf Social Media."
       }
     ]
   }
