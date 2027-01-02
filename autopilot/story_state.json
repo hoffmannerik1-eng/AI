@@ -1,5 +1,5 @@
 {
-  "episode": 60,
+  "episode": 61,
   "history": [
     {
       "episode": 1,
@@ -1566,6 +1566,33 @@
       "video_id": null,
       "upload_pending": true,
       "created_at": "2027-01-01T14:30:39.918754+00:00"
+    },
+    {
+      "episode": 61,
+      "title": "Folge 61: Der Halt an der eisernen Wand",
+      "topic": "Wandsitz-Challenge",
+      "format": "3D-Comic-Shorts",
+      "challenge": "Wandsitzen (Wall Sit)",
+      "trend_reason": "Statische Kraft-Challenges wie der Wall Sit sind extrem populär auf Shorts, weil sie pure Willenskraft, brennende Muskeln und mentale Standfestigkeit greifbar machen.",
+      "story": "Vier stilisierte Freunde treten in einer sonnendurchfluteten Calisthenics-Halle vor einer massiven Sichtbetonwand zur 300-Sekunden-Wandsitz-Challenge an. Ego prahlt überheblich mit einbeinigem Sitzen, verliert sofort das Gleichgewicht und stürzt peinlich zu Boden. Motivation startet mit flammender Begeisterung, verausgabt sich jedoch an den ersten Tagen und scheidet wegen brennenden Oberschenkeln vorzeitig aus. Obsession trainiert stur Tag und Nacht ohne Ruhepause weiter, bis extreme Quadrizeps-Krämpfe eine heilsame Schonpause erzwingen. Nur Discipline hält stoisch den exakten 90-Grad-Winkel, atmet tief und kontrolliert in den Bauch und meistert gelassen als Einzige die vollen dreihundert Sekunden.",
+      "script": "Tag eins an der massiven Betonwand: Wer hält dreihundert Sekunden im Wandsitz durch? Ego prahlt: „Ich sitze das locker auf einem Bein ab!“ – und sackt zitternd zu Boden. Motivation startet feurig, doch an Tag fünf brennen die Oberschenkel – Abbruch! Obsession presst verbissen Tag und Nacht gegen den Stein: „Niemals aufstehen!“, bis stechende Krämpfe eine Schonpause erzwingen. Nur Discipline verharrt stoisch im rechten Winkel. Sekunde für Sekunde, mit ruhigem Atem. Denn wahre Standfestigkeit braucht keine Show – sondern unerschütterliche Geduld.",
+      "edit_plan": [
+        "0:00 - 0:03: Schneller Zoom auf die Betonwand mit knalliger '300 SEKUNDEN?'-Texteinblendung und Egos frühem Sturz.",
+        "0:03 - 0:15: Rasante Parallelmontage von Tag 1 zu Tag 5, Zähler ticken dynamisch hoch, Motivations Einbruch mit Freeze-Frame.",
+        "0:15 - 0:28: Kalt getönter Nachtwechsel zu Tag 12, Fokus auf Obsessions Zwangspause mit Herzschlag-Schnitt.",
+        "0:28 - 0:42: Ruhiger, harmonischer Bildfluss bei Tag 18, Fokus auf Disciplines perfekte Haltung im goldenen Licht.",
+        "0:42 - 0:50: Finaler Zählerstopp bei 300 Sek., kurzer Zoom auf die Schlussbotschaft und klares Outro-Branding."
+      ],
+      "sound_plan": [
+        "0:00 - 0:03: Wuchtiger Sub-Drop und dumpfes Aufschlaggeräusch beim Wegrutschen von Ego an der Betonwand.",
+        "0:03 - 0:15: Schneller mechanischer Uhren-Ticker, kombiniert mit Motivations keuchendem Atemzug.",
+        "0:15 - 0:28: Tiefer, pulsierender Herzschlag-Bass mit metallischem Resonanzton beim Muskelkrampf von Obsession.",
+        "0:28 - 0:42: Sanfter, melodischer Synth-Akkord, synchronisiert mit tiefen, beruhigenden Atemzügen von Discipline.",
+        "0:42 - 0:50: Helles metallisches Glocken-Chime beim Erreichen der 300 Sekunden, gefolgt von einem warmen Abgangs-Akkord."
+      ],
+      "video_id": null,
+      "upload_pending": true,
+      "created_at": "2027-01-02T04:53:28.696139+00:00"
     }
   ],
   "processed_comments": [],
@@ -1588,7 +1615,7 @@
       "Burpee-Challenge": 2,
       "Kettlebell-Swing-Challenge": 2,
       "Dips-Challenge": 1,
-      "Wandsitz-Challenge": 1,
+      "Wandsitz-Challenge": 2,
       "Ausfallschritte-Challenge": 2,
       "Battle-Rope-Challenge": 2,
       "Mountain-Climber-Challenge": 1,
@@ -1611,7 +1638,7 @@
       "Monkey-Bar-Challenge": 1
     },
     "formats": {
-      "3D-Comic-Shorts": 48,
+      "3D-Comic-Shorts": 49,
       "Cinematic 3D Animation Story": 9
     },
     "styles": {
@@ -1641,7 +1668,7 @@
       "Cinematischer 3D-Animationsfilm-Look: stilisierte dreidimensional wirkende Figuren mit ausdrucksstar": 9,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine moderne, weitläufige Boulder- und": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchflutetes Teakholz-Pavil": 1,
-      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine minimalistische, moderne Athletik": 1,
+      "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine minimalistische, moderne Athletik": 2,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchfluteter Park mit uralt": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein lichtdurchflutetes, modernes Akrob": 1,
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Ein sonnendurchflutetes, modernes Retr": 1,
@@ -1658,13 +1685,6 @@
       "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete T": 1
     },
     "recent_approaches": [
-      {
-        "episode": 21,
-        "topic": "Wandsitz-Challenge",
-        "format": "3D-Comic-Shorts",
-        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine minimalistische, moderne Outdoor-Arena mit Sichtbetonwänden, warmem Gegenlicht der tiefstehenden Sonne, weichen Schatten und Tiefenschärfe. Vier stilisierte 3D-Figuren mit lebendiger Mimik und unverwechselbaren Signalfarben.",
-        "trend_reason": "Wall-Sit- und Durchhalte-Challenges boomen auf YouTube Shorts durch ihre packende visuelle Einfachheit und die Botschaft von mentalem Fokus."
-      },
       {
         "episode": 22,
         "topic": "Ausfallschritte-Challenge",
@@ -1937,6 +1957,13 @@
         "format": "3D-Comic-Shorts",
         "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine weitläufige, sonnendurchflutete Industrie-Trainingshalle mit poliertem Betonboden, freiliegenden Stahlträgern und massiven schwarzen Tauen, die an einer soliden Bodenverankerung fixiert sind. Warme globale Beleuchtung mit cinematischer Tiefenschärfe, plastischen Schatten und feinem, in Lichtkegeln schwebendem Kreidestaub.",
         "trend_reason": "Battle-Rope-Workouts und visuelle Rhythmus-Challenges performen auf YouTube Shorts durch ihre kraftvolle Dynamik, intensive Klangeffekte und klare Ausdauer-Lehren hervorragend."
+      },
+      {
+        "episode": 61,
+        "topic": "Wandsitz-Challenge",
+        "format": "3D-Comic-Shorts",
+        "style": "Hochwertiger 3D-Animationsfilmlook im vertikalen 9:16-Format. Eine minimalistische, moderne Athletikhalle mit rauer Sichtbetonwand, hellem Eichenparkett und warmem Sonnenlichteinfall durch hohe Industriefenster. Vier plastische 3D-Figuren mit ausdrucksstarker Mimik, weicher globaler Ausleuchtung und dynamischen Tiefenschärfe-Effekten.",
+        "trend_reason": "Statische Kraft-Challenges wie der Wall Sit sind extrem populär auf Shorts, weil sie pure Willenskraft, brennende Muskeln und mentale Standfestigkeit greifbar machen."
       }
     ]
   }
